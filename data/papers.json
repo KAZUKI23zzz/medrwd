@@ -1,5 +1,1282 @@
 [
   {
+    "id": "pmid-43106758",
+    "pubmed_id": "43106758",
+    "doi": "10.1016/j.bjao.2026.100897",
+    "title": "Potential impact of expanded insurance coverage for ondansetron on prophylactic antiemetic prescriptions given and postoperative antiemetics delivered among patients undergoing general anaesthesia in Japan: a retrospective observational study using interrupted time-series analysis of a nationwide claims database.",
+    "abstract": "The impact of expanding health insurance coverage for ondansetron on antiemetic prescription trends and postoperative nausea and vomiting (PONV) in Japan remains unknown. This nationwide Japanese descriptive study evaluated the impact of the coverage expansion on clinical practice and patient outcomes. This large-scale retrospective observational study using an interruped time-series analysis (ITSA) analysed a nationwide health insurance claims database from more than 500 institutions in Japan (February 2020 to March 2024). The primary outcome was prophylactic and rescue antiemetic prescriptions given, and the secondary outcome was PONV the estimated occurence of PONV based on antiemetic treatment. Prescriptions on surgery day and postoperative days 1-2 were used as surrogate measures of prophylactic antiemetic use and pharmacologically treated (rescue-medicated) PONV, respectively; these surrogates were not direct measures of clinically observed PONV. A total of 2 150 497 general anaesthesia cases (2 022 695 adults; 127 802 children) were analysed. After coverage expansion, prophylactic antiemetic prescriptions increased (total prescriptions, from 492 998 of 1 052 933 [46.8%] to 636 158 of 1 097 564 [58.0%]; ≥2 prescriptions, from 92 134 of 1 052 933 [8.8%] to 246 572 of 1 097 564 [22.5%]). ITSA showed that ondansetron prescriptions increased significantly after coverage expansion (β=0.33; 95% confidence interval [CI] 0.23-0.43; P<0.001). The combined effect of guideline release and coverage expansion was associated with a significant downward trend in pharmacologically treated PONV (β=-0.050; 95% CI -0.093 to -0.0079; P=0.021). Established clinical guidelines and expanded insurance coverage of ondansetron were associated with changes in perioperative antiemetic prescribing and a modest decline in pharmacologically treated PONV in Japan. As a retrospective observational study, causality cannot be confirmed, and further studies are needed to assess generalisability.",
+    "authors": [
+      "Kojima T",
+      "Nakamura K"
+    ],
+    "journal": "BJA open",
+    "journal_issn": "2772-6096",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-29",
+    "analysis_methods": [
+      "中断時系列分析 (ITS)"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "500施設以上の全国医療レセプトデータベース"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "治療効果・有効性"
+    ],
+    "impact_factor": 2.42,
+    "sjr_quartile": null,
+    "openalex_topic": null,
+    "openalex_topic_score": null,
+    "openalex_subfield": null,
+    "openalex_field": null,
+    "openalex_topics": null,
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:13.464Z",
+    "classified": true,
+    "title_ja": "オンダンセトロンの保険適用拡大が全身麻酔患者の予防的制吐薬処方と術後制吐薬投与に与えた影響：全国レセプトデータベースを用いた中断時系列分析",
+    "abstract_ja": "全国のレセプトデータベースで全身麻酔約215万件を対象に、オンダンセトロンの保険適用拡大前後の制吐薬処方を中断時系列分析で評価した。適用拡大後に予防的制吐薬処方は46.8%から58.0%に増え、オンダンセトロン処方は有意に増加した。ガイドライン公表と適用拡大の組み合わせは、薬物治療を要した術後悪心・嘔吐の緩やかな減少傾向と関連した。"
+  },
+  {
+    "id": "pmid-43107607",
+    "pubmed_id": "43107607",
+    "doi": "10.1007/s12282-026-01948-y",
+    "title": "First-year breast tomosynthesis billing patterns in Japan: a National Database Open Data study.",
+    "abstract": "Digital breast tomosynthesis (DBT) reduces tissue overlap in conventional digital mammography. Japan introduced a dedicated DBT add-on effective June 1, 2024, creating a national billing record for insured care. We described initial national billing patterns and regional variation. We analyzed fiscal year 2024 data from the 11th National Database of Health Insurance Claims and Specific Health Checkups of Japan (NDB) Open Data. The aggregate breast tomosynthesis add-on count (code 170703170) was divided by the aggregate digital mammography count per series (code 170028210) to define the primary billing ratio. Because these counts are not linked at the patient or examination level, the ratio does not represent the proportion of mammography examinations performed with DBT. Masked cells were treated as missing, not zero. The full-fiscal-year billing ratio was 11.87% (297,656/2,507,801), with outpatient billing accounting for 99.4% of add-on counts. April and May preceded reimbursement and were not assigned monthly billing ratios; during the active reimbursement period from June 2024 through March 2025, the aggregate billing ratio was 14.04% (11.73% in June). The median full-fiscal-year outpatient prefecture-level ratio was 13.59% (range, 0.79-40.34%). Among 335 named secondary medical areas, 225 had positive counts, 102 had observed zero counts, and 8 were masked. DBT add-on billing was nationally measurable in the first reimbursement year but geographically heterogeneous. These aggregate ratios describe billing patterns, not examination-level DBT use. The reproducible framework provides a national benchmark for longitudinal monitoring using subsequent NDB Open Data releases.",
+    "authors": [
+      "Omura T",
+      "Kamihara T"
+    ],
+    "journal": "Breast cancer (Tokyo, Japan)",
+    "journal_issn": "1880-4233",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-29",
+    "analysis_methods": [],
+    "databases_used": [
+      "NDBオープンデータ"
+    ],
+    "additional_data_sources": [],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 4.17,
+    "sjr_quartile": null,
+    "openalex_topic": null,
+    "openalex_topic_score": null,
+    "openalex_subfield": null,
+    "openalex_field": null,
+    "openalex_topics": null,
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:14.957Z",
+    "classified": true,
+    "title_ja": "日本における乳房トモシンセシスの算定初年度の請求パターン：NDBオープンデータ研究",
+    "abstract_ja": "2024年6月に新設された乳房トモシンセシス加算について、第11回NDBオープンデータ（2024年度）で算定状況と地域差を記述した。デジタルマンモグラフィに対する加算件数の比は年度全体で11.87%、算定開始後の期間では14.04%で、ほぼ全てが外来だった。都道府県別では0.79〜40.34%と地域差が大きく、今後のモニタリングの基準値となる。"
+  },
+  {
+    "id": "pmid-43104662",
+    "pubmed_id": "43104662",
+    "doi": "10.1111/jgh.70894",
+    "title": "Hospital Frailty Risk Score and Outcomes After Colorectal Endoscopic Submucosal Dissection in Patients Aged ≥ 75 Years.",
+    "abstract": "Risk stratification before colorectal endoscopic submucosal dissection in older adults may not fully capture patient-level vulnerability. We examined whether frailty risk measured using the Hospital Frailty Risk Score was associated with short-term adverse outcomes and long-term mortality after colorectal endoscopic submucosal dissection. Using a Japanese nationwide claims database, we identified patients aged 75 years or older undergoing their first colorectal endoscopic submucosal dissection. A score of 5 or higher defined elevated frailty risk. The primary outcome was a composite of in-hospital perforation/peritonitis, delayed bleeding, thromboembolic events, and 30-day all-cause mortality. Associations were evaluated using multivariable logistic regression, and long-term mortality using Cox proportional hazards regression. Sensitivity analyses included inverse probability of treatment weighting and a shortened 14-day ascertainment window. Among 5259 patients, 2928 (55.7%) had elevated frailty risk. The primary outcome occurred in 12.3% of patients with elevated risk and 6.3% with lower risk (adjusted odds ratio, 1.70; 95% confidence interval, 1.36-2.12). Elevated risk was also associated with higher odds of perforation/peritonitis and delayed bleeding. During a median follow-up of 35.6 months, elevated risk was associated with higher long-term all-cause mortality (adjusted hazard ratio, 1.35; 95% confidence interval, 1.07-1.70). Findings were consistent in sensitivity analyses. Elevated frailty risk measured using the Hospital Frailty Risk Score was associated with short-term adverse events and long-term mortality after colorectal endoscopic submucosal dissection. The score may complement established clinical and procedure-related risk indicators.",
+    "authors": [
+      "Hisada H",
+      "Tsuji Y",
+      "Kubota D",
+      "Miura Y",
+      "Ohki D",
+      "Takeuchi C",
+      "Yakabi S",
+      "Niimi K",
+      "Yamamichi N",
+      "Fujishiro M"
+    ],
+    "journal": "Journal of gastroenterology and hepatology",
+    "journal_issn": "1440-1746",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-28",
+    "analysis_methods": [
+      "回帰分析",
+      "生存時間分析",
+      "傾向スコア (PSM/IPTW)"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "全国医療レセプトデータベース"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "安全性・副作用",
+      "治療効果・有効性"
+    ],
+    "impact_factor": 3.09,
+    "sjr_quartile": null,
+    "openalex_topic": "Frailty in Older Adults",
+    "openalex_topic_score": 0.761,
+    "openalex_subfield": "Geriatrics and Gerontology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11011",
+        "name": "Frailty in Older Adults",
+        "score": 0.761
+      },
+      {
+        "id": "T10552",
+        "name": "Colorectal Cancer Screening and Detection",
+        "score": 0.201
+      },
+      {
+        "id": "T11378",
+        "name": "Gastrointestinal Bleeding Diagnosis and Treatment",
+        "score": 0.008
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:12.905Z",
+    "classified": true,
+    "title_ja": "75歳以上の大腸内視鏡的粘膜下層剥離術患者におけるHospital Frailty Risk Scoreと転帰",
+    "abstract_ja": "全国レセプトデータベースで初回大腸ESDを受けた75歳以上の5,259例を対象に、Hospital Frailty Risk Score 5以上のフレイルリスクと転帰の関連を評価した。高リスク群では穿孔・遅発性出血・血栓塞栓症・30日死亡の複合アウトカムが多く（調整OR 1.70）、長期の全死亡も高かった（調整HR 1.35）。同スコアは既存のリスク指標を補完しうる。"
+  },
+  {
+    "id": "pmid-43102562",
+    "pubmed_id": "43102562",
+    "doi": "10.1007/s12185-026-04330-y",
+    "title": "Lower disproportional reporting of acute myeloid leukemia with statins in Japanese and US pharmacovigilance databases.",
+    "abstract": "Statins induce monocytic differentiation and apoptosis in acute myeloid leukemia (AML) cells in experimental models, but their relationship with AML reporting patterns in real-world safety databases remains unclear. We analyzed reports involving statins and AML in the Japanese Adverse Drug Event Report database and US Food and Drug Administration Adverse Event Reporting System. Overall reporting odds ratios (95% confidence intervals) were 0.32 (0.24-0.43) and 0.65 (0.61-0.70), respectively; odds ratios adjusted for age, sex, and reporting year were 0.337 (0.248-0.458) and 0.510 (0.474-0.549). Adjusted comparisons supported lower relative reporting of AML than of other myeloid neoplasms in the US database, but no statistically significant difference relative to lymphoid neoplasms was detected in either database. These findings do not establish reduced AML incidence, individual-level risk reduction, or causality. This hypothesis-generating inverse pharmacovigilance signal warrants validation using longitudinal epidemiological datasets.",
+    "authors": [
+      "Nobe M",
+      "Saito N",
+      "Shoji K",
+      "Shino Y",
+      "Nishigaki R",
+      "Hayakawa S",
+      "Noura M",
+      "Adachi S",
+      "Matsuo H"
+    ],
+    "journal": "International journal of hematology",
+    "journal_issn": "1865-3774",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-27",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS"
+    ],
+    "study_design": "症例対照研究",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 2.21,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.998,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.998
+      },
+      {
+        "id": "T10309",
+        "name": "Acute Myeloid Leukemia Research",
+        "score": 0.001
+      },
+      {
+        "id": "T11559",
+        "name": "Retinoids in leukemia and cellular processes",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:11.806Z",
+    "classified": true,
+    "title_ja": "日米の医薬品副作用データベースにおけるスタチンと急性骨髄性白血病の報告の不均衡な低さ",
+    "abstract_ja": "JADERとFAERSを用いてスタチンと急性骨髄性白血病（AML）の報告を不均衡分析で検討した。報告オッズ比はJADERで0.32、FAERSで0.65と、いずれもAMLの報告が相対的に少なかった。発症率低下や因果関係を示すものではなく、仮説生成的な逆向きシグナルとして縦断的データでの検証が必要である。"
+  },
+  {
+    "id": "pmid-43103695",
+    "pubmed_id": "43103695",
+    "doi": "10.1016/j.jpedsurg.2026.163608",
+    "title": "Incidence and factors associated with surgical site infection after neonatal surgery: a nationwide registry study in Japan.",
+    "abstract": "We estimated surgical site infection (SSI) incidence after first recorded eligible neonatal operations in Japan and examined associated neonatal, preoperative, perioperative, and operative factors. This retrospective study used National Clinical Database-Pediatric Surgery Registry data for operations at postnatal age ≤30 days during 2015-2023. The earliest eligible record per within-institution patient identifier was selected, and records documenting surgery within the preceding 30 days were excluded. Outcomes were 30-day overall SSI and non-anastomotic SSI (recorded SSI without concomitant leak-associated organ/space SSI). Associations were assessed using multivariable logistic regression. Among 16,419 operation records, overall SSI occurred in 806 (4.9%) and non-anastomotic SSI in 715 (4.4%); both models included 16,376 complete cases. Contaminated or dirty/infected wounds, preoperative systemic inflammatory response syndrome (SIRS) or severe sepsis/septic shock, longer operative time, surgery at 4-7 or 8-14 days, and 5-minute Apgar ≥7 or recorded unknown were associated with higher odds in both models. Intended/attempted minimally invasive surgery (MIS) had lower odds in both. SSI affected approximately 5% of the neonatal operation records studied. These nationwide estimates and associated clinical and operative factors provide a basis for future neonatal SSI prevention studies. III.",
+    "authors": [
+      "Yamamichi T",
+      "Tachimori H",
+      "Umeda S",
+      "Masahata K",
+      "Usui N"
+    ],
+    "journal": "Journal of pediatric surgery",
+    "journal_issn": "1531-5037",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-27",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "NCD"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "安全性・副作用",
+      "疾病負荷・自然歴"
+    ],
+    "impact_factor": 2.22,
+    "sjr_quartile": null,
+    "openalex_topic": "Surgical site infection prevention",
+    "openalex_topic_score": 0.995,
+    "openalex_subfield": "Surgery",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11080",
+        "name": "Surgical site infection prevention",
+        "score": 0.995
+      },
+      {
+        "id": "T11961",
+        "name": "Neonatal and Maternal Infections",
+        "score": 0.003
+      },
+      {
+        "id": "T11293",
+        "name": "Orthopedic Infections and Treatments",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:12.345Z",
+    "classified": true,
+    "title_ja": "新生児手術後の手術部位感染の発生率と関連因子：日本の全国レジストリ研究",
+    "abstract_ja": "NCD小児外科領域データで2015〜2023年に生後30日以内に行われた手術16,419件を解析し、術後30日の手術部位感染（SSI）を評価した。SSIは4.9%に発生し、汚染・感染創、術前SIRSや敗血症、長い手術時間などが高いオッズと関連した。低侵襲手術はSSIの低いオッズと関連した。"
+  },
+  {
+    "id": "pmid-43094844",
+    "pubmed_id": "43094844",
+    "doi": "10.3389/fpsyt.2026.1947099",
+    "title": "Beyond monotherapy: sex- and age-stratified pharmacovigilance of blonanserin adverse events focusing on drug-drug interactions.",
+    "abstract": "Blonanserin is an atypical antipsychotic that has been marketed in several Asian countries, but the drug-drug interaction (DDI) signals between it and commonly co-prescribed medications have not been systematically evaluated. This study aimed to systematically explore adverse event (AE) signals for blonanserin both as monotherapy and in combination therapies, using the Japanese Adverse Drug Event Report (JADER) database. For monotherapy, disproportionality analysis (Reporting Odds Ratio, Proportional Reporting Ratio, Bayesian Confidence Propagation Neural Network) was used to detect potential signals. Time-to-onset (TTO) analysis was further applied to monotherapy signals using the Weibull distribution and group distribution analyses. For DDI assessment, five disproportionality methods were employed (Ω shrinkage, additive, multiplicative, combination risk ratio, and chi-square statistics model). Subgroup analyses were stratified by sex and age. Firth's penalized logistic regression was performed for DDI signals, adjusting for sex and age. Two sensitivity analyses were conducted. Monotherapy analysis identified 87 positive AE signals for blonanserin, including rhabdomyolysis, neuroleptic malignant syndrome, falls, and sedation complications. TTO analysis suggested an early-onset pattern for the reported AEs. DDI analysis identified 268 positive drug-drug-AE disproportionality signals, predominantly involving combinations with benzodiazepines, antipsychotics, and antiepileptics. The strongest disproportionality DDI signals were blonanserin + noradrenaline (n = 10, Ω0.25 = 3.12, AE = drug interaction). The most frequently observed DDI signals involved blonanserin + estazolam (n = 18, Ω0.25 = 1.50, AE = rhabdomyolysis). Subgroup analyses revealed significant differences in DDI reporting signals between sexes and between patients aged <60 and ≥60 years. Regression analyses showed that 97.01% of the identified DDI signals remained statistically significant, even after adjusting for sex and age. Sex and age were independently associated with the reporting of specific DDI signals. Both sensitivity analyses indicated that 81.54% of the DDI signals were robust across both scenarios. This study identified potential safety signals associated with the concomitant use of blonanserin, particularly when used in combination with benzodiazepines, antipsychotics, and antiepileptic drugs. Sex- and age-related differences were observed in the reporting patterns of specific DDI signals, suggesting that demographic factors may warrant consideration when monitoring the safety of blonanserin combination therapies. Given the inherent limitations of spontaneous reporting databases, further pharmacoepidemiological studies are warranted to validate these signals and investigate potential causality.",
+    "authors": [
+      "Zeng S",
+      "Chen S",
+      "Shang D",
+      "Wang Z"
+    ],
+    "journal": "Frontiers in psychiatry",
+    "journal_issn": "1664-0640",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-26",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [],
+    "study_design": "症例対照研究",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 5.34,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.997,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.997
+      },
+      {
+        "id": "T10023",
+        "name": "Schizophrenia research and treatment",
+        "score": 0.001
+      },
+      {
+        "id": "T10496",
+        "name": "Pharmaceutical Practices and Patient Outcomes",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:10.792Z",
+    "classified": true,
+    "title_ja": "単剤療法を超えて：ブロナンセリンの有害事象に関する性・年齢層別の薬物相互作用ファーマコビジランス",
+    "abstract_ja": "JADERを用いてブロナンセリンの単剤および併用時の有害事象シグナルを不均衡分析で探索した。単剤では横紋筋融解症や悪性症候群など87のシグナルを検出し、併用では主にベンゾジアゼピン系・抗精神病薬・抗てんかん薬との組み合わせで268のシグナルを認めた。性別・年齢によって一部の相互作用シグナルの報告に差がみられた。"
+  },
+  {
+    "id": "pmid-43098345",
+    "pubmed_id": "43098345",
+    "doi": "10.1016/j.ijid.2026.109288",
+    "title": "Effectiveness of ensitrelvir for older adults with coronavirus disease 2019: a retrospective cohort study using an administrative claims database.",
+    "abstract": "To evaluate the association between ensitrelvir and clinical outcomes in older adults with COVID-19. We used a Japanese administrative claims database to evaluate outpatients aged ≥65 years diagnosed with COVID-19 between April 2023 and November 2024. Patients prescribed ensitrelvir at diagnosis were compared with untreated patients using propensity score matching. The primary outcome was 30-day all-cause hospitalization, and secondary outcomes included emergency department (ED) visits and cardiovascular events within 30 days. Among 9,565 matched pairs, ensitrelvir was associated with significantly lower risks of hospitalization (risk difference [RD], -1.50% [95% confidence interval (CI), -2.02% to -0.97%]; risk ratio [RR], 0.66 [95% CI, 0.56 to 0.76]) and ED visits (RD, -1.79% [95% CI, -2.49% to -1.08%]; RR, 0.76 [95% CI, 0.69 to 0.85]). Treatment-by-age interactions were significant for hospitalization and ED visits (P <0.001 and 0.002, respectively). Both risks were significantly lower with ensitrelvir among patients aged ≥75 years (RDs [RRs], -2.10% [0.63] and -2.45% [0.74], respectively), but not among those aged 65-74 years. Ensitrelvir was also associated with a significantly lower risk of cardiovascular events. Ensitrelvir was associated with reduced 30-day all-cause hospitalization and ED visits, with greater risk reductions in patients aged ≥75 years.",
+    "authors": [
+      "Okumura H",
+      "Adachi-Katayama M",
+      "Kanda N",
+      "Hatakeyama S"
+    ],
+    "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+    "journal_issn": "1878-3511",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-26",
+    "analysis_methods": [
+      "傾向スコア (PSM/IPTW)"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "医療レセプトデータベース"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性"
+    ],
+    "impact_factor": 3.29,
+    "sjr_quartile": null,
+    "openalex_topic": "COVID-19 Clinical Research Studies",
+    "openalex_topic_score": 0.992,
+    "openalex_subfield": "Infectious Diseases",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10041",
+        "name": "COVID-19 Clinical Research Studies",
+        "score": 0.992
+      },
+      {
+        "id": "T10118",
+        "name": "SARS-CoV-2 and COVID-19 Research",
+        "score": 0.004
+      },
+      {
+        "id": "T11243",
+        "name": "Respiratory viral infections research",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:11.282Z",
+    "classified": true,
+    "title_ja": "高齢COVID-19患者に対するエンシトレルビルの有効性：レセプトデータベースを用いた後方視的コホート研究",
+    "abstract_ja": "日本のレセプトデータベースで2023年4月〜2024年11月にCOVID-19と診断された65歳以上の外来患者を対象に、エンシトレルビル投与群と非投与群を傾向スコアマッチング（9,565組）で比較した。エンシトレルビルは30日以内の入院（RR 0.66）と救急受診（RR 0.76）の低下と関連した。効果は75歳以上で明確で、65〜74歳では有意でなかった。"
+  },
+  {
+    "id": "pmid-43079503",
+    "pubmed_id": "43079503",
+    "doi": "10.1186/s12913-026-15464-4",
+    "title": "National trends in inpatient rehabilitation utilization among patients with sepsis in Japan: a nationwide cohort study from 2010 to 2020 by the Japan Sepsis Alliance (JaSA) study group.",
+    "abstract": "Rehabilitation is increasingly recognized as an essential component of recovery for patients with sepsis. However, the real-world delivery of rehabilitation services for sepsis has not been characterized at a national level. This study aimed to evaluate temporal trends and patterns in the utilization and delivery of inpatient rehabilitation among patients hospitalized with sepsis in Japan. This nationwide retrospective cohort study used the Japanese Diagnosis Procedure Combination database from 2010 to 2020. Adult patients (≥ 18 years) hospitalized with sepsis were identified using criteria for presumed serious infection and acute organ dysfunction. Outcomes included annual trends in rehabilitation utilization, specifically implementation rate, initiation timing, duration, and proportion of hospital stay with rehabilitation. Temporal trends were evaluated using Cochran-Armitage trend tests, linear regression analyses, and multivariable modified Poisson regression analyses adjusted for patient characteristics, comorbidity burden, and treatment intensity indicators. Analyses were stratified according to survival status, with subgroup analyses according to age, intensive care unit (ICU) admission, and septic shock. Among 4,426,342 sepsis hospitalizations, 2,251,329 (50.9%) involved rehabilitation. Hospitalizations involving rehabilitation were characterized by older patient age and more frequent use of intensive care treatments, such as mechanical ventilation, vasoactive drugs, and renal replacement therapy. The rehabilitation implementation rate increased from 25.2% in 2010 to 68.2% in 2020, and these trends remained significant after multivariable adjustment. Median initiation time decreased from 8 to 4 days, median duration decreased from 18 to 13 days, and the proportion of hospital stay with rehabilitation increased from 41.7% to 51.0%. These temporal patterns were consistent regardless of survival. Subgroup analyses showed higher rehabilitation implementation rates among hospitalizations involving older individuals, ICU admission, or septic shock. Hospitalizations involving ICU admission or septic shock also had longer rehabilitation durations. The delivery of inpatient rehabilitation for patients with sepsis in Japan changed substantially between 2010 and 2020, with earlier initiation and broader implementation across clinically relevant subgroups. These findings provide nationwide evidence describing real-world rehabilitation service delivery in sepsis care and may inform healthcare planning and resource allocation for recovery-oriented care.",
+    "authors": [
+      "Imaeda T",
+      "Kawamura Y",
+      "Oami T",
+      "Yokoyama T",
+      "Nakagawa S",
+      "Ogura H",
+      "Shime N",
+      "Umemura Y",
+      "Matsushima A",
+      "Fushimi K",
+      "Nakada TA"
+    ],
+    "journal": "BMC health services research",
+    "journal_issn": "1472-6963",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-25",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 5.74,
+    "sjr_quartile": null,
+    "openalex_topic": "Sepsis Diagnosis and Treatment",
+    "openalex_topic_score": 0.975,
+    "openalex_subfield": "Critical Care and Intensive Care Medicine",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10218",
+        "name": "Sepsis Diagnosis and Treatment",
+        "score": 0.975
+      },
+      {
+        "id": "T13986",
+        "name": "Medical Practices and Rehabilitation",
+        "score": 0.012
+      },
+      {
+        "id": "T10867",
+        "name": "Intensive Care Unit Cognitive Disorders",
+        "score": 0.008
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:05.360Z",
+    "classified": true,
+    "title_ja": "日本の敗血症患者における入院リハビリテーション利用の全国動向（2010〜2020年）：JaSA研究グループによる全国コホート研究",
+    "abstract_ja": "DPCデータベースで2010〜2020年の成人敗血症入院約443万件を解析し、入院中のリハビリテーション提供の推移を評価した。リハビリ実施率は25.2%から68.2%に上昇し、開始までの日数は中央値8日から4日に短縮した。生存の有無にかかわらず同様の傾向で、ICU入室や敗血症性ショックの例で実施率が高かった。"
+  },
+  {
+    "id": "pmid-43081544",
+    "pubmed_id": "43081544",
+    "doi": "10.3390/jmahp14040066",
+    "title": "Dialysis-Related Medical Expenditures of Hemodialysis and Peritoneal Dialysis in Japan.",
+    "abstract": "Introduction: Although the high cost of dialysis therapy can be an economic burden, peritoneal dialysis (PD) accounts for approximately 3% of the dialysis population. Studies comparing medical costs of PD and hemodialysis (HD) in Japan are limited. We investigated medical expenditures of PD and HD using the National Database (NDB) Open Data to clarify the current status of dialysis modality-specific medical expenditures in Japan. Methods: This was a descriptive analysis of aggregate data from the NDB Open Data for fiscal years 2014 to 2024 (April 2014 to March 2025). Dialysis-related items were extracted from the dataset. In this study, medical expenditures related to PD and HD were aggregated. Results: Total dialysis therapy expenditures showed an increasing trend from 1,057,950 million JPY in fiscal year 2014 to 1,209,499 million JPY in fiscal year 2019. Although a slight decline was observed thereafter, total expenditures reached 1,272,637 million JPY in fiscal year 2024. PD-related medical expenditures consistently accounted for approximately 2% of total dialysis therapy expenditures throughout the study period; HD-related expenditures comprised the majority. Conclusions: This study found that total dialysis therapy expenditures in Japan reached approximately 1.273 trillion JPY in fiscal year 2024, with HD-related medical expenditures accounting for the majority.",
+    "authors": [
+      "Takami A",
+      "Kume H",
+      "Ishibashi Y"
+    ],
+    "journal": "Journal of market access & health policy",
+    "journal_issn": "2001-6689",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-25",
+    "analysis_methods": [],
+    "databases_used": [
+      "NDBオープンデータ"
+    ],
+    "additional_data_sources": [],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 5.67,
+    "sjr_quartile": null,
+    "openalex_topic": "Dialysis and Renal Disease Management",
+    "openalex_topic_score": 0.993,
+    "openalex_subfield": "Nephrology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10291",
+        "name": "Dialysis and Renal Disease Management",
+        "score": 0.993
+      },
+      {
+        "id": "T10804",
+        "name": "Health Systems, Economic Evaluations, Quality of Life",
+        "score": 0.003
+      },
+      {
+        "id": "T10391",
+        "name": "Healthcare Policy and Management",
+        "score": 0.002
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:06.509Z",
+    "classified": true,
+    "title_ja": "日本における血液透析と腹膜透析の透析関連医療費",
+    "abstract_ja": "NDBオープンデータ（2014〜2024年度）の集計値から、腹膜透析（PD）と血液透析（HD）に関連する医療費を記述した。透析医療費の総額は2014年度の約1.06兆円から2024年度には約1.27兆円に達した。PD関連医療費は一貫して総額の約2%にとどまり、大半をHDが占めた。"
+  },
+  {
+    "id": "pmid-43081546",
+    "pubmed_id": "43081546",
+    "doi": "10.3390/jmahp14040068",
+    "title": "Per-Patient Medical Costs of Hemodialysis and Peritoneal Dialysis in Japan.",
+    "abstract": "Introduction: Dialysis therapy imposes a substantial economic burden, and data on per-patient medical costs between hemodialysis (HD) and peritoneal dialysis (PD) in Japan based on large-scale databases are limited. Methods: This retrospective cohort study used the JMDC medical institution database (April 2014 to December 2025). Patients with continuous monthly dialysis records for 24 months (n = 1922; HD: 1137, PD: 785) and 60 months (n = 239) were included. Per-patient medical costs were compared between the HD and PD groups. Results: In patients with 24-month dialysis records, monthly medical costs (mean ± SD) were 441,421 ± 136,209 JPY for the HD-only group and 378,038 ± 157,118 JPY for the PD-only group. Year 2 medical costs were 4,992,931 ± 1,718,757 JPY and 4,078,469 ± 2,009,366 JPY, respectively, with PD costs being approximately 18% lower than HD. Among PD patients, those in the non-APD group had lower monthly costs (319,731 JPY) compared with those who used APD for all 24 months (451,702 JPY). Conclusions: Per-patient medical costs for PD patients in Japan were lower than for HD patients. These findings show lower per-patient medical costs associated with PD and complement macro-level analyses using national databases.",
+    "authors": [
+      "Takami A",
+      "Terashima G",
+      "Shiotsuki Y",
+      "Kume H",
+      "Ishibashi Y"
+    ],
+    "journal": "Journal of market access & health policy",
+    "journal_issn": "2001-6689",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-25",
+    "analysis_methods": [],
+    "databases_used": [
+      "JMDC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 5.67,
+    "sjr_quartile": null,
+    "openalex_topic": "Dialysis and Renal Disease Management",
+    "openalex_topic_score": 0.998,
+    "openalex_subfield": "Nephrology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10291",
+        "name": "Dialysis and Renal Disease Management",
+        "score": 0.998
+      },
+      {
+        "id": "T10804",
+        "name": "Health Systems, Economic Evaluations, Quality of Life",
+        "score": 0
+      },
+      {
+        "id": "T10391",
+        "name": "Healthcare Policy and Management",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:06.748Z",
+    "classified": true,
+    "title_ja": "日本における血液透析と腹膜透析の患者あたり医療費",
+    "abstract_ja": "JMDC医療機関データベースで24か月連続の透析記録がある1,922例を対象に、血液透析（HD）と腹膜透析（PD）の患者あたり医療費を比較した。月額医療費はHD単独で約44万円、PD単独で約38万円で、2年目の医療費はPDがHDより約18%低かった。PD患者のうち自動腹膜透析を使わない群はさらに低額だった。"
+  },
+  {
+    "id": "pmid-43082216",
+    "pubmed_id": "43082216",
+    "doi": "10.1093/oncolo/oyag466",
+    "title": "Comorbidity Care Among Older Three-Year Cancer Survivors and Matched Noncancer Controls: Evidence from a Large Japanese Claims Database.",
+    "abstract": "Over 80% of older adults in Japan live with multimorbidity, associated with poor quality of life and increased mortality. US studies report less comorbidity care among cancer survivors than noncancer controls, but evidence from other countries remains limited. This descriptive study compared comorbidity care between older adults with and without cancer using Japanese claims data. Using the DeSC Japanese claims database (April 2014-August 2023), we identified patients with gastric, colorectal, lung, breast, or prostate cancer surviving ≥36 months without active malignancy or hospice-care 13-36 months post-diagnosis; chemotherapy or radiotherapy recipients were retained. Noncancer controls were matched 2:1 by age, sex, and region. Condition-related outpatient follow-up was defined as ≥ 2 qualifying outpatient visits during the 24-month assessment period for coronary artery disease, heart failure, chronic obstructive pulmonary disease and/or asthma, stroke/transient ischemic attack, and diabetes mellitus. The study included 79,797 unique cancer survivors across five overlapping cancer-type cohorts, analyzed separately by cancer type. Cancer survivors had lower follow-up rates than controls across all comorbidities and cancer types, with risk differences ranging from -0.9 to - 12.8 percentage points and risk ratios ranging from 0.853 to 0.991. Absolute differences were larger for lung, gastric, and colorectal cancer survivors and smaller for prostate cancer survivors; rankings by risk difference and odds ratio differed for some comorbidities. Older cancer survivors received less comorbidity care than controls, varying by cancer type. Patient-level research should determine whether stronger oncology-primary care collaboration could improve condition-related follow-up.",
+    "authors": [
+      "Itani Y",
+      "Lee K",
+      "Matsuoka A",
+      "Ando Y",
+      "Bando YK",
+      "Nagashima F",
+      "Sasaki T",
+      "Shimazu T",
+      "Tanaka C",
+      "Terada T",
+      "Tsubata Y",
+      "Umegaki H",
+      "Yamamoto H",
+      "Yamanaka T",
+      "Yanagawa M",
+      "Yokoyama T",
+      "Fujimori M"
+    ],
+    "journal": "The oncologist",
+    "journal_issn": "1549-490X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-25",
+    "analysis_methods": [],
+    "databases_used": [
+      "DeSC Healthcare"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 4.73,
+    "sjr_quartile": null,
+    "openalex_topic": "Cancer survivorship and care",
+    "openalex_topic_score": 0.513,
+    "openalex_subfield": "Oncology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10178",
+        "name": "Cancer survivorship and care",
+        "score": 0.513
+      },
+      {
+        "id": "T12246",
+        "name": "Chronic Disease Management Strategies",
+        "score": 0.324
+      },
+      {
+        "id": "T14078",
+        "name": "Multiple and Secondary Primary Cancers",
+        "score": 0.047
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:07.260Z",
+    "classified": true,
+    "title_ja": "高齢の3年がんサバイバーとマッチした非がん対照における併存疾患ケア：大規模日本レセプトデータベースによるエビデンス",
+    "abstract_ja": "DeSCデータベースで5種類のがんの3年以上サバイバー約8万人と、年齢・性・地域でマッチした非がん対照を比較し、冠動脈疾患・心不全・COPD・脳卒中・糖尿病の外来フォローアップを評価した。がんサバイバーは全ての併存疾患・がん種で対照よりフォローアップ率が低かった。差は肺がん・胃がん・大腸がんで大きく、前立腺がんで小さかった。"
+  },
+  {
+    "id": "pmid-43084150",
+    "pubmed_id": "43084150",
+    "doi": "10.1007/s40801-026-00597-z",
+    "title": "Asthma Medication Use Among Pregnant Women in Japan: A Large-Scale Claims Database Study.",
+    "abstract": "Maternal asthma is associated with adverse pregnancy outcomes, and guideline-concordant maintenance therapy, particularly inhaled corticosteroids (ICS), is recommended throughout pregnancy. However, real-world evidence on asthma medication use among pregnant women undergoing long-term asthma management in Japan remains limited. This study aimed to describe asthma medication use among pregnant women with asthma who had a live birth, using a large-scale administrative claims database in Japan. We conducted a utilization study between January 2005 and July 2023 using data from the JMDC Inc. administrative claims database. Pregnancies ending in live births and linked to infants (delivery ≥ 2010) in women aged 15-49 years were identified using previously developed algorithms. Asthma was defined by ICD-10 codes J45-J46 plus long-term ICS-based management. We described the prevalence of class-specific asthma medication use across 90 days before pregnancy onset, during each trimester, and 90 days postpartum based on dispensing or claim records. We identified 2452 pregnancies among 2387 women with asthma and multiple ICS-containing inhalation uses (mean maternal age [standard deviation] 34.0 [4.4] years). Among women receiving long-term asthma management, the use of any asthma medication declined from 100% in the pre-pregnancy period (by definition) to 73.8% in the first trimester, 55.8% in the second trimester, 51.1% in the third trimester, and 50.9% postpartum. Similarly, the proportion of pregnant women using ICS-containing medications declined from 100% before pregnancy to 70.9%, 52.7%, 48.1%, and 46.0% across the corresponding periods. Use of adjunctive medications (including tulobuterol patches, leukotriene receptor antagonists, sustained-release theophylline, short-acting β2-agonists, and systemic corticosteroids) was markedly lower during pregnancy than before pregnancy. Asthma medication use declined from early to mid-pregnancy, whereas ICS-based therapy remained the predominant maintenance treatment throughout the perinatal period. These findings support continued guideline-concordant management during pregnancy and highlight the need for attention to unintended treatment interruption when pregnancy is recognized.",
+    "authors": [
+      "Kondo T",
+      "Nakashita M",
+      "Obara T",
+      "Ariyama T",
+      "Inoue E",
+      "Sugidachi S",
+      "Ishikawa T",
+      "Kunitoki T",
+      "Obara R",
+      "Morishita K",
+      "Noda A",
+      "Adomi M",
+      "Sakai T",
+      "Hara A"
+    ],
+    "journal": "Drugs - real world outcomes",
+    "journal_issn": "2199-1154",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-25",
+    "analysis_methods": [],
+    "databases_used": [
+      "JMDC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 2.65,
+    "sjr_quartile": null,
+    "openalex_topic": "Pregnancy and Medication Impact",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Public Health, Environmental and Occupational Health",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11964",
+        "name": "Pregnancy and Medication Impact",
+        "score": 0.999
+      },
+      {
+        "id": "T10051",
+        "name": "Asthma and respiratory diseases",
+        "score": 0
+      },
+      {
+        "id": "T12230",
+        "name": "Cardiovascular Issues in Pregnancy",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:07.764Z",
+    "classified": true,
+    "title_ja": "日本の妊婦における喘息治療薬の使用：大規模レセプトデータベース研究",
+    "abstract_ja": "JMDCレセプトデータベースで、吸入ステロイドによる長期管理中の喘息女性の生児出産2,452妊娠を対象に、妊娠前後の喘息治療薬の使用を記述した。何らかの喘息治療薬の使用は妊娠前100%から第1三半期73.8%、第3三半期51.1%に低下した。妊娠中も吸入ステロイドが主な維持療法であったが、妊娠判明時の意図しない治療中断に注意が必要である。"
+  },
+  {
+    "id": "pmid-43084399",
+    "pubmed_id": "43084399",
+    "doi": "10.1097/TA.0000000000005252",
+    "title": "Hospital volume and outcomes in after-hours emergency general surgery: a nationwide retrospective cohort study.",
+    "abstract": "High-volume hospitals are associated with better outcomes in some surgical fields, including emergency general surgery (EGS). However, the association of hospital volume with outcomes in after-hours EGS remains unclear. This study aimed to evaluate the association between hospital-year volume of after-hours EGS and in-hospital mortality and total healthcare costs. We conducted a nationwide retrospective cohort study using the Japanese Diagnosis Procedure Combination database. We included patients aged ≥16 years who were directly admitted from outpatient settings and underwent after-hours EGS on or the day after admission between April 2014 and March 2023. The primary outcome was in-hospital mortality; the secondary outcome was total healthcare costs during hospitalization. Associations were evaluated using mixed-effects models. Hospital-year volume was analyzed continuously using natural cubic splines and categorically (1-19, 20-49, 50-99, and ≥100 cases/year). Overall, 235,465 patients were included. In the mixed-effects logistic regression model, each 10-case increase in hospital-year volume was associated with lower in-hospital mortality (adjusted odds ratio [aOR], 0.97; 95% confidence interval [CI], 0.96-0.98; p<0.001). Spline analyses showed that the adjusted odds of in-hospital mortality generally decreased with increasing hospital-year volume, although this decline became less pronounced at higher-volume levels. Adjusted healthcare costs decreased across most of the volume range before increasing slightly at the highest levels. Compared with 1 to 19 cases/year, the aORs for in-hospital mortality were 0.77 (95% CI, 0.71-0.83), 0.72 (95% CI, 0.66-0.78), and 0.66 (95% CI, 0.59-0.74) for 20-49, 50-99, and ≥100 cases/year, respectively (all p<0.001). The corresponding adjusted relative costs were 0.99 (95% CI, 0.99-1.00; p=0.205), 0.98 (95% CI, 0.97-0.99; p=0.001), and 0.97 (95% CI, 0.96-0.99; p<0.001). Higher hospital-year after-hours EGS volume was associated with lower in-hospital mortality and modestly lower healthcare costs. These associations varied across the volume range. Prognostic/epidemiological; Level III.",
+    "authors": [
+      "Hoshi H",
+      "Akutsu T",
+      "Fushimi K",
+      "Suzuki K",
+      "Okuzawa H",
+      "Narita Y",
+      "Suzuki M",
+      "Morishita K"
+    ],
+    "journal": "The journal of trauma and acute care surgery",
+    "journal_issn": "2163-0763",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-25",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "医療の質・アクセスの格差",
+      "治療効果・有効性",
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 3.58,
+    "sjr_quartile": null,
+    "openalex_topic": "Trauma and Emergency Care Studies",
+    "openalex_topic_score": 0.505,
+    "openalex_subfield": "Emergency Medicine",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11467",
+        "name": "Trauma and Emergency Care Studies",
+        "score": 0.505
+      },
+      {
+        "id": "T11095",
+        "name": "Emergency and Acute Care Studies",
+        "score": 0.216
+      },
+      {
+        "id": "T12174",
+        "name": "Hospital Admissions and Outcomes",
+        "score": 0.148
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:08.254Z",
+    "classified": true,
+    "title_ja": "時間外の緊急一般外科手術における病院手術件数と転帰：全国後方視的コホート研究",
+    "abstract_ja": "DPCデータベースで2014〜2023年に時間外の緊急一般外科手術を受けた235,465例を対象に、病院の年間症例数と院内死亡・総医療費の関連を混合効果モデルで評価した。症例数が10件増えるごとに院内死亡は低下し（調整OR 0.97）、年間100件以上の病院では1〜19件に比べOR 0.66だった。高症例数の病院では医療費もやや低かった。"
+  },
+  {
+    "id": "pmid-43084475",
+    "pubmed_id": "43084475",
+    "doi": "10.1371/journal.pone.0363538",
+    "title": "Real-world prescribing patterns of hormonal therapy for dysmenorrhea and endometriosis in Japan: A retrospective cohort study using a nationwide claims database.",
+    "abstract": "Dysmenorrhea and endometriosis impose a substantial burden on women of reproductive age. Hormonal therapy with low-dose estrogen-progestin combinations (LEP) and dienogest (DNG) is the mainstay of pharmacotherapy in Japan, yet real-world data on regimen-specific prescribing patterns remain limited. Using the Japan Medical Data Center (JMDC) Claims Database, we conducted a retrospective cohort study of women aged under 40 years who newly initiated LEP or DNG for dysmenorrhea or endometriosis between January and June 2023. Patients were followed for 12 months to assess the single-regimen prescribing pattern, regimen transition patterns, proportion of days covered (PDC), and use of continuous-administration LEP formulations. The analytic cohort comprised 16,176 patients. The most common initial regimen was ultra-low-dose fourth-generation LEP (ULD-4; 44.2%), followed by ultra-low-dose first-generation LEP (ULD-1; 20.8%), low-dose LEP (LD; 14.4%), DNG 1 mg/day (9.0%), ultra-low-dose second-generation LEP (ULD-2;4.4%), and DNG 2 mg/day (7.1%). A single-regimen prescribing pattern was observed in 84.3% of patients. This proportion was highest for DNG 2 mg/day (89.4%) and ULD-4 (87.9%), and lowest for ULD-1 (76.4%). Among patients who switched regimens, dose escalation within DNG (58.4% of DNG 1 mg/day switchers) and transition to ULD regimens from LD (80.6%) were the predominant patterns. The overall mean PDC was 64.8% ± 34.2%, with 23.6% of patients having a PDC below 30%. Approximately one in five patients (19.8%) received an LEP formulation approved for continuous administration during follow-up; among those prescribed Jemina, which can be used either continuously or cyclically, 53.4% used it continuously. These findings provide a nationwide benchmark of claims-based prescribing patterns and prescription persistence, highlighting both the high proportion of patients with a single-regimen prescribing pattern for DNG 2 mg/day and ULD-4 and the considerable proportion of patients with limited prescription coverage (PDC below 30%), a pattern that claims data alone cannot attribute to treatment discontinuation, adverse effects, or poor adherence.",
+    "authors": [
+      "Nakagomi A",
+      "Yoshihara T",
+      "Arita H",
+      "Tanaka K",
+      "Ono Y",
+      "Yoshino O"
+    ],
+    "journal": "PloS one",
+    "journal_issn": "1932-6203",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-25",
+    "analysis_methods": [],
+    "databases_used": [
+      "JMDC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 4.39,
+    "sjr_quartile": null,
+    "openalex_topic": "Endometriosis Research and Treatment",
+    "openalex_topic_score": 0.695,
+    "openalex_subfield": "Reproductive Medicine",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10935",
+        "name": "Endometriosis Research and Treatment",
+        "score": 0.695
+      },
+      {
+        "id": "T12054",
+        "name": "Menstrual Health and Disorders",
+        "score": 0.273
+      },
+      {
+        "id": "T10600",
+        "name": "Reproductive Health and Contraception",
+        "score": 0.009
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:08.513Z",
+    "classified": true,
+    "title_ja": "日本における月経困難症・子宮内膜症に対するホルモン療法の実臨床での処方パターン：全国レセプトデータベースを用いた後方視的コホート研究",
+    "abstract_ja": "JMDCレセプトデータベースで2023年前半にLEPまたはジエノゲストを新規開始した40歳未満の女性16,176例を12か月追跡し、処方パターンを記述した。初回は超低用量第4世代LEPが44.2%で最多で、84.3%が単一レジメンで経過した。平均PDCは64.8%で、23.6%はPDCが30%未満だった。"
+  },
+  {
+    "id": "pmid-43084821",
+    "pubmed_id": "43084821",
+    "doi": "10.1097/WNF.0000000000000718",
+    "title": "Unveiling the Weber Effect and Prescription Behavior Bias: A Pharmacoepidemiological Analysis of Levetiracetam and Lacosamide Using the Japanese Adverse Drug Event Report (JADER) Database.",
+    "abstract": "Spontaneous reporting systems (SRSs) are essential for pharmacovigilance, but signal detection is frequently confounded by prescription behavior biases and artifactual reporting surges. We evaluated the chronological trends of reporting odds ratios (RORs) for levetiracetam and lacosamide in the Japanese Adverse Drug Event Report (JADER) database to elucidate how pharmaceutical life cycle management (LCM) strategies and generic switching influence spontaneous reporting behaviors. This retrospective observational study utilized JADER (N=903,185 unique patients). Target adverse events (AEs) were defined using MedDRA Preferred Terms (psychiatric AEs for levetiracetam, n=6920; cardiovascular/neurological AEs for lacosamide, n=1939). Adjusted RORs were calculated chronologically using multivariable logistic regression, controlling for age, sex, and concomitant valproate use. Multivariable analysis revealed significant signal detection for levetiracetam (adjusted ROR: 5.09, 95% CI: 4.25-6.11) and lacosamide (adjusted ROR: 5.19, 95% CI: 4.35-6.19). Chronologically, both exhibited massive year 0 spikes during mandatory early vigilance. Secondary and tertiary peaks occurred synchronously at years 3 to 4 and years 7 to 9, aligning with pediatric indication expansions, dry syrup rollouts, and new guideline recommendations. Furthermore, levetiracetam demonstrated a distinctive quaternary spike in year 12 (adjusted ROR: 16.25, 95% CI: 9.91-26.67), corresponding perfectly with extensive generic substitution. Fluctuations in safety signals are fundamentally shaped by institutional milestones, promotional waves, and generic-switching-induced nocebo effects, rather than changes in inherent drug toxicity. Integrating these prescription behavior biases is essential for accurate pharmacovigilance signal interpretation.",
+    "authors": [
+      "Tanaka K",
+      "Sato Y"
+    ],
+    "journal": "Clinical neuropharmacology",
+    "journal_issn": "1537-162X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-25",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [],
+    "study_design": "症例対照研究",
+    "research_categories": [
+      "安全性・副作用",
+      "方法論・バリデーション"
+    ],
+    "impact_factor": 1.74,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.999
+      },
+      {
+        "id": "T11649",
+        "name": "Pharmaceutical industry and healthcare",
+        "score": 0
+      },
+      {
+        "id": "T11819",
+        "name": "Data-Driven Disease Surveillance",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:09.108Z",
+    "classified": true,
+    "title_ja": "ウェーバー効果と処方行動バイアスの解明：JADERを用いたレベチラセタムとラコサミドの薬剤疫学的解析",
+    "abstract_ja": "JADERを用いてレベチラセタムとラコサミドの報告オッズ比の経年推移を解析し、製品ライフサイクル戦略や後発品切り替えが自発報告に与える影響を検討した。両剤とも発売初年の早期安全性監視期に報告が急増し、小児適応拡大や剤形追加の時期にも山がみられた。レベチラセタムでは後発品切り替え時期に再び急増しており、シグナルの変動は薬剤毒性より制度的要因に左右されると示唆された。"
+  },
+  {
+    "id": "pmid-43085955",
+    "pubmed_id": "43085955",
+    "doi": "10.1248/bpb.b26-00317",
+    "title": "Comprehensive Analysis of Antidepressant Dosing and Prescription Patterns in Relation to Type 2 Diabetes Mellitus Risk in Patients with Depression.",
+    "abstract": "It remains unclear as to whether treatment modifications such as polypharmacy independently contribute to the risk of type 2 diabetes mellitus (T2DM). Moreover, studies have not comprehensively investigated the effect of antidepressant doses in patients. This study aimed to evaluate the association between multiple aspects of antidepressant use, including mean daily dose, the number of different antidepressants, and the risk of T2DM. This nested case-control study was conducted using a health-insurance-claims database in Japan. A cohort of 32988 patients with depression who were prescribed antidepressants at least once between January 2005 and June 2017 was identified. During the follow-up for a mean of 2.5 years, 1505 T2DM cases were identified (incidence rate of 1.81 per 100 person-years). The estimated adjusted OR (95% confidence interval (CI)) of T2DM for current antidepressant use was 1.38 [1.20-1.58]. A statistically significant dose-dependent trend was observed between higher antidepressant exposure and an increased risk of T2DM (p for trend = 0.02), although the adjusted OR for the medium/high daily dose category slightly crossed unity (1.44, 95% CI: 0.98-2.12). In contrast, there was no significant association or trend found for the number of antidepressant types (p for trend = 0.54) or treatment modification patterns (within-class switch, cross-class switch, or add-on therapy). Overall pharmacological dose intensity, rather than prescription complexity or polypharmacy, is the principal factor associated with T2DM risk among antidepressant users. Clinicians should carefully monitor metabolic indicators when higher dose intensity is required.",
+    "authors": [
+      "Hasebe I",
+      "Ikuta K",
+      "Nakagawa S",
+      "Momo K",
+      "Shigetsura Y",
+      "Hira D",
+      "Terada T"
+    ],
+    "journal": "Biological & pharmaceutical bulletin",
+    "journal_issn": "1347-5215",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-25",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "健康保険レセプトデータベース"
+    ],
+    "study_design": "症例対照研究",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 2.1,
+    "sjr_quartile": null,
+    "openalex_topic": "Treatment of Major Depression",
+    "openalex_topic_score": 0.91,
+    "openalex_subfield": "Pharmacology (medical)",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11071",
+        "name": "Treatment of Major Depression",
+        "score": 0.91
+      },
+      {
+        "id": "T10496",
+        "name": "Pharmaceutical Practices and Patient Outcomes",
+        "score": 0.016
+      },
+      {
+        "id": "T10401",
+        "name": "Diabetes Treatment and Management",
+        "score": 0.013
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:09.587Z",
+    "classified": true,
+    "title_ja": "うつ病患者における抗うつ薬の用量・処方パターンと2型糖尿病リスクの包括的解析",
+    "abstract_ja": "日本の健康保険レセプトデータベースで抗うつ薬を処方されたうつ病患者32,988例を対象にネステッド症例対照研究を行い、2型糖尿病リスクを評価した。抗うつ薬の現使用は2型糖尿病リスク上昇と関連し（調整OR 1.38）、用量依存的な傾向がみられた。一方、抗うつ薬の種類数や切り替え・追加などの処方変更とは関連がなかった。"
+  },
+  {
+    "id": "pmid-43077157",
+    "pubmed_id": "43077157",
+    "doi": "10.1007/s10157-026-02965-z",
+    "title": "Impact of achieving target serum uric acid levels ≤6.0 mg/dL on renal function decline and cardiovascular events in individuals with hyperuricemia: a JMDC database study.",
+    "abstract": "Urate-lowering therapy (ULT) is standard hyperuricemia treatment. The effectiveness of achieving the guideline-recommended serum uric acid (sUA) target (≤6.0 mg/dL) in reducing chronic kidney disease (CKD) and cardiovascular outcomes remains unclear. This retrospective cohort study used a Japanese claims database to determine whether achieving target sUA levels is associated with reduced adverse clinical outcomes. Individuals with baseline sUA ≥8.0 mg/dL were stratified into three groups based on status at follow-up (closest date to 365 days): ULT and sUA ≤6.0 mg/dL; ULT and sUA >6.0 mg/dL; non-ULT and sUA ≥8.0 mg/dL. We assessed annual estimated glomerular filtration rate (eGFR) slope, 5-year risks of CKD, and cardiovascular composite events. Among 143,244 individuals (mean age 44.6 years, 97.0% male), achieving target sUA (≤6.0 mg/dL) significantly reduced the risks of gout (adjusted hazard ratio 0.48; 95% confidence interval 0.40, 0.57) and type 2 diabetes (0.87; 0.76, 0.99) vs. the non-ULT group. Individuals not reaching target sUA despite ULT had higher risks of CKD (1.28; 1.08, 1.53) vs. the non-ULT group. Within the ULT cohort, reaching ≤6.0 mg/dL significantly lowered the risk of gout (0.59; 0.49, 0.71), CKD (0.70; 0.53, 0.94), and cardiovascular composite events (0.83; 0.70, 1.00) vs. having sUA >6.0 mg/dL. Annual eGFR slopes showed no significant intergroup differences. Individuals with hyperuricemia achieving sUA ≤6.0 mg/dL had lower risks of CKD and cardiovascular events than those who did not. Reaching this target may provide significant clinical benefit beyond the management of gout symptoms, warranting verification in further studies. UMIN000057910.",
+    "authors": [
+      "Kinjo T",
+      "Beppu T",
+      "Iwashita A",
+      "Kanda S",
+      "Konta T"
+    ],
+    "journal": "Clinical and experimental nephrology",
+    "journal_issn": "1437-7799",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-24",
+    "analysis_methods": [
+      "生存時間分析"
+    ],
+    "databases_used": [
+      "JMDC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性"
+    ],
+    "impact_factor": 2.72,
+    "sjr_quartile": null,
+    "openalex_topic": "Gout, Hyperuricemia, Uric Acid",
+    "openalex_topic_score": 1,
+    "openalex_subfield": "Nephrology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11139",
+        "name": "Gout, Hyperuricemia, Uric Acid",
+        "score": 1
+      },
+      {
+        "id": "T10408",
+        "name": "Chronic Kidney Disease and Diabetes",
+        "score": 0
+      },
+      {
+        "id": "T10606",
+        "name": "Kidney Stones and Urolithiasis Treatments",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:02.394Z",
+    "classified": true,
+    "title_ja": "高尿酸血症における血清尿酸値6.0 mg/dL以下の達成が腎機能低下と心血管イベントに与える影響：JMDCデータベース研究",
+    "abstract_ja": "JMDCデータベースで血清尿酸値8.0 mg/dL以上の143,244人を、尿酸降下療法と1年後の尿酸値で3群に分けて5年間の転帰を比較した。尿酸降下療法群内では6.0 mg/dL以下の達成が痛風、CKD（HR 0.70）、心血管複合イベントのリスク低下と関連した。治療しても目標未達の群は非治療群よりCKDリスクが高かった。"
+  },
+  {
+    "id": "pmid-43077435",
+    "pubmed_id": "43077435",
+    "doi": "10.1371/journal.pone.0363451",
+    "title": "Add-on DMARDs and interstitial lung disease in methotrexate-treated rheumatoid arthritis: A prevalent new-user design study using a large regional Japanese claims database.",
+    "abstract": "Rheumatoid arthritis (RA) is a chronic autoimmune disease characterized by joint inflammation, destruction, and systemic complications including interstitial lung disease (ILD). We conducted a prevalent new-user design study using the Shizuoka Kokuho Database in Japan to examine ILD incidence after addition of non-methotrexate (MTX) disease-modifying antirheumatic drugs (DMARDs) to MTX therapy. Patients receiving sulfasalazine, tacrolimus hydrate, etanercept, iguratimod, bucillamine, or denosumab were compared with time-conditioned MTX controls using propensity score matching. Death was treated as a competing event. Among 63,952 patients with RA, 11,430 who received MTX were included in the source cohort. Gray's test indicated higher cumulative ILD incidence for sulfasalazine, tacrolimus hydrate, and bucillamine than for their matched controls (p = 0.0034, 0.0393, and 0.0477, respectively). Corresponding cause-specific hazard ratios were 1.79 (95% CI 1.21-2.66), 1.53 (1.02-2.31), and 1.75 (0.998-3.07), respectively. These findings are exploratory associations and do not establish drug-specific causality.",
+    "authors": [
+      "Funaki D",
+      "Nakatani E",
+      "Miyashita K",
+      "Minowa K",
+      "Watanabe R",
+      "Miyakoshi A",
+      "Kaneda H",
+      "Hozumi H",
+      "Sugawara A",
+      "Tanaka Y"
+    ],
+    "journal": "PloS one",
+    "journal_issn": "1932-6203",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-24",
+    "analysis_methods": [
+      "傾向スコア (PSM/IPTW)",
+      "生存時間分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "静岡県国民健康保険データベース（Shizuoka Kokuho Database）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 4.39,
+    "sjr_quartile": null,
+    "openalex_topic": "Rheumatoid Arthritis Research and Therapies",
+    "openalex_topic_score": 0.993,
+    "openalex_subfield": "Rheumatology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10200",
+        "name": "Rheumatoid Arthritis Research and Therapies",
+        "score": 0.993
+      },
+      {
+        "id": "T10870",
+        "name": "Interstitial Lung Diseases and Idiopathic Pulmonary Fibrosis",
+        "score": 0.005
+      },
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:04.254Z",
+    "classified": true,
+    "title_ja": "メトトレキサート治療中の関節リウマチにおける追加DMARDsと間質性肺疾患：大規模地域レセプトデータベースを用いたprevalent new-userデザイン研究",
+    "abstract_ja": "静岡国保データベースでメトトレキサート治療中の関節リウマチ患者を対象に、非MTX系DMARDs追加後の間質性肺疾患（ILD）発生を傾向スコアマッチングと競合リスク解析で評価した。サラゾスルファピリジン、タクロリムス、ブシラミンの追加でILD累積発生率が対照より高かった。いずれも探索的な関連であり、薬剤特異的な因果関係は示していない。"
+  },
+  {
+    "id": "pmid-43077743",
+    "pubmed_id": "43077743",
+    "doi": "10.1016/j.ctarc.2026.101535",
+    "title": "Current status of olaparib treatment based on the Japanese electronic medical record database.",
+    "abstract": "Olaparib is widely used to treat breast and ovarian cancers; however, real-world safety data remain limited. This study aimed to assess the clinical use and adverse events of olaparib in breast and ovarian cancers in Japan. We analyzed big data from the DATuM IDEATM electronic medical records and claims data from 1,539,946 individuals collected by the Japan Medical Association Medical Information Management Organization. Among them, 94 patients with breast cancer and 466 patients with ovarian cancer treated with olaparib were included in the study. Real-world treatment patterns and adverse events in breast cancer were assessed and compared to those with ovarian cancer. Median ages were 51.5 years for breast cancer and 63.0 years for ovarian cancer, with median treatment durations of 336.0 and 395.5 days, respectively. Grade 3 + 4 hematologic toxicities, including neutropenia (17.2%), thrombocytopenia (1.1%), and anemia (22.6%), were less frequent in patients with breast cancer than in those with ovarian cancer. Blood transfusions were required in 12.8% of patients with breast cancer and were significantly associated with age ≥65 years [hazard ratio (HR) = 1.91, 95% confidence interval (CI): 1.12-3.25; p = 0.017] and serum creatinine >0.79 mg/dL (HR = 2.12, 95% CI: 1.17-3.86; p = 0.014). Nausea and vomiting occurred in 16.0% of patients with breast cancer, and antiemetics were prescribed to 66.0%. In routine practice, careful monitoring for anemia is warranted, particularly in older patients and those with mild renal dysfunction during olaparib treatment.",
+    "authors": [
+      "Kawai M",
+      "Kazato T",
+      "Kiyosaki W",
+      "Matsumoto K",
+      "Tanaka T",
+      "Motoi F"
+    ],
+    "journal": "Cancer treatment and research communications",
+    "journal_issn": "2468-2942",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-24",
+    "analysis_methods": [
+      "生存時間分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "DATuM IDEA®電子カルテデータベース（日本医師会医療情報管理機構）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "安全性・副作用"
+    ],
+    "impact_factor": 4.93,
+    "sjr_quartile": null,
+    "openalex_topic": "PARP inhibition in cancer therapy",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Oncology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11914",
+        "name": "PARP inhibition in cancer therapy",
+        "score": 0.999
+      },
+      {
+        "id": "T12829",
+        "name": "Advanced Breast Cancer Therapies",
+        "score": 0
+      },
+      {
+        "id": "T10769",
+        "name": "BRCA gene mutations in cancer",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:12:04.771Z",
+    "classified": true,
+    "title_ja": "日本の電子カルテデータベースに基づくオラパリブ治療の現状",
+    "abstract_ja": "日本医師会医療情報管理機構のDATuM IDEA電子カルテ・レセプトデータで、オラパリブを投与された乳がん94例と卵巣がん466例の治療実態と有害事象を解析した。乳がんでは卵巣がんに比べグレード3以上の血液毒性が少なかったが、12.8%に輸血を要した。輸血は65歳以上と血清クレアチニン高値と関連した。"
+  },
+  {
+    "id": "pmid-43070146",
+    "pubmed_id": "43070146",
+    "doi": "10.1002/jhbp.70230",
+    "title": "Association Between Intraoperative Blood Loss and Severe Postoperative Complications After Right Hepatectomy for Biliary Tract Cancer: A Nationwide Study Using the Japanese National Clinical Database.",
+    "abstract": "Right hepatectomy with bile duct resection (H15678-B) is a commonly performed procedure for biliary tract cancer but remains highly invasive. Although intraoperative blood loss increases surgical risk, the threshold required to avoid fatal postoperative outcomes remains unknown. Patients who underwent H15678-B for biliary tract cancer registered in the Japanese National Clinical Database between 2019 and 2023 were retrospectively reviewed. The association between intraoperative blood loss and severe postoperative complications (Clavien-Dindo Grade ≥ IV) was evaluated using multivariable logistic regression. Thin plate regression splines were used to flexibly model potential nonlinearities and estimate the dose-response associations. A total of 1255 patients were included. The median (interquartile range) intraoperative blood loss was 870 (512-1396) mL. Severe postoperative complications occurred in 108 (8.6%) patients, including 84 surgical deaths. Thin plate regression splines demonstrated an approximately linear association on the logit scale between intraoperative blood loss and severe postoperative complications without a discrete inflection point indicating a safety threshold. Intraoperative blood loss was associated with a greater risk of severe complications after H15678-B, and no safety threshold could be identified. Minimizing blood loss at every stage of surgery may be more important than aiming for a specific target.",
+    "authors": [
+      "Kawakatsu S",
+      "Endo H",
+      "Imaizumi T",
+      "Ebata T",
+      "Yamamoto H",
+      "Mizuno T",
+      "Onoe S",
+      "Komatsu S",
+      "Ueno H",
+      "Shirabe K",
+      "Nakamura M",
+      "Otsuka M"
+    ],
+    "journal": "Journal of hepato-biliary-pancreatic sciences",
+    "journal_issn": "1868-6982",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-23",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "NCD"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 2.02,
+    "sjr_quartile": null,
+    "openalex_topic": "Cholangiocarcinoma and Gallbladder Cancer Studies",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Surgery",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11364",
+        "name": "Cholangiocarcinoma and Gallbladder Cancer Studies",
+        "score": 0.999
+      },
+      {
+        "id": "T10518",
+        "name": "Gallbladder and Bile Duct Disorders",
+        "score": 0.001
+      },
+      {
+        "id": "T12460",
+        "name": "Pediatric Hepatobiliary Diseases and Treatments",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:11:53.292Z",
+    "classified": true,
+    "title_ja": "胆道がんに対する右肝切除術における術中出血量と重篤な術後合併症の関連：NCDを用いた全国研究",
+    "abstract_ja": "NCDに2019〜2023年に登録された胆道がんに対する肝外胆管切除を伴う右肝切除1,255例を解析した。重篤な術後合併症（Clavien-Dindo IV以上）は8.6%に生じ、術中出血量とほぼ直線的に関連した。安全とみなせる出血量の閾値は見いだせず、全過程での出血最小化が重要と考えられた。"
+  },
+  {
+    "id": "pmid-43070998",
+    "pubmed_id": "43070998",
+    "doi": "10.5271/sjweh/242982",
+    "title": "Low back pain consultations shortly after entering employment and subsequent job turnover among young Japanese workers: A cohort study.",
+    "abstract": "Low-back pain (LBP) that develops during the early stages of employment may adversely affect continued employment. However, whether healthcare utilization for LBP shortly after entering employment is associated with subsequent job turnover remains unclear. This study examined the association between LBP-related healthcare utilization and employment turnover among young Japanese workers. This retrospective cohort study used a multicompany medical claims database linked to occupational information and employment status. Overall, 32 749 workers aged 18-23 years were followed from employment entry until job turnover (withdrawal from employer-sponsored health insurance) or 31 March 2024. LBP consultation status was treated as a time-dependent exposure and categorized as no LBP consultation, initial consultation only, or repeated consultations. Associations with job turnover were examined using Cox proportional hazards regression models with time-dependent LBP consultation status, adjusted for age, sex, and occupational category. During follow-up (median, 385 days), 6258 job turnover events were observed. Compared with workers without LBP consultations, the adjusted hazard ratios for job turnover were 1.23 [95% confidence interval (CI) 1.07-1.41] among workers with an initial consultation only and 1.57 (95% CI 1.31-1.88) among those with repeated consultations. No significant interaction was observed between LBP consultation status and occupational category (P=0.15). LBP-related healthcare utilization shortly after entering employment was associated with subsequent job turnover among young Japanese workers. Repeated consultations for LBP may be an early indicator of increased job turnover risk. These findings suggest the potential importance of workplace strategies to prevent and manage LBP and to support continued employment; however, further research is needed.",
+    "authors": [
+      "Tani N",
+      "Yamamoto T",
+      "Fujimoto K",
+      "Nagata M",
+      "Fujino Y",
+      "Ebara T"
+    ],
+    "journal": "Scandinavian journal of work, environment & health",
+    "journal_issn": "1795-990X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-23",
+    "analysis_methods": [
+      "生存時間分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "職業情報・雇用状態と連結した複数企業の医療レセプトデータベース"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "疾病負荷・自然歴",
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 5.88,
+    "sjr_quartile": null,
+    "openalex_topic": "Musculoskeletal pain and rehabilitation",
+    "openalex_topic_score": 0.855,
+    "openalex_subfield": "Physical Therapy, Sports Therapy and Rehabilitation",
+    "openalex_field": "Health Professions",
+    "openalex_topics": [
+      {
+        "id": "T10084",
+        "name": "Musculoskeletal pain and rehabilitation",
+        "score": 0.855
+      },
+      {
+        "id": "T11084",
+        "name": "Workplace Health and Well-being",
+        "score": 0.073
+      },
+      {
+        "id": "T13315",
+        "name": "Occupational Health and Safety in Workplaces",
+        "score": 0.038
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:11:59.625Z",
+    "classified": true,
+    "title_ja": "就職直後の腰痛受診とその後の離職：日本の若年労働者のコホート研究",
+    "abstract_ja": "職業情報と連結した複数企業のレセプトデータベースで、18〜23歳の新規就職者32,749人を離職まで追跡した。腰痛受診のない人に比べ、初回受診のみの人の離職ハザード比は1.23、反復受診の人は1.57だった。就職初期の腰痛の反復受診は離職リスクの早期指標となりうる。"
+  },
+  {
+    "id": "pmid-43069368",
+    "pubmed_id": "43069368",
+    "doi": "10.1007/s00380-026-02782-0",
+    "title": "Corticosteroid regimens and clinical courses during tapering in patients with cardiac sarcoidosis: insights from a nationwide JROAD-DPC database.",
+    "abstract": "Corticosteroid therapy remains the cornerstone of treatment for cardiac sarcoidosis (CS). Nevertheless, data on the optimal initial dosage, appropriate tapering schedules, and suitable maintenance dosages remain limited. This study sought to characterize real-world corticosteroid therapy regimens and the clinical course during corticosteroid tapering in patients with CS. From the Japanese Diagnosis Procedure Combination database, 6282 hospitalized patients with CS were identified between 2012 and 2022. Among them, 3067 patients who were newly initiated on corticosteroid therapy during hospitalization were analyzed. Corticosteroid dosing patterns and clinical outcomes during tapering were evaluated. The mean age was 63 ± 11 years and 62.0% were female. The mean initial corticosteroid dose was 30.3 ± 6.9 mg/day. Corticosteroid dose was gradually tapered to 21.4 ± 9.8, 15.7 ± 6.9, 12.2 ± 5.7, 10.4 ± 5.0, 9.3 ± 4.5, and 9.0 ± 4.6 mg/day at 30, 60, 90, 120, 150, and 180 days, respectively. By day 180, 83.7% of patients were maintained on ≤10 mg/day. During corticosteroid tapering, 17.1% of patients required corticosteroid dose escalation. During follow-up, 965 patients (31.5%) were rehospitalized; among them, 48.0% required corticosteroid escalation and 2.6% received second-line immunosuppressive therapy. In contemporary clinical practice, most patients with CS are initiated on approximately 30 mg/day of corticosteroids which are tapered to ≤10 mg/day within 6 months. However, a non-negligible number of patients required corticosteroid dose escalation, reflecting the challenges of long-term disease control and the need for close monitoring during corticosteroid tapering.",
+    "authors": [
+      "Kitai T",
+      "Sakamoto T",
+      "Yoshii T",
+      "Kurashima S",
+      "Irie Y",
+      "Moriuchi K",
+      "Amano M",
+      "Okada A",
+      "Amaki M",
+      "Kanzaki H",
+      "Izumi C"
+    ],
+    "journal": "Heart and vessels",
+    "journal_issn": "1615-2573",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-22",
+    "analysis_methods": [],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [
+      "JROAD-DPC"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "疾病負荷・自然歴"
+    ],
+    "impact_factor": 1.65,
+    "sjr_quartile": null,
+    "openalex_topic": "Sarcoidosis and Beryllium Toxicity Research",
+    "openalex_topic_score": 1,
+    "openalex_subfield": "Pulmonary and Respiratory Medicine",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11571",
+        "name": "Sarcoidosis and Beryllium Toxicity Research",
+        "score": 1
+      },
+      {
+        "id": "T12421",
+        "name": "Adrenal Hormones and Disorders",
+        "score": 0
+      },
+      {
+        "id": "T11909",
+        "name": "Histiocytic Disorders and Treatments",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-11-30T00:11:47.435Z",
+    "classified": true,
+    "title_ja": "心サルコイドーシス患者における副腎皮質ステロイドのレジメンと漸減中の臨床経過：全国JROAD-DPCデータベースによる知見",
+    "abstract_ja": "JROAD-DPCデータベースで2012〜2022年に入院中にステロイドを新規開始した心サルコイドーシス3,067例を解析した。初期投与量は平均約30 mg/日で、180日までに83.7%が10 mg/日以下に減量された。漸減中に17.1%で増量を要し、再入院例の約半数でも増量が必要だった。"
+  },
+  {
     "id": "pmid-43061204",
     "pubmed_id": "43061204",
     "doi": "10.3389/fphar.2026.1928236",
@@ -52265,18 +53542,18 @@
     "abstract_ja": "岐阜県一自治体のKDB（2008-2014年）で初回特定健診受診3,786人の特定保健指導効果を分析した。積極的支持・動機付け支持いずれの群でも体重・BMI・腹囲の改善が認められた。積極的支持群では予備群→非該当への移行率が最大80%近くに達し、特定保健指導の有効性が示された。",
     "classified": true,
     "openalex_topic": "Health Promotion and Cardiovascular Prevention",
-    "openalex_topic_score": 0.992,
+    "openalex_topic_score": 0.995,
     "openalex_subfield": "Public Health, Environmental and Occupational Health",
     "openalex_field": "Medicine",
     "openalex_topics": [
       {
         "id": "T14212",
         "name": "Health Promotion and Cardiovascular Prevention",
-        "score": 0.992
+        "score": 0.995
       },
       {
-        "id": "T10027",
-        "name": "Diabetes, Cardiovascular Risks, and Lipoproteins",
+        "id": "T13861",
+        "name": "Health and Lifestyle Studies",
         "score": 0.001
       },
       {
