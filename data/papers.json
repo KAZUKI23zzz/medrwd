@@ -1,5 +1,1315 @@
 [
   {
+    "id": "pmid-43144553",
+    "pubmed_id": "43144553",
+    "doi": "10.1093/jjco/hyag215",
+    "title": "Age-related variation in pharmaceutical expenditures and drug selection around the copayment threshold in breast cancer care: a nationwide analysis using NDB open data.",
+    "abstract": "In Japan's universal health insurance system, the proportion of copayment for medical expenses decreases at 70 years of age. The impact of this policy threshold on drug selection in breast cancer care remains unclear. This study examined nationwide prescription patterns across age groups with different copayment proportions. We analyzed pharmaceutical expenditures for 12 breast cancer-related drugs from 2017 to 2022, using the National Database of Health Insurance Claims Open Data. Age-specific expenditures across 5-year age groups were evaluated for four drugs targeting human epidermal growth factor receptor type 2-positive cancer and eight drugs targeting hormone receptor-positive cancer. The proportions of brand-name formulations and the expenditure ratios of high-cost drugs relative to the reference agents within each subtype were assessed. In total, expenditures for trastuzumab deruxtecan, trastuzumab emtansine, abemaciclib, and palbociclib increased, whereas expenditures for brand-name drugs decreased from 2017 to 2022; e.g., brand-name trastuzumab, from 36.9 to 7.8 billion yen. Oral hormonal drugs demonstrated a gap in the proportions of brand-name formulations between patients aged 65-69 and 70-74 years: anastrozole, 37% vs. 40%; exemestane, 47% vs. 52%; letrozole, 46% vs. 49%; tamoxifen, 32% vs. 35%; and toremifene, 51% vs. 55% in 2022. Regarding the expenditure ratios for high-cost drugs, no increased gaps were observed at the age of 70. Differences in copayment proportions across age groups might be associated with the selection of clinically interchangeable brand-name versus generic formulations but appear to have limited influence on the use of high-cost therapies for breast cancer treatment.",
+    "authors": [
+      "Konishi T",
+      "Tanabe M"
+    ],
+    "journal": "Japanese journal of clinical oncology",
+    "journal_issn": "1465-3621",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-06",
+    "analysis_methods": [],
+    "databases_used": [
+      "NDBオープンデータ"
+    ],
+    "additional_data_sources": [],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 2.53,
+    "sjr_quartile": null,
+    "openalex_topic": null,
+    "openalex_topic_score": null,
+    "openalex_subfield": null,
+    "openalex_field": null,
+    "openalex_topics": null,
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:17.673Z",
+    "classified": true,
+    "title_ja": "乳がん診療における自己負担割合の境界前後での薬剤費と薬剤選択の年齢差：NDBオープンデータを用いた全国解析",
+    "abstract_ja": "NDBオープンデータ（2017-2022年）を用い、乳がん関連12薬剤の年齢階級別薬剤費を分析した。経口ホルモン薬では65-69歳と70-74歳の間で先発品の割合に差がみられ（例：アナストロゾール37%対40%）、自己負担割合の低下が先発品選択に関連する可能性が示された。一方、高額薬剤の使用には70歳での明らかな差はみられなかった。"
+  },
+  {
+    "id": "pmid-43140494",
+    "pubmed_id": "43140494",
+    "doi": "10.3389/fmed.2026.1983412",
+    "title": "Osteoarticular infection reporting with tocilizumab in inflammatory arthritis: a multinational disproportionality analysis with negative control benchmarking.",
+    "abstract": "Interleukin-6 receptor blockade can blunt the C-reactive protein response during infection, potentially complicating clinical assessment. Whether osteoarticular infection is reported disproportionately with tocilizumab has not been examined in spontaneous report data. We analysed the US FDA Adverse Event Reporting System (FAERS), Japanese Adverse Drug Event Report database (JADER), and Canada Vigilance Adverse Reaction Online Database (CVARD), deduplicated at case level and restricted to reports recording inflammatory arthritis as an indication (JADER: also medical history). Osteoarticular infection, defined by exact source terms, and its components were assessed against methotrexate using disproportionality analysis, adjusted logistic regression, and sensitivity analyses, including exclusion of reports co-listing six or more study drugs, a pattern dominated in FAERS by suspected cross-manufacturer duplicates. Post-hoc benchmarking compared infection and gastrointestinal perforation positive controls with fall. Confidence intervals accounted for reports shared between exposure groups and outcomes. The strata comprised 1,288,951 (FAERS), 53,300 (JADER), and 155,033 (CVARD) reports, including 6,033, 817, and 1,253 osteoarticular infection reports. Tocilizumab reporting odds ratios (95% CI) vs. methotrexate were 1.37 (1.28-1.47), 2.32 (2.02-2.67), and 2.37 (2.09-2.68), and 1.56 (1.44-1.69), 2.34 (2.03-2.68), and 2.64 (2.33-3.00) after excluding the multidrug pattern (32% of FAERS tocilizumab reports). Adjusted infection-to-fall benchmark ratios were 1.01 (0.90-1.14), 1.16 (0.72-1.86), and 1.11 (0.88-1.39), and 1.05 (0.92-1.18), 1.16 (0.72-1.86), and 1.15 (0.92-1.45) after that exclusion. Perforation-to-fall ratios were 3.55 (3.10-4.07), 2.34 (1.44-3.79), and 2.61 (1.78-3.84) at any gastrointestinal site and 2.14 (1.70-2.70), 4.35 (2.53-7.48), and 2.38 (1.01-5.59) at named lower-intestinal sites, whereas the original broad gastrointestinal cluster gave 1.21 (0.98-1.49) in CVARD. Exploratory exceptions included the FAERS mutually exclusive exposure analysis, 1.20 (1.04-1.38), and the adjusted JADER spine-infection ratio, 2.04 (1.08-3.87). Tocilizumab shows a reproducible disproportionality signal for reported osteoarticular infection vs. methotrexate. Elevated negative control outcomes suggest that systematic reporting pool differences may contribute to this association. Benchmark results depend on outcome and exposure definitions, with exploratory excesses in some comparisons. Perforation controls remained above the fall benchmark but neither validate the transportability of reporting bias nor quantify benchmarking sensitivity. These data establish neither comparative infection risk nor the absence of an infection-specific association.",
+    "authors": [
+      "Qi L",
+      "Li Y",
+      "Wang X",
+      "Zhang T",
+      "Jiang H"
+    ],
+    "journal": "Frontiers in medicine",
+    "journal_issn": "2296-858X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-05",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS",
+      "Canada Vigilance Adverse Reaction Online Database (CVARD)"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用",
+      "方法論・バリデーション"
+    ],
+    "impact_factor": 4.77,
+    "sjr_quartile": null,
+    "openalex_topic": null,
+    "openalex_topic_score": null,
+    "openalex_subfield": null,
+    "openalex_field": null,
+    "openalex_topics": null,
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:17.222Z",
+    "classified": true,
+    "title_ja": "炎症性関節炎におけるトシリズマブと骨関節感染症の報告：陰性対照ベンチマークを用いた多国間不均衡分析",
+    "abstract_ja": "FAERS・JADER・CVARDを用い、炎症性関節炎患者においてトシリズマブとメトトレキサートの骨関節感染症の報告を比較した。トシリズマブの報告オッズ比は3データベースで1.37〜2.37と一貫して上昇した。一方、転倒を陰性対照とするベンチマークでは差が小さく、報告集団の系統的な違いが関連に寄与している可能性が示唆された。"
+  },
+  {
+    "id": "pmid-43134617",
+    "pubmed_id": "43134617",
+    "doi": "10.3389/fimmu.2026.1983531",
+    "title": "Five latent patterns of immune checkpoint inhibitor-related adverse event reporting across cancer types: an integrated pharmacovigilance and transcriptomic analysis.",
+    "abstract": "Immune checkpoint inhibitor (ICI)-related adverse event (irAE) profiles vary across cancer types, but whether they form shared cross-cancer patterns remains unclear. We analyzed 200,099 ICI-exposed cancer reports from the US Food and Drug Administration Adverse Event Reporting System and 65,309 from the Japanese Adverse Drug Event Report database (2015-2025). Cancer-system organ class (SOC) reporting profiles were quantified by disproportionality analysis, and non-negative matrix factorization identified latent patterns. Pattern-defined cancer groups were characterized by organ-system involvement, fatal outcome reporting, and time to onset; FAERS-derived profiles were evaluated in JADER, and exploratory transcriptomic annotation used TCGA and GTEx data. FAERS showed heterogeneous cancer-specific reporting profiles (representative reporting odds ratios, 2.11-6.42; all P < 0.001), with major profiles reproduced in JADER. Five latent patterns were identified: ocular, hematologic, neurologic, systemic-like, and visceral-like. The visceral-like group, dominated by gastrointestinal, hepatobiliary, renal and urinary, and respiratory involvement, had the highest proportion of irAE reports with recorded fatal outcomes in FAERS (19.0%) and JADER (4.8%); in FAERS, its median onset was 34 days. Median onset in FAERS was earliest in the systemic-like group (32 days) and latest in the hematologic group (43 days; P < 0.001). At the cancer-type level, exploratory transcriptomic annotation showed broad immune activation in cancers of the systemic-like group and macrophage, dendritic-cell, bile acid metabolism, and cytokine-signaling features in cancers of the visceral-like group. The five-pattern framework organizes cross-cancer heterogeneity in relative organ-system irAE reporting profiles and provides hypotheses for cancer-informed safety surveillance and prospective biological investigation.",
+    "authors": [
+      "Ni L",
+      "Min X",
+      "Yong D",
+      "Shan X",
+      "Song G",
+      "Zhou J",
+      "Peng B"
+    ],
+    "journal": "Frontiers in immunology",
+    "journal_issn": "1664-3224",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-04",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "機械学習・AI"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS",
+      "TCGA",
+      "GTEx"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 7.91,
+    "sjr_quartile": null,
+    "openalex_topic": "Cancer Immunotherapy and Biomarkers",
+    "openalex_topic_score": 0.694,
+    "openalex_subfield": "Oncology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10158",
+        "name": "Cancer Immunotherapy and Biomarkers",
+        "score": 0.694
+      },
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.303
+      },
+      {
+        "id": "T10580",
+        "name": "Immunotherapy and Immune Responses",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:14.588Z",
+    "classified": true,
+    "title_ja": "がん種横断的な免疫チェックポイント阻害薬関連有害事象報告の5つの潜在パターン：ファーマコビジランスとトランスクリプトーム解析の統合",
+    "abstract_ja": "FAERS（200,099件）とJADER（65,309件）のICI関連報告を不均衡分析し、非負値行列因子分解でがん種横断的なirAE報告の潜在パターンを探索した。眼・血液・神経・全身性・内臓性の5パターンが同定され、内臓性群で致死的転帰の報告割合が最も高かった。TCGA・GTExを用いた探索的なトランスクリプトーム注釈も行った。"
+  },
+  {
+    "id": "pmid-43135800",
+    "pubmed_id": "43135800",
+    "doi": "10.1002/ags3.70313",
+    "title": "Nationwide Trends in Long-Tube Insertion and Adhesiolysis for Bowel Obstruction in Japan: A Claims-Based Analysis From 2014 to 2023.",
+    "abstract": "In Japan, long-tube insertion has been widely used as a decompression procedure for bowel obstruction. This study examined nationwide population-level utilization trends of long-tube insertion and adhesiolysis for bowel obstruction in Japan from 2014 to 2023. Annual age- and sex-stratified procedure counts from 2014 to 2023 were obtained from the National Database of Health Insurance Claims (NDB). Adhesiolysis procedures were categorized as open or laparoscopic. Crude and age-adjusted rates per 100 000 person-years were calculated using the general population as the denominator, and temporal trends were evaluated using linear and Poisson regression models. The mean annual number of adhesiolysis procedures was 15 843 (12.5 per 100 000 person-years), and that of long-tube insertions was 53 524 (42.4 per 100 000 person-years). The male-to-female ratio was 1.1:1 for adhesiolysis and 1.5:1 for long-tube insertion. Adhesiolysis rates peaked among those aged 85-89 years (75.1 in males and 51.4 in females per 100 000 person-years), whereas long-tube insertion rates peaked among those aged ≥ 90 years (318.9 in males and 175.6 in females). Although the age-adjusted number of overall adhesiolysis procedures remained stable, open adhesiolysis and long-tube insertion declined significantly (both p < 0.0001), while laparoscopic adhesiolysis increased significantly (p < 0.0001). The proportion of laparoscopic adhesiolysis among adhesiolysis procedures increased over time. Over the past decade, population-level use of long-tube insertion for bowel obstruction in Japan decreased, while overall use of adhesiolysis remained stable. The proportion of laparoscopic procedures among all adhesiolysis procedures increased over time, indicating a shift from open to laparoscopic approaches.",
+    "authors": [
+      "Takiguchi K",
+      "Kido M",
+      "Shoda K",
+      "Yoshii K",
+      "Ichikawa D"
+    ],
+    "journal": "Annals of gastroenterological surgery",
+    "journal_issn": "2475-0328",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-04",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "NDB"
+    ],
+    "additional_data_sources": [],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 3.19,
+    "sjr_quartile": null,
+    "openalex_topic": "Intestinal and Peritoneal Adhesions",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Surgery",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T12089",
+        "name": "Intestinal and Peritoneal Adhesions",
+        "score": 0.999
+      },
+      {
+        "id": "T11378",
+        "name": "Gastrointestinal Bleeding Diagnosis and Treatment",
+        "score": 0
+      },
+      {
+        "id": "T12020",
+        "name": "Enhanced Recovery After Surgery",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:15.081Z",
+    "classified": true,
+    "title_ja": "日本における腸閉塞に対するイレウス管挿入と癒着剥離術の全国動向：2014-2023年のレセプトに基づく解析",
+    "abstract_ja": "NDBの年齢・性別集計データを用い、2014-2023年の腸閉塞に対するイレウス管挿入と癒着剥離術の実施動向を分析した。癒着剥離術全体は横ばいだったが、開腹手術とイレウス管挿入は有意に減少し、腹腔鏡下癒着剥離術は有意に増加した。開腹から腹腔鏡への移行が示された。"
+  },
+  {
+    "id": "pmid-43138408",
+    "pubmed_id": "43138408",
+    "doi": "10.1371/journal.pone.0363381",
+    "title": "Postmarketing safety evaluation of avacopan using FAERS and JADER databases.",
+    "abstract": "Avacopan represents the inaugural selective inhibitor of the complement 5a receptor to gain approval for treating anti-neutrophil cytoplasmic antibody-associated vasculitis (ANCA-AAV). The long-term safety profile of avacopan in extensive populations has yet to be fully defined. This study sought to detect unexpected and significant adverse events (AEs) related to avacopan by consulting the FDA Adverse Event Reporting System (FAERS) and the Japanese Adverse Drug Event Report (JADER) databases. Data were retrieved from the FAERS and JADER databases during the period Q3 2021 to Q1 2025. Signal identification was carried out using methodologies such as reporting odds ratios (ROR), proportional reporting ratios (PRR), Bayesian Confidence Propagation Neural Networks (BCPNN), and Multi-item Gamma Poisson Shrinkage (MGPS). Subgroup analysis based on gender, age, reporter, and outcomes was performed to examine AE trends in specific demographic groups. The time to onset (TTO) of AEs was evaluated using the Weibull distribution and Kaplan-Meier survival analysis. The analysis included 3,399 reports from the FAERS database and 271 from JADER. In FAERS, 26 System Organ Classes (SOCs) were associated with avacopan-related preferred terms (PTs), while in JADER, 19 SOCs were identified. Two SOCs surpassed the detection threshold in both databases: \"hepatobiliary disorders\" and \"infections and infestations\". In FAERS, 43 positive signals were detected, while 18 were found in JADER, including known signals such as hepatic function abnormal and infection. Unexpected signals, including chronic active Epstein-Barr virus infection, vanishing bile duct syndrome, steroid diabetes, jaundice, and pulmonary hemorrhage, were also detected. Subgroup analyses revealed significant differences in signal types by gender, age, reporter, and outcome. The median TTO of AEs was 44 days in FAERS, while 55 days in JADER. Findings from this study emphasize the need for vigilant monitoring of liver function, assessment of infection risks, and early detection of rare but serious safety signals, particularly in vulnerable populations. These results contribute to refining the post-marketing safety profile of avacopan and provide critical insights for clinical risk management strategies.",
+    "authors": [
+      "Tan F",
+      "Yin W",
+      "Zhou L",
+      "Wang Z",
+      "Xia H"
+    ],
+    "journal": "PloS one",
+    "journal_issn": "1932-6203",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-04",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "生存時間分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 4.43,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.999
+      },
+      {
+        "id": "T10993",
+        "name": "Complement system in diseases",
+        "score": 0
+      },
+      {
+        "id": "T11117",
+        "name": "Drug-Induced Adverse Reactions",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:15.581Z",
+    "classified": true,
+    "title_ja": "FAERSおよびJADERを用いたアバコパンの市販後安全性評価",
+    "abstract_ja": "FAERS（3,399件）とJADER（271件）を用い、ANCA関連血管炎治療薬アバコパンの有害事象シグナルをROR・PRR・BCPNN・MGPSで検出した。両データベースで肝胆道系障害と感染症のシグナルが検出され、慢性活動性EBウイルス感染症や胆管消失症候群など未知のシグナルも認められた。肝機能と感染リスクの慎重なモニタリングの必要性が示された。"
+  },
+  {
+    "id": "pmid-43139964",
+    "pubmed_id": "43139964",
+    "doi": "10.1007/s11701-026-04291-8",
+    "title": "Prefecture-level uptake of robot-assisted colectomy in Japan: association with prior robotic rectal surgery activity in NDB open data.",
+    "abstract": "Robot-assisted colectomy was covered by national health insurance in Japan in 2022, four years after robot-assisted rectal surgery. We examined whether prior regional robotic rectal surgery activity was associated with the proportion of robotic colectomies among minimally invasive colectomies during fiscal years 2022-2024. We conducted a nationwide longitudinal ecological study using National Database (NDB) Open Data and Hospital Function Reports from 47 prefectures. Prior rectal activity was defined as the cumulative number of robotic rectal procedures per 100,000 population during 2018-2021. We used generalized estimating equations to examine its association with the proportion of robotic colectomies among minimally invasive colectomies during 2022-2024. We adjusted for fiscal year, robotic system density, prior robotic gastrectomy and robot-assisted radical prostatectomy volumes, and the proportion of residents aged ≥ 65 years. Robotic colectomies in Japan increased from 1,652 in 2022 to 10,674 in 2024, with the nationally pooled proportion among minimally invasive colectomies rising from 3.4% to 19.5%. A 1-standard-deviation increase in prior rectal activity was associated with a 2.76-percentage-point higher robotic colectomy proportion (95% CI, 0.62-4.90; p = 0.012). Robotic system density and prior gastric and prostate robotic activity showed no significant associations. The association remained significant in analyses using different values for suppressed counts and in the weighted analysis, but was no longer significant after excluding Shizuoka Prefecture. Greater prior regional robotic rectal surgery activity was associated with higher robotic colectomy proportions during fiscal years 2022-2024, after adjustment for robotic system density and prior robotic activity in other fields. The association was sensitive to the inclusion of Shizuoka Prefecture.",
+    "authors": [
+      "Sato M",
+      "Tatsuta K",
+      "Shimizu M",
+      "Sugiyama K",
+      "Sakata M",
+      "Akai T",
+      "Takeuchi H"
+    ],
+    "journal": "Journal of robotic surgery",
+    "journal_issn": "1863-2491",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-04",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "NDBオープンデータ"
+    ],
+    "additional_data_sources": [
+      "病床機能報告"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 5.21,
+    "sjr_quartile": null,
+    "openalex_topic": "Colorectal Cancer Surgical Treatments",
+    "openalex_topic_score": 0.861,
+    "openalex_subfield": "Oncology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10335",
+        "name": "Colorectal Cancer Surgical Treatments",
+        "score": 0.861
+      },
+      {
+        "id": "T10391",
+        "name": "Healthcare Policy and Management",
+        "score": 0.023
+      },
+      {
+        "id": "T12053",
+        "name": "Minimally Invasive Surgical Techniques",
+        "score": 0.019
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:16.077Z",
+    "classified": true,
+    "title_ja": "日本におけるロボット支援結腸切除術の都道府県別普及：NDBオープンデータにおける先行するロボット直腸手術実績との関連",
+    "abstract_ja": "NDBオープンデータと病床機能報告を用い、47都道府県を単位とした生態学的研究で2022-2024年度のロボット支援結腸切除術の普及を分析した。ロボット結腸切除の割合は3.4%から19.5%に上昇し、先行するロボット直腸手術の実績が多い地域ほど割合が高かった。ただし静岡県を除くと関連は有意でなくなった。"
+  },
+  {
+    "id": "pmid-43140016",
+    "pubmed_id": "43140016",
+    "doi": "10.1007/s11357-026-02711-z",
+    "title": "Objective and subjective masticatory performance and risk of functional disability or death in older adults with and without dementia: a cohort study.",
+    "abstract": "Whether associations between oral health and functional disability or death differ by dementia status remains unclear. In this retrospective cohort study, we linked oral health examination data (April 2016 to March 2022) to medical claims, long-term care, and vital statistics records for community-dwelling adults aged ≥ 75 years in Shimane, Japan. Exposures were the number of remaining teeth (≥ 20, 10-19, or < 10), objective masticatory performance on a gummy jelly test (tertiles), and self-reported ability to masticate hard foods; dementia was identified from claims-based diagnoses at or before baseline. The outcome was functional disability (care-need level ≥ 4) or death. Hazard ratios (HRs) were estimated using Cox models. Covariate-standardized 36-month risks and additive interaction on the risk-difference scale were estimated using flexible parametric survival models. Of 22,733 participants (1,073 [4.7%] with dementia), 2,794 (12.3%) experienced the outcome over a median of 44 months. Low vs high objective masticatory performance was associated with the outcome among participants without (HR, 1.74; 95% confidence intervals [CI], 1.55-1.94) and with dementia (HR, 2.06; 95% CI, 1.56-2.74). The standardized 36-month risk difference was larger in those with dementia (21.1 vs 4.4 percentage points; additive interaction, 16.7 percentage points; 95% CI, 10.2-23.3). Self-reported inability to masticate was weakly associated with the outcome among participants without dementia (HR, 1.12; 95% CI, 1.03-1.22) but not among those with dementia (HR, 0.95; 95% CI, 0.77-1.16). Among older adults with dementia, low objective masticatory performance, but not self-reported inability to masticate, was associated with the outcome.",
+    "authors": [
+      "Abe T",
+      "Tominaga K",
+      "Saito H",
+      "Shimizu J",
+      "Maeda N",
+      "Matsuura R",
+      "Inoue Y",
+      "Ando Y",
+      "Matsuda Y",
+      "Kanno T",
+      "Yano S",
+      "Isomura M"
+    ],
+    "journal": "GeroScience",
+    "journal_issn": "2509-2723",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-04",
+    "analysis_methods": [
+      "生存時間分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "島根県の歯科健診データと医療レセプト・介護保険・人口動態統計の連結データ"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "疾病負荷・自然歴"
+    ],
+    "impact_factor": 7.41,
+    "sjr_quartile": null,
+    "openalex_topic": "Dysphagia Assessment and Management",
+    "openalex_topic_score": 0.466,
+    "openalex_subfield": "Speech and Hearing",
+    "openalex_field": "Health Professions",
+    "openalex_topics": [
+      {
+        "id": "T11358",
+        "name": "Dysphagia Assessment and Management",
+        "score": 0.466
+      },
+      {
+        "id": "T10009",
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 0.218
+      },
+      {
+        "id": "T10368",
+        "name": "Dental Health and Care Utilization",
+        "score": 0.146
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:16.601Z",
+    "classified": true,
+    "title_ja": "認知症の有無別にみた高齢者の客観的・主観的咀嚼能力と要介護・死亡リスク：コホート研究",
+    "abstract_ja": "島根県の75歳以上の歯科健診データを医療レセプト・介護保険・人口動態統計と連結し、22,733人を追跡した。客観的咀嚼能力の低さは認知症の有無にかかわらず要介護4以上または死亡と関連し、リスク差は認知症ありで大きかった。主観的な咀嚼困難は認知症ありでは関連しなかった。"
+  },
+  {
+    "id": "pmid-43128781",
+    "pubmed_id": "43128781",
+    "doi": "10.3389/fphar.2026.2002623",
+    "title": "Pregnancy- and perinatal-related adverse-event reporting patterns of antiseizure medications: FAERS screening with JADER and clinical evidence.",
+    "abstract": "Pregnancy- and perinatal-related reporting signals for anti-seizure medications (ASMs) require assessment against other reporting sources and clinical studies. The aim in this study was to assess selected ASM reporting hypotheses across US Food and Drug Administration Adverse Event Reporting System (FAERS), Japanese Adverse Drug Event Report database (JADER), and clinical studies and identify priorities for clinical investigation. Deduplicated FAERS reports from 2004Q1-2026Q2 were screened. Eligibility required female sex, an epilepsy-related indication, and a suspect ASM: carbamazepine, lamotrigine, levetiracetam, phenobarbital, phenytoin, primidone, topiramate, or valproate. Maternal pregnancy exposure was not verified. Reporting odds ratios (RORs) compared indexed-ASM primary/secondary-suspect reports with other-target-ASM reports lacking indexed-suspect entries. Signals required at least three drug-outcome reports and a lower 95% confidence interval (CI) bound above 1. Three exploratory pairs and one valproate positive control underwent seven core FAERS sensitivity analyses, JADER analysis, and qualitative clinical evidence synthesis. Sensitivity analyses excluded any-role indexed-drug mentions from comparators and required drug-linked epilepsy indications. Among 42,290 eligible reports, 54 drug-preferred term signals yielded 27 clinical candidates after exclusions and grouping. Three exploratory pairs and one positive control underwent cross-source evaluation. Levetiracetam-preterm delivery (481 reports; ROR 2.68, 95% CI 2.24-3.21) retained its signal in all seven core analyses and under the comparator and indication restrictions. It was the only exploratory pair meeting the signal criteria in both databases. The JADER estimate was very imprecise, based on eight indexed-drug and one comparator outcome report (ROR 18.61, 95% CI 2.33-148.99). Available direct clinical estimates remained inconclusive. Levetiracetam-pregnancy loss and lamotrigine-cardiac congenital anomaly lacked consistent external corroboration. The valproate-central nervous system congenital anomaly positive control was supported by clinical studies, while FAERS findings were unstable and JADER reporting was sparse. Levetiracetam-preterm delivery remains a reporting hypothesis with an unconfirmed clinical association. Cohorts comparing monotherapy regimens with verified pregnancy exposure are warranted. The other exploratory findings also remain hypotheses.",
+    "authors": [
+      "Liu Y",
+      "Dong L",
+      "Wang Y",
+      "Zhao S"
+    ],
+    "journal": "Frontiers in pharmacology",
+    "journal_issn": "1663-9812",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-03",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 6.31,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.856,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.856
+      },
+      {
+        "id": "T12229",
+        "name": "Pharmacological Effects and Toxicity Studies",
+        "score": 0.135
+      },
+      {
+        "id": "T10094",
+        "name": "Epilepsy research and treatment",
+        "score": 0.002
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:12.573Z",
+    "classified": true,
+    "title_ja": "抗てんかん発作薬の妊娠・周産期関連有害事象報告パターン：FAERSによるスクリーニングとJADERおよび臨床エビデンスによる評価",
+    "abstract_ja": "FAERSで女性のてんかん患者における抗てんかん発作薬の妊娠・周産期関連シグナルをスクリーニングし、JADERと臨床研究で検証した。レベチラセタムと早産のシグナルは全感度分析で保持され、両データベースでシグナル基準を満たした唯一の組み合わせだった。ただし臨床研究での裏付けは不十分で、仮説段階にとどまる。"
+  },
+  {
+    "id": "pmid-43128986",
+    "pubmed_id": "43128986",
+    "doi": "10.3389/fimmu.2026.2021453",
+    "title": "Phenotype heterogeneity of immune checkpoint inhibitor-chemotherapy reporting across small-cell and non-small-cell lung cancer: a dual-database FAERS-JADER pharmacovigilance study.",
+    "abstract": "Immune checkpoint inhibitors (ICIs) are used with different chemotherapy backbones in small-cell lung cancer (SCLC) and non-small-cell lung cancer (NSCLC). We examined whether adverse-event reporting-category composition differed across histology-drug co-reporting contexts in two spontaneous-reporting databases. We analyzed deduplicated reports from the U.S. Food and Drug Administration Adverse Event Reporting System (FAERS; through 2026 Q2) and Japanese Adverse Drug Event Report database (JADER; July 2026 release). Eligibility required lung-cancer indications, compatible histology, and specified suspect-drug roles for an ICI and chemotherapy components. Co-reported drugs defined SCLC platinum-etoposide (EP), NSCLC pemetrexed-platinum (PP), and NSCLC paclitaxel-platinum (PC) contexts without confirming concurrent administration. MedDRA version 29.0 Preferred Term dictionaries defined bone-marrow (BM), infection (INF), and lung-injury (LUNG) modules and five mutually exclusive reporting categories. Multinomial relative risk ratios (RRRs) compared each category with unmapped reports (UNC), using EP as the exposure reference. FAERS maximum-likelihood estimates and exploratory JADER Firth estimates were analyzed separately; Benjamini-Hochberg correction covered six primary comparisons per database. A separate 1,111-report subset underwent human review. The full analytic cohort contained 11,111 reports: 6,445 from FAERS and 4,666 from JADER. BM-only represented 36.3%, 22.3%, and 27.7% of FAERS EP, PP, and PC reports, respectively, and 46.5%, 10.9%, and 24.2% of JADER reports. PP-versus-EP BM-only RRRs were 0.46 (95% confidence interval 0.38-0.56) in FAERS and 0.29 (0.22-0.38) in JADER; PC-versus-EP estimates were 0.59 (0.50-0.70) and 0.50 (0.40-0.61), respectively (all q<0.001). Within NSCLC, PP-versus-PC RRRs were 0.77 (0.65-0.91) and 0.65 (0.51-0.82), but stricter nonsquamous common-support estimates were imprecise and did not pass multiplicity correction. Infection and lung-only results lacked consistent adjusted concordance. Human review assessed report coding and supplied adjudicated phenotype labels without an independent clinical reference standard. BM-only reporting composition differed across the three co-reporting contexts, with directional concordance between databases. Structural coupling of histology and chemotherapy, uncertain concurrent exposure, and reporting bias prevent attribution to individual drugs. These findings generate hypotheses about reporting patterns; they do not estimate clinical incidence, absolute toxicity risk, or causal treatment effects.",
+    "authors": [
+      "Wang H",
+      "Wu C",
+      "Xiong D",
+      "Lin J"
+    ],
+    "journal": "Frontiers in immunology",
+    "journal_issn": "1664-3224",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-03",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 7.91,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.997,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.997
+      },
+      {
+        "id": "T10158",
+        "name": "Cancer Immunotherapy and Biomarkers",
+        "score": 0.001
+      },
+      {
+        "id": "T10417",
+        "name": "Lung Cancer Treatments and Mutations",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:13.079Z",
+    "classified": true,
+    "title_ja": "小細胞肺がんと非小細胞肺がんにおける免疫チェックポイント阻害薬併用化学療法の有害事象報告表現型の異質性：FAERS-JADER二重データベース研究",
+    "abstract_ja": "FAERSとJADERの肺がん報告11,111件を用い、ICIと化学療法の組み合わせ（SCLCのプラチナ+エトポシド、NSCLCのペメトレキセド+プラチナ、パクリタキセル+プラチナ）ごとに有害事象報告の構成を多項ロジスティック回帰で比較した。骨髄抑制のみの報告はエトポシド併用で最も多く、両データベースで方向が一致した。個別薬剤への帰属はできず、仮説生成的な結果である。"
+  },
+  {
+    "id": "pmid-43131402",
+    "pubmed_id": "43131402",
+    "doi": "10.1159/000552487",
+    "title": "The Impact of Continuous Renal Replacement Therapy Filters with Cytokine Adsorption Properties on Survival Outcomes: A Study Using Diagnosis Procedure Combination Data.",
+    "abstract": "Continuous renal replacement therapy (CRRT) is one of the adjunctive therapies for sepsis. In Japan, the polyethyleneimine-coated polyacrylonitrile membrane (AN69ST) with cytokine adsorption properties was approved in 2014. This study compared 30-day mortality between conventional hemofilter and AN69ST in patients who underwent CRRT in intensive care unit (ICU). Using the Diagnosis Procedure Combination (DPC) database provided by Medical Data Vision Co., Ltd. (MDV), our analysis focused on patients who underwent CRRT in ICU from April 1, 2014. The primary outcome was defined as the 30-day mortality rate following the initiation of CRRT treatment. Patients were categorized into two groups: the AN69ST group, in whom CRRT was initiated with AN69ST, and the non-AN69ST group, in whom CRRT was initiated with membranes other than AN69ST. A subgroup analysis was performed to assess whether the effect of AN69ST differed based on the presence or absence of a sepsis diagnosis, and treatment interaction was also evaluated. Furthermore, analysis was conducted considering changes in hemofilters to align with actual clinical practice. A total of 9,147 patients underwent CRRT, including 7,728 in the non-AN69ST group and 1,419 in the AN69ST group. The median age was 72 years. The analysis demonstrated significantly lower 30-day mortality in the AN69ST group (hazard ratio [HR] 0.825, 95% confidence interval [CI] 0.744-0.916) compared with the non-AN69ST group. Subgroup analysis revealed a more pronounced reduction in mortality in the sepsis subgroup (HR 0.781, 95% CI: 0.690-0.884). The results of this study suggest that AN69ST membrane use was associated with lower 30-day mortality after the initiation of treatment. The results remained consistent even after considering changes in hemofilter.",
+    "authors": [
+      "Hyodo M",
+      "Yogai T",
+      "Kawai R",
+      "Takahashi K",
+      "Yoshida H",
+      "Shintani A"
+    ],
+    "journal": "Blood purification",
+    "journal_issn": "1421-9735",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-03",
+    "analysis_methods": [
+      "生存時間分析"
+    ],
+    "databases_used": [
+      "DPC",
+      "MDV"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性"
+    ],
+    "impact_factor": 2.44,
+    "sjr_quartile": null,
+    "openalex_topic": null,
+    "openalex_topic_score": null,
+    "openalex_subfield": null,
+    "openalex_field": null,
+    "openalex_topics": null,
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:13.883Z",
+    "classified": true,
+    "title_ja": "サイトカイン吸着能を持つ持続的腎代替療法フィルターの生存転帰への影響：DPCデータを用いた研究",
+    "abstract_ja": "MDVのDPCデータベースを用い、ICUで持続的腎代替療法（CRRT）を受けた9,147例でAN69ST膜と従来膜の30日死亡を比較した。AN69ST群は30日死亡が有意に低く（HR 0.825）、敗血症サブグループでより顕著だった（HR 0.781）。ヘモフィルター変更を考慮した解析でも結果は一貫した。"
+  },
+  {
+    "id": "pmid-43133025",
+    "pubmed_id": "43133025",
+    "doi": "10.1007/s11606-026-11031-z",
+    "title": "Association of General Internal Medicine-Certified Physician Density with Hospital Efficiency and Length of Stay: A Nationwide Cross-Sectional Study.",
+    "abstract": "Greater availability of physicians with general internal medicine (GIM) expertise may facilitate care coordination and efficient use of hospital resources. However, whether hospitals with higher GIM-certified physician density demonstrate better operational performance remains unclear. To examine whether GIM-certified physician density is associated with hospital efficiency and length of stay independent of overall internal medicine (IM) physician staffing. Nationwide cross-sectional hospital-level study. Japanese hospitals accredited as core facilities for IM specialty training with available Diagnosis Procedure Combination (DPC)-based functional indicator data. The primary outcome was a hospital-level measure of efficiency derived from the DPC system. Mean length of stay (LOS) was examined as an additional operational outcome. Secondary and exploratory outcomes included measures of case-category coverage, regional healthcare contribution, clinical complexity, and overall hospital function. The primary exposure was GIM-certified physician density. Models adjusted for hospital characteristics and the number of full-time IM physicians. Among 651 registered hospitals, 640 were included. After adjustment for hospital characteristics and the number of full-time IM physicians, higher GIM-certified physician density was associated with greater hospital efficiency (standardized β = 0.240; P<0.001) and shorter mean LOS (β = - 0.292; P<0.001). In contrast, the number of full-time IM physicians was not associated with efficiency and was associated with longer LOS (β = 0.179; P=0.006). No independent associations were observed between GIM-certified physician density and measures of case-category coverage, regional healthcare contribution, clinical complexity, or overall hospital function. Higher GIM-certified physician density was associated with greater hospital efficiency and shorter LOS independent of overall IM physician staffing.",
+    "authors": [
+      "Suzuki M",
+      "Sunaga S"
+    ],
+    "journal": "Journal of general internal medicine",
+    "journal_issn": "1525-1497",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-03",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "医療資源利用・経済評価",
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 3.39,
+    "sjr_quartile": null,
+    "openalex_topic": "Healthcare Quality and Management",
+    "openalex_topic_score": 0.407,
+    "openalex_subfield": "Public Health, Environmental and Occupational Health",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T12871",
+        "name": "Healthcare Quality and Management",
+        "score": 0.407
+      },
+      {
+        "id": "T10391",
+        "name": "Healthcare Policy and Management",
+        "score": 0.308
+      },
+      {
+        "id": "T11590",
+        "name": "Primary Care and Health Outcomes",
+        "score": 0.055
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:14.346Z",
+    "classified": true,
+    "title_ja": "総合内科専門医の密度と病院効率性・在院日数の関連：全国横断研究",
+    "abstract_ja": "内科専門研修基幹施設640病院を対象に、DPC機能評価係数に基づく効率性指標と総合内科専門医密度の関連を検討した。内科常勤医数とは独立に、総合内科専門医密度が高いほど効率性が高く、平均在院日数が短かった。カバー率や地域医療指数などとの関連はみられなかった。"
+  },
+  {
+    "id": "pmid-43122489",
+    "pubmed_id": "43122489",
+    "doi": "10.1080/21678421.2026.2769747",
+    "title": "Epidemiology of amyotrophic lateral sclerosis and exploration of potential risk factors: a nationwide nested case-control study.",
+    "abstract": "Population-based evidence on amyotrophic lateral sclerosis (ALS) in Japan remains limited. We aimed to estimate ALS prevalence and rates of first-recorded diagnoses and explore prediagnostic factors, including differences by sex and age. We used a Japanese employer-based health insurance claims database from January 2005 through April 2025. A retrospective cohort study estimated point prevalence and diagnosis rates, while a nested case-control study explored associated factors. Each case was matched with three controls by sex, age, and observable period. Multivariable conditional logistic regression used a 2-year lag for primary analyses and a 5-year lag in sensitivity analyses. During 105,215,475.8 person-years, 1,183 first-recorded ALS diagnoses were identified, corresponding to a rate of 1.12 per 100,000 person-years. In 2025, prevalence was 4.64 per 100,000 persons. Prevalence and diagnosis rates were higher in males, with a male-to-female prevalence ratio of 1.37 (95% CI, 1.16-1.62) and diagnosis rate ratio of 1.67 (95% CI, 1.48-1.89). Diagnosis rates increased with age, reaching 10.59 per 100,000 person-years at 70-75 years. The nested case-control analysis included 774 cases and 2,322 controls. Lower body mass index (BMI) was associated with ALS (adjusted OR per 1-kg/m2 increase, 0.96; 95% CI, 0.94-0.99), whereas depression was positively associated with ALS (adjusted OR, 1.42; 95% CI, 1.01-2.00). Findings were directionally consistent in sensitivity analyses. ALS prevalence increased over time, while rates of first-recorded diagnoses rose with age. Lower BMI and depression may characterize the period preceding recorded ALS diagnosis and warrant further investigation.",
+    "authors": [
+      "Ihara Y",
+      "Miyaue N",
+      "Nagai M"
+    ],
+    "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+    "journal_issn": "2167-9223",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-02",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JMDC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "症例対照研究",
+    "research_categories": [
+      "疾病負荷・自然歴"
+    ],
+    "impact_factor": 2.6,
+    "sjr_quartile": null,
+    "openalex_topic": "Amyotrophic Lateral Sclerosis Research",
+    "openalex_topic_score": 1,
+    "openalex_subfield": "Clinical Neurology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10855",
+        "name": "Amyotrophic Lateral Sclerosis Research",
+        "score": 1
+      },
+      {
+        "id": "T11305",
+        "name": "Amyloidosis: Diagnosis, Treatment, Outcomes",
+        "score": 0
+      },
+      {
+        "id": "T12400",
+        "name": "Neurogenetic and Muscular Disorders Research",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:10.526Z",
+    "classified": true,
+    "title_ja": "筋萎縮性側索硬化症の疫学と潜在的リスク因子の探索：全国規模のネステッド症例対照研究",
+    "abstract_ja": "健保組合レセプトデータベース（2005-2025年）を用い、ALSの有病率・初回診断率を推定し、ネステッド症例対照研究で診断前の関連因子を探索した。初回診断率は10万人年あたり1.12、2025年の有病率は10万人あたり4.64で、男性に多かった。低BMIとうつ病がALS診断と関連していた。"
+  },
+  {
+    "id": "pmid-43126727",
+    "pubmed_id": "43126727",
+    "doi": "10.1016/j.euf.2026.11.010",
+    "title": "Nationwide Trends in Surgical Procedures for Benign Prostatic Hyperplasia in Japan: A 10-yr Population-based Analysis Using the National Database Open Data.",
+    "abstract": "Benign prostatic hyperplasia surgery in Japan has not been characterized nationwide since 2009, despite the subsequent uptake of lasers and the coverage of minimally invasive surgical treatments (MISTs). We analyzed 10-yr trends by care setting. We analyzed the National Database (NDB) Open Data (fiscal years [FYs] 2014-2023) for six categories: transurethral resection of the prostate (TURP), laser procedures, transurethral enucleation with bipolar (TUEB), transurethral microwave thermotherapy (TUMT), prostatic urethral lift (PUL), and water vapor thermal therapy (WVTT). Trends were estimated using dispersion-corrected Poisson models adjusted for 5-yr age bands, with band-specific male population offsets, segmented at FY2020. Procedures numbered 30 174 (FY2014) and 36 557 (FY2023); only FY2023 exceeded FY2014 after age adjustment (rate ratio 1.09, 95% confidence interval [CI] 1.04-1.15). Excluding PUL and WVTT, FY2023 remained 6% below the baseline (rate ratio 0.94, 95% CI 0.89-0.98). Age-specific rates increased only at ages ≥75 yr (from +21% to +55%). TURP decreased by 6.6%/yr, decreased by 18% in FY2020, then changed by -1.6%/yr (95% CI -3.9% to +0.8%); laser procedures increased by 4.6%/yr, decreased by 13% in FY2020, then increased by 12%/yr from that lower level, overtaking TURP. TUEB increased by 6.4%/yr from FY2018; TUMT virtually ceased. PUL and WVTT totaled 5256 cases (14%) in older patients (78 vs 74-75 yr). Outpatient rates spanned from 0.8% (TURP) to 15% (WVTT). aggregate data, suppressed counts, partial separability of laser modalities, and the inability to distinguish catchup from expansion. Laser procedures have displaced TURP as the predominant modality, and the increase in operative volume among men aged ≥75 yr, exceeding that expected from population aging, corresponds to the newly reimbursed MISTs. Ambulatory use remains uniformly low, warranting investigation.",
+    "authors": [
+      "Moriwake T",
+      "Tominaga Y",
+      "Tsuboi I",
+      "Yoshinaga K",
+      "Yamanoi T",
+      "Kawada T",
+      "Sadahira T",
+      "Katayama S",
+      "Nishimura S",
+      "Bekku K",
+      "Watanabe T",
+      "Araki M"
+    ],
+    "journal": "European urology focus",
+    "journal_issn": "2405-4569",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-02",
+    "analysis_methods": [
+      "回帰分析",
+      "中断時系列分析 (ITS)"
+    ],
+    "databases_used": [
+      "NDBオープンデータ"
+    ],
+    "additional_data_sources": [],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 4.55,
+    "sjr_quartile": null,
+    "openalex_topic": "Urinary Bladder and Prostate Research",
+    "openalex_topic_score": 0.997,
+    "openalex_subfield": "Urology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10279",
+        "name": "Urinary Bladder and Prostate Research",
+        "score": 0.997
+      },
+      {
+        "id": "T10124",
+        "name": "Prostate Cancer Diagnosis and Treatment",
+        "score": 0.001
+      },
+      {
+        "id": "T11815",
+        "name": "Urological Disorders and Treatments",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:11.034Z",
+    "classified": true,
+    "title_ja": "日本における前立腺肥大症手術の全国動向：NDBオープンデータを用いた10年間の解析",
+    "abstract_ja": "NDBオープンデータ（2014-2023年度）を用い、前立腺肥大症の手術6種の動向を年齢調整ポアソンモデルで2020年度を区切りに分析した。レーザー手術がTURPを抜いて主流となり、75歳以上での手術件数増加は新たに保険収載された低侵襲治療（PUL・WVTT）に対応していた。外来での実施は一様に少なかった。"
+  },
+  {
+    "id": "pmid-43127027",
+    "pubmed_id": "43127027",
+    "doi": "10.1007/s00210-026-06131-w",
+    "title": "Cardio-cerebral vascular adverse events associated with HER2-targeted therapies: pharmacovigilance study using FAERS, CVARD, and JADER.",
+    "abstract": "HER2-targeted therapies, including tyrosine kinase inhibitors (TKIs), antibody-based agents, and antibody-drug conjugates (ADCs), are increasingly used across multiple HER2-positive or HER2-altered malignancies. However, the real-world cardio-cerebral vascular safety profile remains incompletely defined. This study evaluated cardio-cerebral vascular adverse events associated with HER2-targeted therapies using three pharmacovigilance databases. Adverse event reports were extracted from the FDA Adverse Event Reporting System (FAERS), Canada Vigilance Adverse Reaction Online Database (CVARD), and Japanese Adverse Drug Event Report database (JADER). HER2-targeted agents were classified as TKIs, antibodies, or ADCs. Cardiovascular and cerebrovascular adverse events were identified using MedDRA terminology. Disproportionality analyses were performed using reporting odds ratio (ROR), proportional reporting ratio (PRR), multi-item gamma Poisson shrinker (MGPS) and Bayesian confidence propagation neural network (BCPNN). Preferred-term-level signals, time-to-onset patterns, and clinical outcomes were further assessed. In FAERS, 12,626 cardiovascular and 822 cerebrovascular adverse event reports were identified. Corresponding numbers were 1015 and 35 in CVARD and 640 and 14 in JADER. Cardiovascular events were reported more frequently than cerebrovascular events across all databases. No positive disproportionality signal was observed for cerebrovascular adverse events, whereas cardiovascular events showed increased reporting signals, particularly for antibody-based HER2-targeted agents. Trastuzumab was the main contributor in FAERS and CVARD, while pertuzumab showed the strongest signal in JADER. Detailed preferred-term analyses indicated that cardiovascular signals were mainly related to cardiac dysfunction, cardiotoxicity, left ventricular dysfunction, cardiomyopathy, heart failure-related events, ventricular disorders, and valvular abnormalities. Time-to-onset analysis based primarily on FAERS showed an early peak within 30 days and a later increase beyond 180-360 days. Serious outcomes and hospitalization were common. Cardiovascular adverse events represent the major cardio-cerebral vascular safety concern of HER2-targeted therapies, especially antibody-based agents. These findings underscore cardiovascular adverse events warranting clinical attention during HER2-targeted therapy. Further real-world cohort studies are required to validate these signals and to quantify cardiovascular risk.",
+    "authors": [
+      "Jiang R",
+      "Cao M",
+      "Wang J",
+      "Liu S",
+      "Tian Y",
+      "Zhao Z",
+      "Wang L"
+    ],
+    "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+    "journal_issn": "1432-1912",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-02",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS",
+      "Canada Vigilance Adverse Reaction Online Database (CVARD)"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 4.9,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.986,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.986
+      },
+      {
+        "id": "T11535",
+        "name": "Chemotherapy-induced cardiotoxicity and mitigation",
+        "score": 0.006
+      },
+      {
+        "id": "T10755",
+        "name": "HER2/EGFR in Cancer Research",
+        "score": 0.003
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:11.584Z",
+    "classified": true,
+    "title_ja": "HER2標的療法に関連する心・脳血管有害事象：FAERS・CVARD・JADERを用いたファーマコビジランス研究",
+    "abstract_ja": "FAERS・CVARD・JADERを用い、HER2標的療法（TKI・抗体・ADC）に関連する心血管・脳血管有害事象を不均衡分析で評価した。脳血管イベントにはシグナルがなく、心血管イベント（心機能障害・心筋症・心不全など）は特に抗体製剤でシグナルが認められた。JADERではペルツズマブのシグナルが最も強かった。"
+  },
+  {
+    "id": "pmid-43127229",
+    "pubmed_id": "43127229",
+    "doi": "10.5582/ddt.2026.01073",
+    "title": "Age-related reporting pattern of vascular adverse events associated with finasteride for androgenetic alopecia: A descriptive analysis of Japanese spontaneous reports, 2006-2025.",
+    "abstract": "Finasteride is used for androgenetic alopecia mainly by young and middle-aged men, but vascular adverse events reported in these men have not been described by age and event type. We descriptively analyzed reports in the Japanese Adverse Drug Event Report database (fiscal years 2006-2025) that listed finasteride as a suspected drug. Vascular events were identified using a predefined list of preferred terms and assigned to mutually exclusive categories. Forty-seven reports were identified; after removal of 5 probable duplicates, 42 were analyzed: cerebral venous thrombosis (CVT, n = 5), arterial ischemic stroke (n = 10), hemorrhagic cerebral infarction (n = 1), intracranial hemorrhage (n = 3), cardiac ischemic events (n = 11), non-cerebral venous thromboembolism (n = 8), other arterial thromboembolic events (n = 3), and thrombosis of unspecified site (n = 1). All 5 CVT reports involved men in their 30s or 40s. Cerebrovascular events accounted for 12 of 20 reports in men in their 30s and 40s and 3 of 13 in men aged ≥ 50 years. Oral minoxidil was recorded in 11 reports. Time to onset could be calculated in only 9 reports, and 5 reports contained a major alternative explanation, such as a myeloproliferative neoplasm or atrial fibrillation. The distribution of event categories was similar in sensitivity analyses excluding these reports or possible duplicates. Spontaneous reports lack exposure data and are subject to reporting bias; these findings therefore do not indicate an increased risk. The reporting of CVT only in younger men warrants evaluation in exposure-based studies.",
+    "authors": [
+      "Yamagata H",
+      "Kurata Y",
+      "Koyama M",
+      "Igawa Y",
+      "Arima M",
+      "Abe T",
+      "Sagara H"
+    ],
+    "journal": "Drug discoveries & therapeutics",
+    "journal_issn": "1881-784X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-02",
+    "analysis_methods": [],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 1.91,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.982,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.982
+      },
+      {
+        "id": "T11167",
+        "name": "Hair Growth and Disorders",
+        "score": 0.013
+      },
+      {
+        "id": "T10902",
+        "name": "Complementary and Alternative Medicine Studies",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:12.073Z",
+    "classified": true,
+    "title_ja": "男性型脱毛症に対するフィナステリドに関連する血管系有害事象の年齢別報告パターン：日本の自発報告の記述的解析（2006-2025年）",
+    "abstract_ja": "JADER（2006-2025年度）でフィナステリドが被疑薬の血管系有害事象報告42件を記述的に分析した。脳静脈血栓症5件はすべて30〜40代男性で、30〜40代では脳血管イベントが20件中12件を占めた。自発報告のためリスク上昇を示すものではなく、曝露に基づく研究での評価が必要である。"
+  },
+  {
+    "id": "pmid-43116641",
+    "pubmed_id": "43116641",
+    "doi": "10.1111/jir.70207",
+    "title": "Hospitalization-Related Diagnoses and In-Hospital Death in Prader-Willi Syndrome: A Large-Scale Japanese Claims Study.",
+    "abstract": "Understanding hospitalization patterns is important for providing appropriate medical support to individuals with Prader-Willi syndrome (PWS); however, these patterns have not been well characterized in Japan. This study aimed to describe hospitalization-related diagnoses and in-hospital deaths among individuals with PWS in Japan. We conducted a retrospective descriptive study using the JMDC Hospital database from April 2014 to March 2025. Facility-specific patient records of PWS were identified using the PWS-specific Japanese standardized disease-name Code 8839918. Hospitalization-related diagnoses were summarized by age group. In-hospital deaths were described, and in-hospital death-free probability by age was estimated using left-truncated and right-censored Kaplan-Meier analysis. After excluding suspected diagnostic contamination, we identified 1296 facility-specific patients, among which 468 had at least one hospital admission. After excluding admissions in which admission-related diagnosis was either PWS or unavailable, 385 facility-specific patients with 843 admissions were included in the analysis. Of these admissions, 489 occurred during childhood and 354 during adulthood. In childhood, musculoskeletal diseases were most frequent, mainly owing to scoliosis, followed by respiratory diseases and perinatal conditions. In adulthood, endocrine, nutritional and metabolic diseases were most frequent, followed by skin/subcutaneous tissue and circulatory diseases. Seventeen in-hospital deaths were observed, with a median age at death of 29 years. Fatal adult admissions were mainly associated with circulatory or respiratory diseases. Among facility-specific patients (n = 468), the estimated probability of remaining free from in-hospital death at age 40 years was 71.3% (95% CI, 58.4-87.0). Hospitalizations in PWS showed distinct age-dependent patterns, highlighting the need for age-tailored clinical care, with particular emphasis on metabolic and cardiopulmonary complications in adulthood.",
+    "authors": [
+      "Kawai M",
+      "Kurakawa KI",
+      "Baba S"
+    ],
+    "journal": "Journal of intellectual disability research : JIDR",
+    "journal_issn": "1365-2788",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-01",
+    "analysis_methods": [
+      "生存時間分析"
+    ],
+    "databases_used": [
+      "JMDC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "疾病負荷・自然歴"
+    ],
+    "impact_factor": 2.84,
+    "sjr_quartile": null,
+    "openalex_topic": "Genetic Syndromes and Imprinting",
+    "openalex_topic_score": 0.997,
+    "openalex_subfield": "Genetics",
+    "openalex_field": "Biochemistry, Genetics and Molecular Biology",
+    "openalex_topics": [
+      {
+        "id": "T11928",
+        "name": "Genetic Syndromes and Imprinting",
+        "score": 0.997
+      },
+      {
+        "id": "T11642",
+        "name": "Genomics and Rare Diseases",
+        "score": 0
+      },
+      {
+        "id": "T11027",
+        "name": "Metabolism and Genetic Disorders",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:08.047Z",
+    "classified": true,
+    "title_ja": "プラダー・ウィリー症候群における入院関連診断と院内死亡：日本の大規模レセプト研究",
+    "abstract_ja": "JMDC病院データベース（2014-2025年）を用い、プラダー・ウィリー症候群385例・843入院の入院関連診断と院内死亡を記述した。小児期は側弯症などの筋骨格系疾患、成人期は内分泌・代謝疾患が最多で、院内死亡17例の死亡年齢中央値は29歳だった。成人期の代謝・心肺合併症への配慮の重要性が示された。"
+  },
+  {
+    "id": "pmid-43118693",
+    "pubmed_id": "43118693",
+    "doi": "10.1016/j.atherosclerosis.2026.121977",
+    "title": "Major adverse cardiovascular events following COVID-19 across pandemic waves: a nationwide cardiovascular risk-matched cohort study in Japan.",
+    "abstract": "COVID-19 has been linked to increased major adverse cardiovascular events (MACE), but evidence in the post-Omicron era remains limited. We evaluated early and late post-infection MACE risks across pandemic waves. Using nationwide administrative claims linked with annual health check-up data (JMDC), we conducted a retrospective matched cohort study. COVID-19 patients were matched 1:5 to uninfected controls based on the Hisayama cardiovascular risk categories (age, sex, systolic blood pressure, LDL, HDL, glucose metabolism, smoking, peripheral artery disease, and chronic renal failure or dialysis). MACE was defined as ischaemic heart disease or ischaemic stroke with concurrent antiplatelet therapy or cardiovascular procedures. Cumulative incidence was estimated using Kaplan-Meier methods, and hazard ratios (HRs) were estimated using Cox models for 0-90 and 90-365 days post-infection in each wave. We analysed 425,799 COVID-19 patients and 2,128,995 matched controls. During the pre-Omicron pandemic waves (waves 1-5), MACE incidence was higher in COVID-19 patients, particularly within 90 days after infection (e.g., wave 5: HR 3.33; 95% CI, 1.80-6.17), whereas no increased risk was observed during days 90-365. During the Omicron-dominant waves (waves 6-7), MACE incidence did not differ between COVID-19 patients and matched controls in either early or later post-infection periods (e.g., wave 6: 0-90-day HR 0.90; 95% CI, 0.62-1.31). COVID-19 was associated with increased short-term MACE risk during the pre-Omicron pandemic waves but not during the Omicron-dominant period.",
+    "authors": [
+      "Ikeuchi K",
+      "Harada S",
+      "Sekiya R",
+      "Arisato Y",
+      "Matsumoto S",
+      "Kishida T",
+      "Kado A",
+      "Okushin K",
+      "Yotsuyanagi H",
+      "Tsutsumi T"
+    ],
+    "journal": "Atherosclerosis",
+    "journal_issn": "1879-1484",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-01",
+    "analysis_methods": [
+      "生存時間分析"
+    ],
+    "databases_used": [
+      "JMDC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "疾病負荷・自然歴"
+    ],
+    "impact_factor": 1.44,
+    "sjr_quartile": null,
+    "openalex_topic": "COVID-19 Clinical Research Studies",
+    "openalex_topic_score": 0.989,
+    "openalex_subfield": "Infectious Diseases",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10041",
+        "name": "COVID-19 Clinical Research Studies",
+        "score": 0.989
+      },
+      {
+        "id": "T11368",
+        "name": "Long-Term Effects of COVID-19",
+        "score": 0.004
+      },
+      {
+        "id": "T11296",
+        "name": "COVID-19 and healthcare impacts",
+        "score": 0.002
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:08.523Z",
+    "classified": true,
+    "title_ja": "COVID-19流行波ごとの感染後主要心血管イベント：日本の全国心血管リスクマッチドコホート研究",
+    "abstract_ja": "JMDCのレセプト・健診データを用い、COVID-19患者425,799人と心血管リスクで1:5マッチングした非感染者を比較した。オミクロン以前の流行波では感染後90日以内のMACEリスクが上昇した（第5波HR 3.33）が、オミクロン優勢期では差がなかった。"
+  },
+  {
+    "id": "pmid-43119778",
+    "pubmed_id": "43119778",
+    "doi": "10.1111/apt.71117",
+    "title": "Anxiety and Depression in Inflammatory Bowel Disease: Age-Stratified Patterns and Database Heterogeneity in 15 Real-World Databases Across Seven Countries.",
+    "abstract": "Anxiety and depression are common psychiatric comorbidities in inflammatory bowel disease (IBD), yet multinational, age-stratified comparisons across database types remain limited. To characterise anxiety and depression prevalence across IBD databases, examine age-stratified patterns and evaluate how database characteristics influence estimates. We conducted a secondary descriptive analysis of publicly available outputs from the Observational Health Data Sciences and Informatics (OHDSI) IBD characterisation initiative across 15 databases from seven countries. Prevalence was estimated for IBD overall, Crohn's disease and ulcerative colitis, stratified by five age groups, database source type and coverage duration. Anxiety prevalence ranged from 8.0% to 45.9% and depression from 7.9% to 47.9% across IBD overall and subtypes. Depression predominated in 12 of 15 databases, whereas anxiety predominated in Japanese, South Korean and French databases. By age, anxiety predominated in childhood; the anxiety-depression gap narrowed during adolescence, with crossover in several databases; prevalence was higher in adulthood, and a substantial mental health burden persisted into older age. Government claims databases reported relatively high estimates, with prevalence clustering more closely by source type than coverage duration. Anxiety and depression were frequently identified in IBD, using composite phenotypes, with substantial variation across countries, age groups and database types, although estimates were derived predominantly from US databases. Age-stratified patterns were consistent across IBD subtypes, warranting investigation of age-related factors. Database structure and ascertainment contribute to this variation and should be considered when interpreting real-world evidence.",
+    "authors": [
+      "Koroma MM",
+      "Chan J",
+      "Jacobson K"
+    ],
+    "journal": "Alimentary pharmacology & therapeutics",
+    "journal_issn": "1365-2036",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-01",
+    "analysis_methods": [],
+    "databases_used": [],
+    "additional_data_sources": [
+      "OHDSI IBD特性評価イニシアチブの公開結果（7か国15データベース、日本のデータベースを含む）"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "疾病負荷・自然歴",
+      "方法論・バリデーション"
+    ],
+    "impact_factor": 3.17,
+    "sjr_quartile": null,
+    "openalex_topic": "Inflammatory Bowel Disease",
+    "openalex_topic_score": 0.979,
+    "openalex_subfield": "Gastroenterology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10134",
+        "name": "Inflammatory Bowel Disease",
+        "score": 0.979
+      },
+      {
+        "id": "T10272",
+        "name": "Mental Health Treatment and Access",
+        "score": 0.005
+      },
+      {
+        "id": "T10853",
+        "name": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:09.034Z",
+    "classified": true,
+    "title_ja": "炎症性腸疾患における不安とうつ：7か国15のリアルワールドデータベースにおける年齢層別パターンとデータベース間の異質性",
+    "abstract_ja": "OHDSIのIBD特性評価イニシアチブの公開結果を用い、7か国15データベースでIBD患者の不安・うつの有病率を年齢層別に比較した。多くのデータベースではうつが優位だったが、日本・韓国・フランスでは不安が優位だった。推定値はデータベースの種類によりまとまる傾向があり、データ構造の影響を考慮する必要が示された。"
+  },
+  {
+    "id": "pmid-43120228",
+    "pubmed_id": "43120228",
+    "doi": "10.1007/s11095-026-04240-y",
+    "title": "Structure-Based Machine-Learning Prioritization of Anaphylactic Shock-Related Pharmacovigilance Reporting Patterns Using Integrated JADER and FAERS Data.",
+    "abstract": "To develop and evaluate a chemically interpretable structure-based machine-learning framework for prioritizing anaphylactic shock-related pharmacovigilance reporting patterns using integrated Japanese Adverse Drug Event Report (JADER) and FDA Adverse Event Reporting System (FAERS) data. Compound-level weak labels were mapped to standardized small-molecule structures. The primary extended-connectivity-fingerprint logistic-regression model used a locked scaffold split. Sensitivity analyses varied positive-report thresholds (≥3, ≥4, ≥5) and negative reporting-opportunity thresholds (≥20, ≥50, ≥100). A dense message-passing neural network was evaluated on identical partitions, with chemical-context and retrospective top-k analyses. The dataset contained 920 structures (182 positive, 738 negative). Primary ROC-AUC/PR-AUC were 0.744/0.579. At the reviewer-specified ≥4 cutoff, ROC-AUC/PR-AUC were 0.734/0.570; at ≥5, PR-AUC decreased to 0.471. On the identical 169-compound test set, the graph model achieved ROC-AUC/PR-AUC of 0.660/0.327. Nine of the top 10 ranked compounds were positive (precision 0.900; 4.23-fold enrichment), with enrichment retained outside five targeted drug classes. The framework supports retrospective structure-based signal triage and hypothesis generation, not estimation of incidence, causality, or individual clinical risk.",
+    "authors": [
+      "Enokiya T",
+      "Yamaguchi T"
+    ],
+    "journal": "Pharmaceutical research",
+    "journal_issn": "1573-904X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-01",
+    "analysis_methods": [
+      "機械学習・AI",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用",
+      "方法論・バリデーション"
+    ],
+    "impact_factor": 4.65,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.847,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.847
+      },
+      {
+        "id": "T10211",
+        "name": "Computational Drug Discovery Methods",
+        "score": 0.147
+      },
+      {
+        "id": "T11117",
+        "name": "Drug-Induced Adverse Reactions",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:09.543Z",
+    "classified": true,
+    "title_ja": "JADERとFAERSの統合データを用いたアナフィラキシーショック関連報告パターンの構造ベース機械学習による優先順位付け",
+    "abstract_ja": "JADERとFAERSを統合した報告データから化合物単位のラベルを作成し、分子構造に基づく機械学習でアナフィラキシーショック関連の報告パターンを予測した。920構造で主解析のROC-AUCは0.744で、上位10化合物中9つが陽性だった。シグナルのトリアージと仮説生成を支援する枠組みとして位置づけられる。"
+  },
+  {
+    "id": "pmid-43120232",
+    "pubmed_id": "43120232",
+    "doi": "10.1007/s10384-026-01458-6",
+    "title": "Nationwide trends in dacryoendoscopy use in Japan: an analysis of national database open data.",
+    "abstract": "To characterize nationwide reimbursement trends in dacryoendoscopy use for examination and lacrimal duct intubation in Japan. Repeated cross-sectional analysis of publicly available aggregate claims data. We analyzed the Japanese National Database (NDB) Open Data for fiscal years (FYs) 2015-2024. Therapeutic categories were lacrimal duct intubation using a dacryoendoscope (K202-1-related), other lacrimal duct intubation (K202-2), and dacryocystorhinostomy (DCR; K204); dacryoendoscopic examination (D277-2) was available from FY2018. From FY2022, the K202-1-related category included K202-1-specific bundled-payment records (A400 item 3). Each record represented one reimbursement-item event. The K202-1-related category was a reimbursement indicator, not an exact count of endoluminal lacrimal duct recanalization (ELDR) procedures. Between FY2015 and FY2024, reimbursement-item events for lacrimal duct intubation using a dacryoendoscope (K202-1-related) increased from 12,395 to 22,479, and their share of total intubation events rose from 66.4% to 81.0%. Events for other lacrimal duct intubation (K202-2) decreased from 6,271 to 5,257, whereas those for DCR (K204) increased from 3,821 to 4,635. Dacryoendoscopic examination (D277-2) events increased from 5,728 in FY2018 to 10,040 in FY2024. In FY2024, outpatient shares were 92.4% for lacrimal duct intubation using a dacryoendoscope (K202-1-related) and 98.7% for dacryoendoscopic examination (D277-2); 66.4% of DCR (K204) events were inpatient. The treated-side sensitivity analysis yielded similar results. Nationwide reimbursement trends show increasing claims-recorded use of dacryoendoscopy in Japan for both lacrimal duct intubation and examination, predominantly in outpatient care.",
+    "authors": [
+      "Hoshi S",
+      "Tasaki K",
+      "Kikuchi K",
+      "Hiraoka T",
+      "Oshika T"
+    ],
+    "journal": "Japanese journal of ophthalmology",
+    "journal_issn": "1613-2246",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-01",
+    "analysis_methods": [],
+    "databases_used": [
+      "NDBオープンデータ"
+    ],
+    "additional_data_sources": [],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 3.34,
+    "sjr_quartile": null,
+    "openalex_topic": "Nasolacrimal Duct Obstruction Treatments",
+    "openalex_topic_score": 0.997,
+    "openalex_subfield": "Ophthalmology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T12523",
+        "name": "Nasolacrimal Duct Obstruction Treatments",
+        "score": 0.997
+      },
+      {
+        "id": "T10997",
+        "name": "Ocular Surface and Contact Lens",
+        "score": 0.001
+      },
+      {
+        "id": "T10391",
+        "name": "Healthcare Policy and Management",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:10.023Z",
+    "classified": true,
+    "title_ja": "日本における涙道内視鏡使用の全国動向：NDBオープンデータの解析",
+    "abstract_ja": "NDBオープンデータ（2015-2024年度）を用い、涙道内視鏡による検査と涙管チューブ挿入の算定動向を分析した。涙道内視鏡併用チューブ挿入は12,395件から22,479件に増加し、チューブ挿入全体に占める割合は66.4%から81.0%に上昇した。涙道内視鏡の使用は主に外来で増加していた。"
+  },
+  {
+    "id": "pmid-43108480",
+    "pubmed_id": "43108480",
+    "doi": "10.1192/bjo.2026.12151",
+    "title": "Real-world treatment pathways involving electroconvulsive therapy and clozapine in schizophrenia spectrum disorders.",
+    "abstract": "Clozapine is the recommended treatment for treatment-resistant schizophrenia, whereas electroconvulsive therapy (ECT) is generally reserved for selected clinical situations, including inadequate response to pharmacotherapy and severe symptom exacerbations. However, little is known about how these treatments are sequenced in routine clinical practice. To examine the temporal relationship between ECT and clozapine initiation in patients with schizophrenia spectrum disorders in Japan. We conducted a retrospective cohort study using a nationwide hospital claims database covering the period April 2008 to March 2025. Patients with schizophrenia spectrum disorders (ICD-10 F2) who received ECT were identified. Clozapine initiation was classified as occurring before, on or after the first ECT session. Kaplan-Meier analysis was used to estimate the cumulative incidence of clozapine initiation following ECT. Among 3213 patients with schizophrenia spectrum disorders who received ECT, only 131 (4.1%) received clozapine during the observation period. Clozapine initiation occurred more frequently after ECT than before (78 (2.4%) v. 52 (1.6%) patients). Among patients who initiated clozapine on or after ECT, 65.8% did so within 1 year of the first ECT session. In this nationwide claims-based study, clozapine initiation occurred more frequently after than before ECT among patients with schizophrenia spectrum disorders. Most post-ECT clozapine initiations occurred within the first year following treatment, suggesting that ECT and clozapine are sometimes implemented as sequential components of a common treatment pathway in routine psychiatric practice. However, clozapine remained uncommon overall, despite the severity of illness implied by ECT treatment.",
+    "authors": [
+      "Hata M",
+      "Miyazaki Y",
+      "Takahashi S"
+    ],
+    "journal": "BJPsych open",
+    "journal_issn": "2056-4724",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-30",
+    "analysis_methods": [
+      "生存時間分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "全国規模の病院レセプトデータベース"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 1.72,
+    "sjr_quartile": null,
+    "openalex_topic": "Electroconvulsive Therapy Studies",
+    "openalex_topic_score": 0.916,
+    "openalex_subfield": "Psychiatry and Mental health",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11921",
+        "name": "Electroconvulsive Therapy Studies",
+        "score": 0.916
+      },
+      {
+        "id": "T10023",
+        "name": "Schizophrenia research and treatment",
+        "score": 0.082
+      },
+      {
+        "id": "T11071",
+        "name": "Treatment of Major Depression",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:06.541Z",
+    "classified": true,
+    "title_ja": "統合失調症スペクトラム障害における電気けいれん療法とクロザピンの実臨床での治療経路",
+    "abstract_ja": "全国規模の病院レセプトデータベース（2008-2025年）を用い、ECTを受けた統合失調症スペクトラム障害患者3,213人でクロザピン導入の時期を検討した。クロザピン導入は4.1%にとどまり、ECT前より後の導入が多く、その約3分の2は初回ECTから1年以内だった。重症にもかかわらずクロザピンの使用は少なかった。"
+  },
+  {
+    "id": "pmid-43112659",
+    "pubmed_id": "43112659",
+    "doi": "10.1016/j.sleep.2026.109392",
+    "title": "Orexin receptor antagonists and REM sleep-related experiences at the sleep-wake boundary: a disproportionality analysis of the Japanese adverse drug event report database and the FDA adverse event reporting system.",
+    "abstract": "Dual orexin receptor antagonists (DORAs) do not reduce, and may modestly increase, REM sleep, whereas benzodiazepines slightly reduce its proportion. We examined whether this difference is reflected in reports of REM-related experiences and hallucinations. We conducted a disproportionality analysis of the Japanese Adverse Drug Event Report database (JADER; fiscal years 2014-2026) and the FDA Adverse Event Reporting System (FAERS; 2014Q3-2026Q2). Reports with a DORA as suspect drug were compared with those with a benzodiazepine or Z-drug (BZ/Z). Events were grouped by proximity to REM sleep: REM-core events (nightmare, abnormal dreams, sleep paralysis), hypnagogic/hypnopompic hallucinations, and other hallucinations. Reporting odds ratios (RORs) were estimated with Firth-penalised logistic regression adjusted for age, sex, reporter type and co-reported drugs, and a trend across tiers was tested. We analysed 756,542 JADER and 16,265,596 FAERS reports. Adjusted RORs for DORA-only versus BZ/Z-only reports in JADER and FAERS, respectively, were 37.8 (95% CI 15.7-91.3) and 17.4 (15.5-19.6) for REM-core events, 42.4 (10.8-166) and 13.0 (5.6-30.3) for hypnagogic/hypnopompic hallucinations, and 2.1 (1.5-3.0) and 2.1 (1.8-2.4) for other hallucinations (trend p < 0.001). Results were consistent across reporter types, periods and countries. In FAERS, onset after the end of therapy was recorded in 2.6% of REM-related reports for DORAs, 13.4% for SSRIs/SNRIs and 8.9% for BZ/Z. Disproportionate reporting with DORAs was concentrated in REM-like experiences at the sleep-wake boundary. With REM-reducing drugs, REM-related events more often had onset after discontinuation. These hypothesis-generating findings may inform counselling when hypnotics are started or stopped.",
+    "authors": [
+      "Ozaki T"
+    ],
+    "journal": "Sleep medicine",
+    "journal_issn": "1878-5506",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-30",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 2.18,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.977,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.977
+      },
+      {
+        "id": "T10985",
+        "name": "Sleep and Wakefulness Research",
+        "score": 0.009
+      },
+      {
+        "id": "T10316",
+        "name": "Sleep and related disorders",
+        "score": 0.007
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:07.021Z",
+    "classified": true,
+    "title_ja": "オレキシン受容体拮抗薬と睡眠覚醒境界でのレム睡眠関連体験：JADERとFAERSを用いた不均衡分析",
+    "abstract_ja": "JADERとFAERSを用い、オレキシン受容体拮抗薬（DORA）とベンゾジアゼピン系・Z薬の間でレム睡眠関連の有害事象報告を比較した。悪夢・異常な夢・睡眠麻痺などのレム中核事象の調整報告オッズ比はJADERで37.8、FAERSで17.4と高かった。DORAの報告は睡眠覚醒境界のレム様体験に集中していた。"
+  },
+  {
+    "id": "pmid-43112754",
+    "pubmed_id": "43112754",
+    "doi": "10.1016/j.ctarc.2026.101554",
+    "title": "Impact of comorbidities on long-term survival independent of waiting time in lung cancer patients undergoing surgery.",
+    "abstract": "Lung cancer remains the most common cause of cancer-related mortality worldwide, and improving prognosis of lung cancer is a major public health priority. The aim of this study was to clarify the causal relationships among comorbidities, waiting times and prognosis for surgical management of lung cancer. We studied patients who were treated for lung cancer between 2010 and 2018 in Japan. Data were extracted from each hospital-based cancer registry and linked to the Diagnosis Procedure Combination system. Associations between waiting times and comorbidities were assessed using logistic regression models, and associations between waiting times, comorbidities and mortality were examined using Cox proportional hazards models. A total of 1527 patients with lung cancer who underwent surgery as the initial treatment were included. A higher age-adjusted Charlson comorbidity index (ACCI) score (≥5) was significantly associated with a shorter waiting time (odds ratio [OR]: 0.79; 95% confidence interval [CI]: 0.65-0.96). Patients with waiting times of 32-62 days or ≥63 days had a significantly lower risk of death within 1 year compared with the reference group (HR: 0.57; 95% CI: 0.36-0.89 and HR: 0.52, 95% CI: 0.31-0.87, respectively). In contrast, a higher ACCI score (≥5) was associated with an increased risk of death within 5 years (HR, 1.30; 95% CI: 1.12-1.50). Among patients requiring earlier surgery, shorter waiting times and a higher 1-year mortality risk were suggested, indicating waiting time paradox. Assessing comorbidities using the CCI or ACCI may be useful for estimating long-term mortality risk. Since CCI was associated with poor prognosis, managing comorbidites may be important in patients undergoing surgery for lung cancer.",
+    "authors": [
+      "Oyama S",
+      "Tanaka R",
+      "Fukushima S",
+      "Chiba S",
+      "Mukai S",
+      "Nunomura Y",
+      "Miura T",
+      "Makiguchi T",
+      "Itoga M",
+      "Tanaka H",
+      "Taima K",
+      "Hasegawa Y",
+      "Yasugahira H",
+      "Matsuzaka M",
+      "Tasaka S"
+    ],
+    "journal": "Cancer treatment and research communications",
+    "journal_issn": "2468-2942",
+    "entrez_year": 2026,
+    "entrez_date": "2026-11-30",
+    "analysis_methods": [
+      "回帰分析",
+      "生存時間分析"
+    ],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [
+      "院内がん登録"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性",
+      "疾病負荷・自然歴"
+    ],
+    "impact_factor": 4.95,
+    "sjr_quartile": null,
+    "openalex_topic": "Lung Cancer Diagnosis and Treatment",
+    "openalex_topic_score": 0.984,
+    "openalex_subfield": "Pulmonary and Respiratory Medicine",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10202",
+        "name": "Lung Cancer Diagnosis and Treatment",
+        "score": 0.984
+      },
+      {
+        "id": "T12334",
+        "name": "Lung Cancer Research Studies",
+        "score": 0.008
+      },
+      {
+        "id": "T11930",
+        "name": "Cardiac, Anesthesia and Surgical Outcomes",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-07T00:11:07.544Z",
+    "classified": true,
+    "title_ja": "手術を受けた肺がん患者における待機期間と独立した併存疾患の長期生存への影響",
+    "abstract_ja": "院内がん登録とDPCを連結し、初回治療として手術を受けた肺がん患者1,527人を分析した。年齢調整チャールソン併存疾患指数（ACCI）5以上は待機期間の短さおよび5年死亡リスクの上昇（HR 1.30）と関連した。待機期間が長い群で1年死亡が低い「待機期間パラドックス」もみられた。"
+  },
+  {
     "id": "pmid-43106758",
     "pubmed_id": "43106758",
     "doi": "10.1016/j.bjao.2026.100897",
@@ -27,11 +1337,27 @@
     ],
     "impact_factor": 2.42,
     "sjr_quartile": null,
-    "openalex_topic": null,
-    "openalex_topic_score": null,
-    "openalex_subfield": null,
-    "openalex_field": null,
-    "openalex_topics": null,
+    "openalex_topic": "Nausea and vomiting management",
+    "openalex_topic_score": 1,
+    "openalex_subfield": "Surgery",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11785",
+        "name": "Nausea and vomiting management",
+        "score": 1
+      },
+      {
+        "id": "T10189",
+        "name": "Anesthesia and Pain Management",
+        "score": 0
+      },
+      {
+        "id": "T12020",
+        "name": "Enhanced Recovery After Surgery",
+        "score": 0
+      }
+    ],
     "auto_detected": true,
     "collected_at": "2026-11-30T00:12:13.464Z",
     "classified": true,
@@ -64,11 +1390,27 @@
     ],
     "impact_factor": 4.17,
     "sjr_quartile": null,
-    "openalex_topic": null,
-    "openalex_topic_score": null,
-    "openalex_subfield": null,
-    "openalex_field": null,
-    "openalex_topics": null,
+    "openalex_topic": "Digital Radiography and Breast Imaging",
+    "openalex_topic_score": 0.998,
+    "openalex_subfield": "Radiology, Nuclear Medicine and Imaging",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11361",
+        "name": "Digital Radiography and Breast Imaging",
+        "score": 0.998
+      },
+      {
+        "id": "T10556",
+        "name": "Global Cancer Incidence and Screening",
+        "score": 0.001
+      },
+      {
+        "id": "T10862",
+        "name": "AI in cancer detection",
+        "score": 0
+      }
+    ],
     "auto_detected": true,
     "collected_at": "2026-11-30T00:12:14.957Z",
     "classified": true,
