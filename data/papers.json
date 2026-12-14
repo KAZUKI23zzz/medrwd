@@ -1,5 +1,1130 @@
 [
   {
+    "id": "pmid-43175180",
+    "pubmed_id": "43175180",
+    "doi": "10.3390/jcm15239225",
+    "title": "Comorbid Hypertension and Postoperative Outcomes After Hip Fracture Surgery in Elderly Patients: A Nationwide Propensity Score-Matched Cohort Study.",
+    "abstract": "Background/Objectives: Hypertension is the most prevalent comorbidity among elderly patients undergoing hip fracture surgery; however, its independent impact on postoperative outcomes remains incompletely characterized. This study examined the association between comorbid hypertension and postoperative complications and in-hospital mortality using a large-scale nationwide database. Methods: This retrospective cohort study utilized Japan's nationwide DPC database, including patients aged 65 years and older who underwent surgical treatment for hip fractures between April 2016 and March 2022. After 1:1 propensity score matching using clinically relevant covariates, matched cohorts of 167,046 pairs were generated. Primary outcomes were venous thromboembolism, urinary tract infection, pneumonia, postoperative delirium, and in-hospital mortality; length of hospital stay was the secondary outcome. Results: Hypertension was associated with higher rates of venous thromboembolism (OR 1.42; 95% CI 1.37 to 1.46; RD 1.60%), urinary tract infection (OR 1.42; 95% CI 1.37 to 1.48; RD 1.16%), and postoperative delirium (OR 1.14; 95% CI 1.07 to 1.21; RD 0.19%), as well as longer hospital stay. In-hospital mortality was lower in the hypertensive group (1.5% vs. 2.0%; OR 0.78; 95% CI 0.74 to 0.82; RD -0.43%), although the absolute difference in 30-day survival was small (99.2% vs. 98.8%). These findings were consistent in a sensitivity analysis restricted to femoral neck fractures. Conclusions: Hypertension was associated with increased venous thromboembolism, urinary tract infection, postoperative delirium, and hospital stay after hip fracture surgery. Residual confounding precludes causal interpretation, particularly of the lower observed in-hospital mortality. Further prospective studies are warranted.",
+    "authors": [
+      "Mori Y",
+      "Tarasawa K",
+      "Kanabuchi R",
+      "Tanaka H",
+      "Mori N",
+      "Fushimi K",
+      "Aizawa T",
+      "Fujimori K"
+    ],
+    "journal": "Journal of clinical medicine",
+    "journal_issn": "2077-0383",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-12",
+    "analysis_methods": [
+      "傾向スコア (PSM/IPTW)",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "安全性・副作用",
+      "疾病負荷・自然歴"
+    ],
+    "impact_factor": 4.84,
+    "sjr_quartile": null,
+    "openalex_topic": "Hip and Femur Fractures",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Surgery",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11509",
+        "name": "Hip and Femur Fractures",
+        "score": 0.999
+      },
+      {
+        "id": "T11930",
+        "name": "Cardiac, Anesthesia and Surgical Outcomes",
+        "score": 0
+      },
+      {
+        "id": "T10658",
+        "name": "Bone fractures and treatments",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:23.880Z",
+    "classified": true,
+    "title_ja": "高齢者の大腿骨近位部骨折手術における併存高血圧と術後転帰：全国傾向スコアマッチングコホート研究",
+    "abstract_ja": "DPCデータベースを用いて、2016〜2022年に大腿骨近位部骨折手術を受けた65歳以上の患者で併存高血圧と術後転帰の関連を検討した（傾向スコアマッチング後167,046ペア）。高血圧は静脈血栓塞栓症（OR 1.42）、尿路感染症（OR 1.42）、術後せん妄（OR 1.14）および在院日数延長と関連した。院内死亡は高血圧群で低かったが（OR 0.78）、残余交絡の影響が考えられ因果的解釈はできない。"
+  },
+  {
+    "id": "pmid-43178745",
+    "pubmed_id": "43178745",
+    "doi": "10.1002/ags3.70327",
+    "title": "Prophylactic Intra-Abdominal Drain Placement and Postoperative Outcomes After Colectomy for Colon Cancer: A Nationwide Inpatient Database Study.",
+    "abstract": "The utility of intra-abdominal drain placement after colectomy remains controversial. We aimed to examine the association between drain placement and postoperative outcomes using a nationwide inpatient database. We conducted a retrospective cohort study using the Japanese Diagnosis Procedure Combination database. Adult patients who underwent colectomy between 2014 and 2022 were divided into two groups with and without drain placement. Baseline characteristics were adjusted using propensity score overlap weighting. The primary outcome was intra-abdominal infection, and secondary outcomes included postoperative ileus, in-hospital mortality, length of hospital stay, and hospitalization costs. A total of 253 848 patients were included, comprising 83 836 patients in the no-drain group and 170 012 patients in the drain group. In the overlap weight analysis, drain placement was associated with higher proportions of intra-abdominal infection (4.3% vs. 4.0%; risk difference [RD], 0.2%; 95% confidence interval [CI], 0.06 to 0.4) and postoperative ileus (3.6% vs. 3.1%; RD, 0.5%; 95% CI, 0.4 to 0.7). In-hospital mortality was significantly lower in the drain group (0.3% vs. 0.4%; RD, -0.1%; 95% CI, -0.1 to -0.01). Drain placement was also associated with increases in the length of hospital stay and hospitalization costs. In patients undergoing colectomy for colon cancer, prophylactic intra-abdominal drain placement was associated with higher proportions of intra-abdominal infection and ileus, longer postoperative hospital stay, and higher total hospitalization costs. These findings do not support the routine use of prophylactic intra-abdominal drains after surgery for colon cancer and suggest that selective use according to patient risk may be appropriate.",
+    "authors": [
+      "Kouzu K",
+      "Aso S",
+      "Hirano Y",
+      "Matsui H",
+      "Yoshimura K",
+      "Kitagawa H",
+      "Kato T",
+      "Yamane N",
+      "Miyoshi N",
+      "Matsuda S",
+      "Morikane K",
+      "Sasaki J",
+      "Yasunaga H",
+      "Kitagawa Y",
+      "Watanabe M",
+      "Tsujimoto H"
+    ],
+    "journal": "Annals of gastroenterological surgery",
+    "journal_issn": "2475-0328",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-12",
+    "analysis_methods": [
+      "傾向スコア (PSM/IPTW)"
+    ],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性",
+      "安全性・副作用",
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 3.35,
+    "sjr_quartile": null,
+    "openalex_topic": null,
+    "openalex_topic_score": null,
+    "openalex_subfield": null,
+    "openalex_field": null,
+    "openalex_topics": null,
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:31.131Z",
+    "classified": true,
+    "title_ja": "結腸癌に対する結腸切除術後の予防的腹腔ドレーン留置と術後転帰：全国入院データベース研究",
+    "abstract_ja": "DPCデータベースで2014〜2022年に結腸切除術を受けた253,848例を対象に、予防的腹腔ドレーン留置の有無を傾向スコアのオーバーラップ重み付けで比較した。ドレーン留置群では腹腔内感染（4.3%対4.0%）と術後イレウスが多く、在院日数と入院費用も増加した一方、院内死亡はわずかに低かった。結腸癌手術後のルーチンのドレーン留置は支持されず、リスクに応じた選択的使用が妥当と考えられた。"
+  },
+  {
+    "id": "pmid-43179465",
+    "pubmed_id": "43179465",
+    "doi": "10.1007/s10147-026-03272-z",
+    "title": "Kampo prescribing by clinical phase in women with gynecologic cancer: a nationwide claims cohort study.",
+    "abstract": "Kampo medicines are widely prescribed as supportive cancer care in Japan, but descriptions are confined to anticancer therapy or inpatient episodes. In gynecologic cancer, prescribing by clinical phase remains uncharacterized. We identified women with a definite diagnosis of gynecologic cancer in the JMDC Claims Database between January 2005 and November 2025. Observation was divided into pretreatment, during treatment, posttreatment and palliative phases. Because phases differ in length, change between phases was measured as days' supply per person-year, the product of dispensings per person-year and days' supply per dispensing. Of 78,793 women, 44,603 (56.6%) received Kampo. Among treated women, overall intensity decreased from 95.5 to 50.9 days' supply per person-year after treatment. Daikenchuto ever-use decreased from 31.9 to 8.8%, while median supply per user increased from 23 to 114 days. Its intensity decreased 3.4-fold, versus a 15.4-fold decrease in dispensings per person-year. Goshajinkigan use was associated with taxanes (28.8% vs. 3.5%) and decreased after treatment. Overall Kampo prescribing intensity decreased after cancer treatment, while the composition of formulas and days' supply per dispensing changed. Daikenchuto prescribing extended beyond the postoperative setting examined in trials, whereas goshajinkigan prescribing decreased after chemotherapy. Claims cannot establish indications, symptom persistence, effectiveness or unmet supportive-care needs.",
+    "authors": [
+      "Gou R",
+      "Fukuda T",
+      "Tanaka K",
+      "Ikeda S",
+      "Tagaya H",
+      "Yoshino O"
+    ],
+    "journal": "International journal of clinical oncology",
+    "journal_issn": "1437-7772",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-12",
+    "analysis_methods": [],
+    "databases_used": [
+      "JMDC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 3.48,
+    "sjr_quartile": null,
+    "openalex_topic": null,
+    "openalex_topic_score": null,
+    "openalex_subfield": null,
+    "openalex_field": null,
+    "openalex_topics": null,
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:35.377Z",
+    "classified": true,
+    "title_ja": "婦人科がん女性における病期フェーズ別の漢方薬処方：全国レセプトコホート研究",
+    "abstract_ja": "JMDCデータベースで婦人科がんと確定診断された女性78,793例を対象に、治療前・治療中・治療後・緩和期のフェーズ別に漢方薬処方を人年あたり処方日数で評価した。56.6%が漢方薬を処方され、全体の処方強度は治療後に95.5から50.9日分/人年に低下した。大建中湯は術後以外にも長期処方され、牛車腎気丸はタキサン使用と関連し化学療法後に減少していた。"
+  },
+  {
+    "id": "pmid-43168586",
+    "pubmed_id": "43168586",
+    "doi": "10.1253/circrep.CR-26-0209",
+    "title": "Does Electrocardiogram-Based Artificial Intelligence Detect Aortic Stenosis Solely Through Conventional Left Ventricular Hypertrophy Voltage Criteria?: An Analysis of the Clinical Deep Data Accumulation System (CLIDAS) Database.",
+    "abstract": "Aortic stenosis (AS) is a progressive valvular disease associated with poor prognosis once symptoms develop, yet routine echocardiographic screening is impractical. While artificial intelligence (AI)-based electrocardiogram (ECG) models have shown promise for AS detection, it remains unclear whether they primarily reflect conventional left ventricular hypertrophy (LVH) voltage criteria or capture additional ECG features. We developed a deep learning model using 244,816 ECGs from 51,713 patients across 6 academic institutions in Japan (Clinical Deep Data Accumulation System [CLIDAS] database). AS labels were derived from inpatient Diagnosis Procedure Combination (DPC) codes. The model achieved an area under the receiver operating characteristic curve (AUC) of 0.849 (95% confidence interval 0.832-0.865) in the independent test cohort, with consistent performance across institutions, sex, and age. At a threshold of 0.1, sensitivity was 79.1%, specificity was 73.9%, and negative predictive value (NPV) was 98.0%. Conventional LVH voltage criteria (Sokolow-Lyon AUC 0.706; Cornell AUC 0.692) showed lower performance, and adding them to the AI model conferred no incremental benefit (AUC 0.849 vs. 0.847). Gradient-weighted class activation mapping (Grad-CAM) revealed predominant attention around QRS complexes in limb leads, beyond regions typically assessed in LVH evaluation. This multicenter AI-ECG model demonstrated strong discrimination for AS and captured ECG features beyond conventional LVH voltage criteria. The high NPV suggests it may be useful as a rule-out tool.",
+    "authors": [
+      "Shimada T",
+      "Kodera S",
+      "Sawano S",
+      "Guan J",
+      "Saitoh W",
+      "Wakasa S",
+      "Ito S",
+      "Yanagishita T",
+      "Hayashi Y",
+      "Shibata A",
+      "Ito A",
+      "Otsuka K",
+      "Higashikuni Y",
+      "Okamura H",
+      "Tsujita K",
+      "Node K",
+      "Yamaguchi O",
+      "Makimoto H",
+      "Kabutoya T",
+      "Imai Y",
+      "Nakayama M",
+      "Sato H",
+      "Fujita H",
+      "Kohro T",
+      "Matoba T",
+      "Takeda N",
+      "Fukuda D",
+      "Nagai R"
+    ],
+    "journal": "Circulation reports",
+    "journal_issn": "2434-0790",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-11",
+    "analysis_methods": [
+      "機械学習・AI"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "CLIDAS（国内6大学病院の心電図・診療データを集積した臨床データベース、DPCコードで大動脈弁狭窄症を定義）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "方法論・バリデーション"
+    ],
+    "impact_factor": 1.86,
+    "sjr_quartile": null,
+    "openalex_topic": "ECG Monitoring and Analysis",
+    "openalex_topic_score": 0.932,
+    "openalex_subfield": "Cardiology and Cardiovascular Medicine",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11021",
+        "name": "ECG Monitoring and Analysis",
+        "score": 0.932
+      },
+      {
+        "id": "T11396",
+        "name": "Artificial Intelligence in Healthcare",
+        "score": 0.018
+      },
+      {
+        "id": "T12419",
+        "name": "Phonocardiography and Auscultation Techniques",
+        "score": 0.016
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:13.007Z",
+    "classified": true,
+    "title_ja": "心電図AIは従来の左室肥大電位基準だけで大動脈弁狭窄症を検出しているのか：CLIDASデータベースの解析",
+    "abstract_ja": "国内6施設のCLIDASデータベース（51,713例・244,816心電図）を用い、DPCコードで定義した大動脈弁狭窄症を検出する深層学習モデルを構築した。独立テストコホートでAUC 0.849、陰性的中率98.0%を示し、Sokolow-Lyon（AUC 0.706）やCornell基準を上回り、これらを加えても性能は向上しなかった。Grad-CAMでは四肢誘導QRS周辺に注目しており、従来の左室肥大基準を超える心電図特徴を捉えていることが示された。"
+  },
+  {
+    "id": "pmid-43168650",
+    "pubmed_id": "43168650",
+    "doi": "10.1177/00185787261506196",
+    "title": "Myelosuppression and Infectious Complications of Temozolomide: A Multinational Pharmacovigilance Assessment in Neuro-Oncology.",
+    "abstract": "Temozolomide-associated myelosuppression and infection have not been compared using harmonized analyses across international spontaneous-report systems. A retrospective disproportionality analysis was conducted using de-identified reports from the United States Food and Drug Administration Adverse Event Reporting System (FAERS), the Japanese Adverse Drug Event Report database (JADER), and Canada Vigilance. Temozolomide suspect reports were evaluated for 7 prespecified endpoint families: thrombocytopenia, neutropenia/febrile neutropenia, leukopenia/lymphopenia, pancytopenia/marrow failure, anemia, severe infection, and opportunistic infection. Reporting odds ratio (ROR) was the primary measure; proportional reporting ratio (PRR), Bayesian confidence propagation neural network (BCPNN), and multi-item gamma-Poisson shrinker (MGPS) were supportive measures. Results were not pooled across databases. The primary analysis included 26 081 temozolomide suspect reports. The primary ROR criterion was met in 20 of 21 database-endpoint combinations. All hematologic endpoints and opportunistic infection met the criterion in all 3 databases. Severe infection was positive in FAERS (1169 cases; ROR 2.23, 95% confidence interval [CI] 2.10-2.36) and JADER (113 cases; ROR 2.70, 95% CI 2.23-3.28), but not Canada Vigilance (36 cases; ROR 0.55, 95% CI 0.40-0.77). ROR direction was preserved in 110 of 112 sensitivity comparisons. Temozolomide showed reproducible hematologic disproportionality, whereas infection signals were heterogeneous. Opportunistic infection, particularly Pneumocystis-related reporting, remained clinically relevant. These findings support monitoring myelosuppression and infection as connected safety concerns but do not establish incidence or causality.",
+    "authors": [
+      "Kong L",
+      "Gong L",
+      "Li P",
+      "Bi Y",
+      "Ren Y",
+      "Wang Y",
+      "Guo Y"
+    ],
+    "journal": "Hospital pharmacy",
+    "journal_issn": "0018-5787",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-11",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS",
+      "Canada Vigilance"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 1.33,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.999
+      },
+      {
+        "id": "T11235",
+        "name": "Statistical Methods in Clinical Trials",
+        "score": 0
+      },
+      {
+        "id": "T12172",
+        "name": "Neutropenia and Cancer Infections",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:15.636Z",
+    "classified": true,
+    "title_ja": "テモゾロミドによる骨髄抑制と感染性合併症：神経腫瘍領域における多国間ファーマコビジランス評価",
+    "abstract_ja": "FAERS・JADER・Canada Vigilanceを用い、テモゾロミドの骨髄抑制と感染に関する7つの評価項目について不均衡分析（ROR主解析、PRR・BCPNN・MGPS補助）を行った。21のDB×評価項目の組み合わせのうち20で基準を満たし、血液学的事象と日和見感染は3DBすべてでシグナルを示した。一方、重症感染はFAERSとJADERでは陽性だがCanada Vigilanceでは陰性で、感染シグナルは不均一であった。"
+  },
+  {
+    "id": "pmid-43168699",
+    "pubmed_id": "43168699",
+    "doi": "10.3389/fendo.2026.1908704",
+    "title": "Real-world safety signals of octreotide, pegvisomant, and their co-reporting in acromegaly: a FAERS/JADER pharmacovigilance study with single-center clinical contextualization.",
+    "abstract": "Pharmacotherapy is essential for long-term biochemical control of acromegaly, but real-world evidence on adverse event (AE) reporting patterns remains limited. We characterized AE reporting patterns for octreotide, pegvisomant, and their co-reporting using pharmacovigilance data, with pretreatment data from a single-center cohort providing clinical context. Deduplicated reports involving acromegaly were retrieved from the US Food and Drug Administration Adverse Event Reporting System (FAERS) and classified into octreotide, pegvisomant, and octreotide-pegvisomant (OCT-PEG) co-reporting groups. Disproportionality was assessed at both the system organ class (SOC) and preferred term (PT) levels using four methods. Analyses included sex-stratified comparisons, time-to-onset (TTO) analysis, multivariable logistic regression, and PT-level sensitivity analysis restricted by indication and based on unique reports. SOC-level signals from FAERS were compared descriptively with exploratory SOC-level findings from the Japanese Adverse Drug Event Report database (JADER) and contextualized using pretreatment data from a single-center acromegaly cohort. The analysis included 5,670 eligible FAERS reports: 3,344 for octreotide, 1,864 for pegvisomant, and 462 for OCT-PEG co-reporting. Prominent PT signals included increased blood pressure and cholelithiasis for octreotide and OCT-PEG co-reporting groups, and increased hepatic enzymes and injection-site events for pegvisomant group. The indication-restricted analysis yielded consistent support for the blood-pressure-related findings with octreotide and the principal hepatic and injection-site findings with pegvisomant. Median TTOs were 793.5, 543.0, and 628.0 days, respectively, with most reported TTOs exceeding 360 days. Weibull shape parameters were below 1 in all three groups. Among 3,906 complete cases, older age and later reporting periods were associated with higher odds of hospitalization-code recording; reporting-group differences were attenuated after excluding reports without recorded outcomes. JADER included 142 reports, with some SOC-level signals overlapping with those in FAERS. Single-center data showed pretreatment findings of elevated blood pressure, diabetes mellitus, and nodular thyroid disease. The octreotide, pegvisomant, and OCT-PEG co-reporting groups showed partially overlapping but distinct disproportionality patterns. Biliary events, blood-pressure-related PTs, hepatic laboratory abnormalities, metabolic findings, and injection-site PTs warrant further evaluation and appropriate clinical monitoring.",
+    "authors": [
+      "Feng T",
+      "Chen Y",
+      "Lin S",
+      "Li J",
+      "Wei L",
+      "Wang S"
+    ],
+    "journal": "Frontiers in endocrinology",
+    "journal_issn": "1664-2392",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-11",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS",
+      "単施設の先端巨大症患者コホート"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 6.87,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.922,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.922
+      },
+      {
+        "id": "T10832",
+        "name": "Pituitary Gland Disorders and Treatments",
+        "score": 0.073
+      },
+      {
+        "id": "T10902",
+        "name": "Complementary and Alternative Medicine Studies",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:19.297Z",
+    "classified": true,
+    "title_ja": "先端巨大症におけるオクトレオチド・ペグビソマントおよび併用報告の実臨床安全性シグナル：単施設臨床データで文脈化したFAERS/JADERファーマコビジランス研究",
+    "abstract_ja": "FAERSの先端巨大症関連報告5,670件を対象に、オクトレオチド、ペグビソマントおよび両剤の併用報告の有害事象を4手法の不均衡分析・発現時期解析・多変量ロジスティック回帰で評価し、JADER（142件）および単施設コホートと比較した。オクトレオチドでは血圧上昇と胆石症、ペグビソマントでは肝酵素上昇と注射部位反応のシグナルが検出された。JADERでも一部の器官別シグナルがFAERSと重なり、胆道・血圧・肝機能関連事象の監視の必要性が示された。"
+  },
+  {
+    "id": "pmid-43172480",
+    "pubmed_id": "43172480",
+    "doi": "10.1016/j.jgar.2026.12.003",
+    "title": "Broad-spectrum antimicrobial use in febrile neutropenia among patients with hematological malignancies in Japan: a nationwide claims analysis using the Japanese Diagnosis Procedure Combination database.",
+    "abstract": "Febrile neutropenia (FN) frequently requires broad-spectrum antimicrobial therapy in patients with hematological malignancies. Days of Antibiotic Spectrum Coverage (DASC) incorporates both antimicrobial consumption and spectrum, but nationwide data in hematology practice remain limited. This nationwide retrospective observational study used the Japanese Diagnosis Procedure Combination database (2020-2022) and the Japan Surveillance for Infection Prevention and Healthcare Epidemiology database (2013-2024). FN was identified using a validated claims-based algorithm. Antimicrobial exposure was assessed using days of therapy (DOT), DASC, and DASC/DOT ratios, and proportions of resistant isolates were described in hemato-oncology wards. Among 115,479 patients with hematological malignancies, 12,722 FN patients were identified. Antimicrobial exposure was greatest in acute myeloid leukemia, with a mean antipseudomonal therapy duration of 19.6 days and DASC of 6,728 per 1,000 hospital-days. DASC/DOT ratios were similar across malignancy subtypes (8.90-9.43). Cefepime was the most common initial antipseudomonal agent (49.3%-62.1% of patients), and 38.6%-69.5% of patients received a carbapenem during hospitalization. In 2024, proportions of resistant isolates in hemato-oncology wards included third-generation cephalosporin-resistant E. coli (33.6%) and K. pneumoniae (27.2%), levofloxacin-resistant Enterobacterales (23.6%), MRSA among S. aureus (43.9%), and meropenem-resistant P. aeruginosa (7.0%); meropenem-resistant Enterobacterales were uncommon (0.7%). Patients with FN and hematological malignancies had substantial broad-spectrum antimicrobial exposure, with similar DASC/DOT ratios across disease subtypes. Proportions of resistant Gram-negative isolates were higher in hemato-oncology wards than in other ward categories. Whether DASC can serve as a benchmark for antimicrobial stewardship in hematology practice requires validation in future studies.",
+    "authors": [
+      "Ishikawa K",
+      "Mori N",
+      "Fushimi K",
+      "Ishikawa KB"
+    ],
+    "journal": "Journal of global antimicrobial resistance",
+    "journal_issn": "2213-7173",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-11",
+    "analysis_methods": [],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [
+      "JANIS（厚生労働省院内感染対策サーベイランス）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 2.65,
+    "sjr_quartile": null,
+    "openalex_topic": "Neutropenia and Cancer Infections",
+    "openalex_topic_score": 0.974,
+    "openalex_subfield": "Oncology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T12172",
+        "name": "Neutropenia and Cancer Infections",
+        "score": 0.974
+      },
+      {
+        "id": "T10897",
+        "name": "Antibiotic Use and Resistance",
+        "score": 0.025
+      },
+      {
+        "id": "T10147",
+        "name": "Antibiotic Resistance in Bacteria",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:21.600Z",
+    "classified": true,
+    "title_ja": "日本の造血器悪性腫瘍患者の発熱性好中球減少症における広域抗菌薬使用：DPCデータベースを用いた全国レセプト解析",
+    "abstract_ja": "DPCデータベース（2020〜2022年）とJANISデータを用い、造血器悪性腫瘍患者の発熱性好中球減少症12,722例における抗菌薬使用をDOTおよびDASC（抗菌スペクトラムを加味した指標）で評価した。急性骨髄性白血病で抗緑膿菌薬使用が最も長く（平均19.6日）、DASC/DOT比は病型間で同程度であった。初期薬はセフェピムが最多で、38.6〜69.5%がカルバペネムを使用し、血液内科病棟では耐性グラム陰性菌の割合が他病棟より高かった。"
+  },
+  {
+    "id": "pmid-43162935",
+    "pubmed_id": "43162935",
+    "doi": "10.31662/jmaj.2026-0027",
+    "title": "Prescription Volume and Costs of Over-the-Counter-like Drugs in Japan by Patient and Healthcare Facility Characteristics: A Nationwide Descriptive Study.",
+    "abstract": "\"Over-the-counter (OTC)-like drugs\" are prescription medicines that contain the same or similar active ingredients as OTC drugs but receive reimbursement under Japan's universal health insurance system. Despite ongoing policy discussions regarding the potential exclusion of these drugs from insurance coverage or increased patient cost-sharing, evidence describing their real-world prescription volume and costs is limited. We aimed to characterize the use of representative OTC-like drugs in Japan and examine variations by patient and healthcare facility characteristics. This nationwide descriptive study was conducted using two claims-based data sources. From the National Database of Health Insurance Claims Open Data, we summarized the overall annual prescription volume and costs, further stratified by sex and age group, for fiscal years (FYs) 2018-2023. Using the DeSC database, we performed additional stratified analyses by comorbidity burden, health insurance type, and healthcare facility type. Five OTC-like drug categories were examined: oral single-agent acetaminophen, oral single-agent nonsteroidal anti-inflammatory drugs, topical anti-inflammatory patches, second-generation antihistamines, and heparinoid-containing topical preparations. In FY2023, the five OTC-like drug categories accounted for 17.4 billion prescriptions nationwide (139.6 per capita) and total costs of 288.1 billion yen (2317.0 yen per capita). Heparinoid-containing topical preparations and topical anti-inflammatory patches comprised the largest prescription volumes, whereas second-generation antihistamines and topical anti-inflammatory patches accounted for the highest costs. Prescription volume and costs were higher among females and increased markedly with age, particularly for topical anti-inflammatory patches. Per capita values also increased with greater comorbidity burden, with the highest values observed among individuals covered by the Medical Care System for the Advanced Elderly. Clinics showed higher per capita prescription volume and costs than hospitals. The use of representative OTC-like drugs in Japan is large and varies considerably by patient and healthcare facility characteristics. The potential impact of policy changes may differ across patient and healthcare facility groups; therefore, these impacts should be estimated in advance and carefully monitored after implementation.",
+    "authors": [
+      "Kimura Y",
+      "Okada A",
+      "Aso S",
+      "Yasunaga H"
+    ],
+    "journal": "JMA journal",
+    "journal_issn": "2433-3298",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-10",
+    "analysis_methods": [],
+    "databases_used": [
+      "NDBオープンデータ",
+      "DeSC Healthcare"
+    ],
+    "additional_data_sources": [],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 1.76,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmaceutical Economics and Policy",
+    "openalex_topic_score": 0.948,
+    "openalex_subfield": "Economics and Econometrics",
+    "openalex_field": "Economics, Econometrics and Finance",
+    "openalex_topics": [
+      {
+        "id": "T11792",
+        "name": "Pharmaceutical Economics and Policy",
+        "score": 0.948
+      },
+      {
+        "id": "T10391",
+        "name": "Healthcare Policy and Management",
+        "score": 0.021
+      },
+      {
+        "id": "T11531",
+        "name": "Healthcare Systems and Reforms",
+        "score": 0.01
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:05.143Z",
+    "classified": true,
+    "title_ja": "日本におけるOTC類似薬の処方量と費用の患者・医療機関特性別評価：全国記述研究",
+    "abstract_ja": "NDBオープンデータ（2018〜2023年度）とDeSCデータベースを用い、解熱鎮痛薬・NSAIDs・外用消炎鎮痛貼付剤・第2世代抗ヒスタミン薬・ヘパリン類似物質外用薬の5種のOTC類似薬の処方量と費用を記述した。2023年度は全国で174億処方（1人あたり139.6）、総費用2,881億円にのぼり、女性・高齢者・併存疾患の多い者・後期高齢者医療制度加入者・診療所で多かった。保険適用除外などの政策変更の影響は患者・施設群で異なるため、事前推計と実施後のモニタリングが必要とされた。"
+  },
+  {
+    "id": "pmid-43163135",
+    "pubmed_id": "43163135",
+    "doi": "10.31662/jmaj.2025-0458",
+    "title": "Nationwide Evaluation of Perioperative Pharmacy Service Fee Claiming Rates in Japan: A Cross-sectional Analysis of the National Database of Health Insurance Claims and Specific Health Checkups of Japan Open Data.",
+    "abstract": "In 2022, Japan introduced the perioperative pharmacy service fee (PPSF) to strengthen pharmacist involvement in perioperative care. However, the extent of adoption and its relationship to workforce resources remain unclear. Using the National Database of Health Insurance Claims and Specific Health Checkups of Japan (NDB) Open Data for fiscal years (FYs) 2022 and 2023, we evaluated prefectural-level PPSF claiming rates and their associations with hospital pharmacists and anesthesiologists. Workforce indicators were analyzed both as absolute numbers and as prefecture-level averages standardized by population size, number of hospitals, and number of hospital beds. Associations were assessed using Spearman's rank correlation and multivariable regression. The nationwide PPSF claiming rate increased from 14.3% in FY2022 to 20.4% in FY2023 (+6.1 percentage points), while the anesthesia management fee decreased slightly (45.0% to 44.0%). Choropleth maps revealed marked geographic disparities, with several prefectures reporting zero claims in both years. PPSF claiming rates showed moderate positive associations with hospital pharmacists per hospital (ρ = 0.53; p <0.001), hospital pharmacists per 100 beds (ρ = 0.58; p <0.001), anesthesiologists per hospital (ρ = 0.52; p <0.001), and anesthesiologists per 100 beds (ρ = 0.53; p <0.001), whereas population-based indicators were not significant. Multivariable regression explained 14% of the variance for absolute indicators (p = 0.037) and 36% for standardized indicators (p <0.001), although no individual coefficients remained significant. PPSF has expanded nationally but with persistent regional inequities. PPSF claiming rates are more strongly linked to workforce density within hospitals than to population-level supply, underscoring the importance of aligning staffing capacity with institutional requirements.",
+    "authors": [
+      "Mazda Y"
+    ],
+    "journal": "JMA journal",
+    "journal_issn": "2433-3298",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-10",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "NDBオープンデータ"
+    ],
+    "additional_data_sources": [
+      "都道府県別の病院薬剤師数・麻酔科医数等の医療資源統計"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "医療の質・アクセスの格差",
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 1.76,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacy and Medical Practices",
+    "openalex_topic_score": 0.802,
+    "openalex_subfield": "Pharmacy",
+    "openalex_field": "Health Professions",
+    "openalex_topics": [
+      {
+        "id": "T13970",
+        "name": "Pharmacy and Medical Practices",
+        "score": 0.802
+      },
+      {
+        "id": "T10496",
+        "name": "Pharmaceutical Practices and Patient Outcomes",
+        "score": 0.094
+      },
+      {
+        "id": "T10391",
+        "name": "Healthcare Policy and Management",
+        "score": 0.039
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:06.781Z",
+    "classified": true,
+    "title_ja": "日本における周術期薬剤管理加算の算定率の全国評価：NDBオープンデータを用いた横断研究",
+    "abstract_ja": "NDBオープンデータ（2022・2023年度）を用いて、2022年に新設された周術期薬剤管理加算の都道府県別算定率と病院薬剤師・麻酔科医数との関連を検討した。全国の算定率は14.3%から20.4%に上昇したが、算定ゼロの県もあるなど地域格差が大きかった。算定率は人口あたりではなく病院あたり・病床あたりの薬剤師・麻酔科医数と中等度の正の相関を示した。"
+  },
+  {
+    "id": "pmid-43163305",
+    "pubmed_id": "43163305",
+    "doi": "10.31662/jmaj.2026-0306",
+    "title": "High Initial Mesalamine Dose is Associated with Early Discontinuation of Mesalamine Therapy in Patients with Ulcerative Colitis: A Nationwide Claims Database Study.",
+    "abstract": "Mesalamine is the cornerstone of ulcerative colitis (UC) treatment; however, some patients discontinue treatment early, often because of intolerance. In this study, we aimed to evaluate the clinical characteristics of patients who discontinued mesalamine early and the subsequent outcomes using a nationwide claims database. This retrospective study was conducted using a large-scale Japanese claims database. Patients newly prescribed oral mesalamine were classified into the early discontinuation (single prescription for <30 days) and the continuation groups. Multivariable logistic regression was used to identify factors associated with early discontinuation. Long-term outcomes, including the initiation of corticosteroids, immunomodulators, advanced therapies, and surgery, were compared using the Kaplan-Meier analysis. Overall, 5,673 patients were included (early discontinuation group: 280; continuation group: 5,393). Treatment was discontinued early in approximately 5% of patients. The early discontinuation group had significantly higher rates of corticosteroid, immunomodulator, and advanced therapy use (all p < 0.05), whereas surgery rates did not differ between the groups. Multivariable analysis showed that a high initial mesalamine dose was associated with early treatment discontinuation (adjusted odds ratio: 1.14 per 1-g increase, 95% confidence interval: 1.01-1.29). The risk of treatment discontinuation associated with the multimatrix system mesalamine formulation was higher than that associated with pH-dependent mesalamine. Approximately 5% of patients with UC discontinued mesalamine early; the discontinuation was associated with treatment escalation. Although a higher initial mesalamine dose and multimatrix system formulation were associated with early discontinuation, the influence of baseline disease activity could not be fully excluded. Further studies are needed to clarify the factors contributing to early mesalamine discontinuation.",
+    "authors": [
+      "Moroi R",
+      "Kakuta Y",
+      "Iwaki H",
+      "Okamoto D",
+      "Nagai H",
+      "Shimoyama Y",
+      "Naito T",
+      "Masamune A"
+    ],
+    "journal": "JMA journal",
+    "journal_issn": "2433-3298",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-10",
+    "analysis_methods": [
+      "回帰分析",
+      "生存時間分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "国内の大規模レセプトデータベース（名称不明）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "安全性・副作用"
+    ],
+    "impact_factor": 1.76,
+    "sjr_quartile": null,
+    "openalex_topic": "Inflammatory Bowel Disease",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Gastroenterology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10134",
+        "name": "Inflammatory Bowel Disease",
+        "score": 0.999
+      },
+      {
+        "id": "T11964",
+        "name": "Pregnancy and Medication Impact",
+        "score": 0
+      },
+      {
+        "id": "T13569",
+        "name": "Microscopic Colitis",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:06.896Z",
+    "classified": true,
+    "title_ja": "潰瘍性大腸炎患者におけるメサラジン高用量開始は早期中止と関連する：全国レセプトデータベース研究",
+    "abstract_ja": "国内の大規模レセプトデータベースで経口メサラジンを新規処方された潰瘍性大腸炎患者5,673例を対象に、早期中止（30日未満の単回処方）の要因と転帰を検討した。約5%が早期中止し、中止群ではステロイド・免疫調節薬・先進治療の導入が多かったが手術率に差はなかった。開始用量が1g多いごとに早期中止のオッズが1.14倍となり、MMX製剤はpH依存性製剤より中止リスクが高かった。"
+  },
+  {
+    "id": "pmid-43166286",
+    "pubmed_id": "43166286",
+    "doi": "10.1016/j.seizure.2026.12.007",
+    "title": "Drug-specific time-to-onset profiles of Stevens-Johnson syndrome associated with antiseizure medications: an analysis of the Japanese Adverse Drug Event Report (JADER) database.",
+    "abstract": "Stevens-Johnson syndrome (SJS) is a rare but life-threatening adverse drug reaction that has been associated with several antiseizure medications (ASMs). However, detailed drug-specific time-to-onset (TTO) profiles and differences in TTO according to patient characteristics remain unclear. This study aimed to evaluate the drug-specific TTO profiles of ASM-associated SJS using the Japanese Adverse Drug Event Report (JADER) database. JADER reports from April 2004 to March 2025 were analyzed. TTO was evaluated using the median and interquartile range. The primary analysis was restricted to TTO values of 90 days or less. Sensitivity analyses were conducted using unrestricted TTO values and upper limits of 180 and 365 days. Exploratory subgroup analyses by sex and age (<60 vs. ≥60 years) included comparisons with ≥20 cases per group, with Benjamini-Hochberg adjustment. The primary TTO analysis included 838 cases. The median TTO ranged from 16.0 days for clonazepam (n = 21) to 29.0 days for valproate sodium (n = 74). In exploratory subgroup analyses, female patients had a significantly shorter TTO than male patients for lamotrigine (median: 19.0 vs. 30.0 days). Patients aged <60 years had shorter TTO than those aged ≥60 years for carbamazepine (median: 15.0 vs. 32.0 days) and lamotrigine (17.0 vs. 31.0 days), with significant differences after adjustment for multiple comparisons that persisted across all sensitivity analyses. Significant differences were also observed for zonisamide and phenytoin in the primary analysis, but not in sensitivity analyses. TTO profiles of ASM-associated SJS differed among individual ASMs and according to patient characteristics. These exploratory findings characterize TTO distributions among reported ASM-associated SJS cases.",
+    "authors": [
+      "Yamashiro K",
+      "Oshikubo N",
+      "Shinoda Y",
+      "Fujiwara Y"
+    ],
+    "journal": "Seizure",
+    "journal_issn": "1532-2688",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-10",
+    "analysis_methods": [],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 3.3,
+    "sjr_quartile": null,
+    "openalex_topic": "Drug-Induced Adverse Reactions",
+    "openalex_topic_score": 0.998,
+    "openalex_subfield": "Pharmacology (medical)",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11117",
+        "name": "Drug-Induced Adverse Reactions",
+        "score": 0.998
+      },
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.002
+      },
+      {
+        "id": "T10094",
+        "name": "Epilepsy research and treatment",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:09.778Z",
+    "classified": true,
+    "title_ja": "抗てんかん発作薬に関連するStevens-Johnson症候群の薬剤別発現時期プロファイル：JADERデータベースの解析",
+    "abstract_ja": "JADER（2004〜2025年）を用いて、抗てんかん発作薬に関連するStevens-Johnson症候群838例の発現までの期間を薬剤別に評価した。発現時期の中央値はクロナゼパムの16日からバルプロ酸の29日まで薬剤により異なった。ラモトリギンでは女性で短く、カルバマゼピンとラモトリギンでは60歳未満で短いなど、患者特性による差もみられた。"
+  },
+  {
+    "id": "pmid-43157962",
+    "pubmed_id": "43157962",
+    "doi": "10.1002/pds.70557",
+    "title": "Flumazenil Reversal After Remimazolam-Based Total Intravenous Anesthesia and Postoperative Hyperactive Delirium Requiring Pharmacological Treatment in Older Patients Undergoing Hip Fracture Surgery: A Target Trial Emulation.",
+    "abstract": "Remimazolam is a benzodiazepine anesthetic reversible with flumazenil. In older patients undergoing hip fracture surgery, postoperative delirium is an important complication, and inadequate emergence from anesthesia has been associated with its development. Whether flumazenil reversal after remimazolam-based total intravenous anesthesia (TIVA) reduces this risk is unknown. We emulated a target trial to estimate the effect of flumazenil on postoperative hyperactive delirium requiring pharmacological treatment. Using a Japanese hospital administrative database, we evaluated patients aged 65-99 years undergoing hip fracture surgery under remimazolam-based TIVA (September 2020-September 2024). We compared flumazenil administration on the day of surgery with none. The primary outcome was hyperactive delirium requiring pharmacological treatment within 7 postoperative days. We applied inverse probability of treatment weighting to adjust for baseline confounding. Seven-day risks, risk ratios, and risk differences were estimated from weighted Aalen-Johansen cumulative incidence functions, treating death and discharge alive as competing events. Confidence intervals (CIs) were obtained using bootstrap resampling. Of 124 768 patients assessed, 2128 were included (1303 flumazenil, 825 no flumazenil). The estimated 7-day risk of hyperactive delirium was 15.0% in the flumazenil group and 15.2% in the no-flumazenil group (risk ratio, 0.99 [95% CI, 0.80-1.22]; risk difference, -0.20% [95% CI, -3.37%-2.92%]). Among older patients undergoing hip fracture surgery under remimazolam-based TIVA, we found no clear evidence that flumazenil reduced the 7-day risk of hyperactive delirium requiring pharmacological treatment. Residual confounding by indication remains possible.",
+    "authors": [
+      "Okazawa Y",
+      "Fukasawa T",
+      "So R",
+      "Yoshiyama T",
+      "Kawakami K"
+    ],
+    "journal": "Pharmacoepidemiology and drug safety",
+    "journal_issn": "1099-1557",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-09",
+    "analysis_methods": [
+      "ターゲットトライアルエミュレーション",
+      "傾向スコア (PSM/IPTW)",
+      "生存時間分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "国内の病院管理データベース（名称不明）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性",
+      "安全性・副作用"
+    ],
+    "impact_factor": 2.56,
+    "sjr_quartile": null,
+    "openalex_topic": "Anesthesia and Sedative Agents",
+    "openalex_topic_score": 0.55,
+    "openalex_subfield": "Anesthesiology and Pain Medicine",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10436",
+        "name": "Anesthesia and Sedative Agents",
+        "score": 0.55
+      },
+      {
+        "id": "T10867",
+        "name": "Intensive Care Unit Cognitive Disorders",
+        "score": 0.419
+      },
+      {
+        "id": "T12963",
+        "name": "Anesthesia and Neurotoxicity Research",
+        "score": 0.007
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:11:44.725Z",
+    "classified": true,
+    "title_ja": "高齢者の大腿骨近位部骨折手術におけるレミマゾラム全静脈麻酔後のフルマゼニル拮抗と薬物治療を要する術後過活動型せん妄：ターゲットトライアルエミュレーション",
+    "abstract_ja": "国内の病院管理データベースを用い、レミマゾラムによる全静脈麻酔下で大腿骨近位部骨折手術を受けた65〜99歳の2,128例を対象に、手術当日のフルマゼニル投与の効果をターゲットトライアルエミュレーションで検討した。IPTWと競合リスクを考慮した累積発生関数により、術後7日以内の薬物治療を要する過活動型せん妄のリスクを推定した。リスクはフルマゼニル群15.0%、非投与群15.2%（リスク比0.99）で、明確な予防効果は認められなかった。"
+  },
+  {
+    "id": "pmid-43158358",
+    "pubmed_id": "43158358",
+    "doi": "10.1111/nep.70339",
+    "title": "Association Between Severe Mental Illnesses and the Risk of Requiring Kidney Replacement Therapy Among Patients With Kidney Dysfunction: A Retrospective Cohort Study Using a Nationwide Database.",
+    "abstract": "It remains unclear whether severe mental illnesses are associated with kidney replacement therapy initiation among patients with kidney dysfunction. We examined these associations among adults with an estimated glomerular filtration rate of 15 to < 45 mL/min/1.73 m2. In this retrospective cohort study using a Japanese nationwide health check-up and administrative claims database, we identified 224 766 adults aged ≥ 18 years with an estimated glomerular filtration rate of 15 to < 45 mL/min/1.73 m2 between April 2014 and August 2024. Major depressive disorder, bipolar disorder and schizophrenia were identified within 6 months before baseline. Multivariable Cox proportional hazards models examined associations with kidney replacement therapy initiation and all-cause mortality. Analyses among individuals with bipolar disorder were further stratified by lithium use. We identified 16 161 participants with severe mental illness and 208 605 without. During a median follow-up of 2.4 years (881 days), 2705 participants initiated kidney replacement therapy. Bipolar disorder was associated with a higher risk of kidney replacement therapy initiation (adjusted hazard ratio 1.66; 95% confidence interval 1.07-2.59), whereas major depressive disorder and schizophrenia were not. All three severe mental illnesses were associated with increased all-cause mortality. Among individuals with bipolar disorder, point estimates were higher in men and younger individuals, although interactions by sex and age were not statistically significant. A higher point estimate was also observed among lithium users. Among patients with reduced estimated glomerular filtration rate, bipolar disorder was associated with an increased risk of initiating kidney replacement therapy, whereas no such association was observed for depression or schizophrenia.",
+    "authors": [
+      "Jiang L",
+      "Okada A",
+      "Yasunaga H"
+    ],
+    "journal": "Nephrology (Carlton, Vic.)",
+    "journal_issn": "1440-1797",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-09",
+    "analysis_methods": [
+      "生存時間分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "国内の健診・レセプト連結データベース（名称不明）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "疾病負荷・自然歴"
+    ],
+    "impact_factor": 1.83,
+    "sjr_quartile": null,
+    "openalex_topic": "Dialysis and Renal Disease Management",
+    "openalex_topic_score": 0.73,
+    "openalex_subfield": "Nephrology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10291",
+        "name": "Dialysis and Renal Disease Management",
+        "score": 0.73
+      },
+      {
+        "id": "T10408",
+        "name": "Chronic Kidney Disease and Diabetes",
+        "score": 0.193
+      },
+      {
+        "id": "T10272",
+        "name": "Mental Health Treatment and Access",
+        "score": 0.007
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:11:45.526Z",
+    "classified": true,
+    "title_ja": "腎機能低下患者における重症精神疾患と腎代替療法導入リスクの関連：全国データベースを用いた後方視的コホート研究",
+    "abstract_ja": "国内の健診・レセプトデータベースからeGFR 15〜45未満の成人224,766例を同定し、重症精神疾患と腎代替療法導入・全死亡との関連をCox比例ハザードモデルで検討した。双極性障害は腎代替療法導入リスクの上昇と関連した（調整HR 1.66）が、うつ病と統合失調症では関連はなかった。3疾患とも全死亡の増加と関連し、双極性障害ではリチウム使用者で点推定値が高かった。"
+  },
+  {
+    "id": "pmid-43158728",
+    "pubmed_id": "43158728",
+    "doi": "10.1007/s00198-026-08368-w",
+    "title": "Association between bundled hospital reimbursement and osteoporosis medication selection after fracture hospitalization.",
+    "abstract": "Osteoporosis medications differ substantially in cost despite being guideline-recommended options. We investigated whether implementation of the Japanese Diagnosis Procedure Combination (DPC) bundled payment system was associated with changes in osteoporosis medication selection after fracture hospitalization. This retrospective cohort study included 1,462 patients aged ≥40 years hospitalized for fractures between June 2022 and May 2026 who received osteoporosis medication during hospitalization and had both spine and hip bone mineral density measurements. Patients were assigned to the pre-DPC (n = 642) or post-DPC (n = 820) group. Medication selection was compared between groups, and independent determinants were examined using multinomial logistic regression. Medication distribution differed significantly between periods (P < 0.001). After DPC implementation, bisphosphonate use increased from 63.1% to 74.9% (adjusted P < 0.001), whereas denosumab, parathyroid hormone analogs, romosozumab, and selective estrogen receptor modulators decreased significantly. Changes were more pronounced among previously untreated patients. Multivariable analysis identified the post-DPC period and pre-admission osteoporosis medication as major independent factors associated with medication selection, with the latter associated with greater use of all non-bisphosphonate therapies relative to bisphosphonates. Lower spine YAM was associated with greater use of PTH analogs and romosozumab, whereas lower eGFR was associated with greater use of denosumab and active vitamin D analogs. Post-fracture osteoporosis medication selection was associated with both the reimbursement setting and previous osteoporosis management, while patient-level clinical factors also remained important. These findings highlight the importance of considering both reimbursement conditions and patient characteristics when interpreting osteoporosis prescribing patterns. Post-fracture osteoporosis medication selection was independently associated with the post-DPC period and pre-admission osteoporosis treatment, while patient-level clinical factors also remained important. Both reimbursement conditions and patient characteristics should therefore be considered when interpreting prescribing patterns.",
+    "authors": [
+      "Kokubu Y",
+      "Obi A",
+      "Kimura Y",
+      "Hattori A",
+      "Nunokawa F",
+      "Koike T",
+      "Amamiya R",
+      "Ogine K",
+      "Misawa M",
+      "Shimaoka T",
+      "Hirose K",
+      "Ando Y",
+      "Kurashige T",
+      "Marusugi K",
+      "Kaneyama S",
+      "Kawaguchi H"
+    ],
+    "journal": "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA",
+    "journal_issn": "1433-2965",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-09",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "単施設の診療記録（DPC包括払い導入前後の骨折入院患者）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 5.65,
+    "sjr_quartile": null,
+    "openalex_topic": "Bone health and osteoporosis research",
+    "openalex_topic_score": 0.989,
+    "openalex_subfield": "Orthopedics and Sports Medicine",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10071",
+        "name": "Bone health and osteoporosis research",
+        "score": 0.989
+      },
+      {
+        "id": "T11221",
+        "name": "Bone health and treatments",
+        "score": 0.002
+      },
+      {
+        "id": "T10496",
+        "name": "Pharmaceutical Practices and Patient Outcomes",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:11:46.131Z",
+    "classified": true,
+    "title_ja": "DPC包括払い制度と骨折入院後の骨粗鬆症治療薬選択の関連",
+    "abstract_ja": "骨折で入院し入院中に骨粗鬆症治療薬を投与された40歳以上の1,462例を対象に、DPC包括払い制度の導入前後で薬剤選択を比較した。導入後はビスホスホネート使用が63.1%から74.9%に増加し、デノスマブ・PTH製剤・ロモソズマブ・SERMは減少した。多項ロジスティック回帰では導入後の期間と入院前の骨粗鬆症治療が独立した関連因子であり、償還条件と患者特性の両方を考慮して処方パターンを解釈する必要が示された。"
+  },
+  {
+    "id": "pmid-43160130",
+    "pubmed_id": "43160130",
+    "doi": "10.1016/j.ejca.2026.118220",
+    "title": "Pancreatoduodenectomy for non-ampullary duodenal cancers: An analysis of lymph node metastatic patterns using the National Clinical Database of Japan cohort.",
+    "abstract": "Non-ampullary duodenal cancer is rare, and the optimal extent of lymphadenectomy remains unclear. Because lymphatic spread may depend on tumor location, large-scale mapping of nodal metastasis is needed to guide surgical decision-making. This observational cohort study included 881 patients who underwent pancreatoduodenectomy for non-ampullary duodenal cancer in Japan between 2018 and 2021 and were registered in the National Clinical Database. Tumor location was assessed by conventional duodenal portion, pre-, peri-, and post-ampullary axial location, and circumferential location. Survival outcomes, perioperative outcomes, and station-specific lymph node metastatic ratios were analyzed. Lymph node metastasis was observed mainly in tumors invading the muscularis propria or deeper. In this preliminary analysis, given the short follow-up period, node-positive disease and undifferentiated histology tended to be associated with worse survival. Tumors on the pancreatic side showed higher metastatic ratios than tumors on the opposite side. Pre-ampullary tumors tended to have poorer outcomes and broader nodal spread, including stations around the stomach, hepatoduodenal ligament, superior mesenteric vessels, and para-aortic region. Post-ampullary tumors without pancreatic head nodal metastasis showed limited extra-pancreatic-head nodal involvement. Surgery-associated mortality was below 4.0%. Lymph node metastasis in non-ampullary duodenal cancer appears to depend on tumor depth and location. Prognostic findings are preliminary because of the short follow-up period and require confirmation with longer follow-up. Pancreatoduodenectomy with lymphadenectomy may be particularly appropriate for pancreatic-side tumors and tumors with pancreatic head nodal involvement, whereas selected post-ampullary tumors without such involvement may require less extensive lymphadenectomy. These findings provide a basis for refining surgical indications and lymphadenectomy strategies.",
+    "authors": [
+      "Hayashi M",
+      "Yamamoto H",
+      "Yamada S",
+      "Takahashi A",
+      "Tanaka H",
+      "Kurimoto K",
+      "Takami H",
+      "Kanaji S",
+      "Naitoh T",
+      "Yamaue H",
+      "Shirabe K",
+      "Kakeji Y",
+      "Kodera Y"
+    ],
+    "journal": "European journal of cancer (Oxford, England : 1990)",
+    "journal_issn": "1879-0852",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-09",
+    "analysis_methods": [
+      "生存時間分析"
+    ],
+    "databases_used": [
+      "NCD"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性",
+      "疾病負荷・自然歴"
+    ],
+    "impact_factor": 3.35,
+    "sjr_quartile": null,
+    "openalex_topic": "Pancreatic and Hepatic Oncology Research",
+    "openalex_topic_score": 0.745,
+    "openalex_subfield": "Oncology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10231",
+        "name": "Pancreatic and Hepatic Oncology Research",
+        "score": 0.745
+      },
+      {
+        "id": "T10696",
+        "name": "Gastric Cancer Management and Outcomes",
+        "score": 0.236
+      },
+      {
+        "id": "T11364",
+        "name": "Cholangiocarcinoma and Gallbladder Cancer Studies",
+        "score": 0.014
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:11:46.979Z",
+    "classified": true,
+    "title_ja": "非乳頭部十二指腸癌に対する膵頭十二指腸切除術：NCDコホートを用いたリンパ節転移パターンの解析",
+    "abstract_ja": "NCDに登録された2018〜2021年の非乳頭部十二指腸癌に対する膵頭十二指腸切除術881例を対象に、腫瘍の局在別にリンパ節転移率と生存・周術期転帰を解析した。リンパ節転移は主に固有筋層以深の腫瘍でみられ、膵側の腫瘍や乳頭より口側の腫瘍で転移率が高く広範囲に及んだ。手術関連死亡は4.0%未満で、膵側腫瘍や膵頭部リンパ節転移例ではリンパ節郭清を伴う膵頭十二指腸切除術が適している可能性が示された。"
+  },
+  {
+    "id": "pmid-43160498",
+    "pubmed_id": "43160498",
+    "doi": "10.1016/j.jhin.2026.11.020",
+    "title": "Risk-Adjusted Benchmarking of Broad-Spectrum Antibiotic Use in Non-Surgical Inpatients in Japan: An Expanded Smoothed Observed-to-Expected Ratio Approach.",
+    "abstract": "Benchmarking antibiotic use is essential for antimicrobial stewardship, but standard methods have limitations, including incomplete risk-adjustment and sensitivity to extreme values. We previously applied a risk-adjusted smoothed observed-to-expected (O/E) ratio method to benchmark broad-spectrum antibiotic use in older adult pneumonia inpatients, but its application across a wider inpatient population remains unclear. This study aimed to expand the application of this smoothed O/E ratio approach to benchmark broad-spectrum antibiotic use in the empiric therapy of adult non-surgical inpatients across hospitals in Japan. Using nationwide Japanese claims data from the Diagnosis Procedure Combination Research Group database, adult inpatients hospitalized between April 1, 2018, and March 31, 2022, were analysed. The primary outcome was the smoothed O/E ratio of the broad-spectrum antibiotic use per hospital, calculated from predicted values obtained via a multilevel logistic regression model incorporating both patient-level and hospital-level predictors. The risk-adjusted broad-spectrum antibiotic use among hospitals was assessed. The dataset included 1,247,616 patients from 1237 hospitals. The mean patient age was 75 (±18.32) years, with 75.43% of the hospitals classified as teaching institutions. The prediction model's C-statistic was 0.700. Smoothed O/E ratios varied among hospitals, ranging from 0.39 (95% CI: 0.36-0.42) to 1.39 (95% CI: 1.36-1.42). This expanded smoothed O/E ratio approach enabled the assessment of broad-spectrum antibiotic use during the empiric treatment of various infections in adult non-surgical inpatients across hospitals. It identified hospitals with high O/E ratios, where guidance on potential areas for review could support antimicrobial stewardship efforts.",
+    "authors": [
+      "Khatoun A",
+      "Sasaki N",
+      "Kunisawa S",
+      "Fushimi K",
+      "Imanaka Y"
+    ],
+    "journal": "The Journal of hospital infection",
+    "journal_issn": "1532-2939",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-09",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "医療の質・アクセスの格差",
+      "治療実態・処方パターン",
+      "方法論・バリデーション"
+    ],
+    "impact_factor": 3.78,
+    "sjr_quartile": null,
+    "openalex_topic": "Antibiotic Use and Resistance",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Infectious Diseases",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10897",
+        "name": "Antibiotic Use and Resistance",
+        "score": 0.999
+      },
+      {
+        "id": "T11080",
+        "name": "Surgical site infection prevention",
+        "score": 0
+      },
+      {
+        "id": "T13555",
+        "name": "Healthcare cost, quality, practices",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:11:58.837Z",
+    "classified": true,
+    "title_ja": "日本の非外科入院患者における広域抗菌薬使用のリスク調整ベンチマーキング：平滑化観測/期待比法の拡張",
+    "abstract_ja": "DPCデータベース（2018〜2022年度）の成人非外科入院患者1,247,616例（1,237病院）を対象に、マルチレベルロジスティック回帰に基づく平滑化観測/期待（O/E）比で病院ごとの広域抗菌薬使用をリスク調整して比較した。予測モデルのC統計量は0.700で、O/E比は病院間で0.39〜1.39と差がみられた。O/E比の高い病院を特定でき、抗菌薬適正使用支援に役立つ手法であることが示された。"
+  },
+  {
+    "id": "pmid-43161517",
+    "pubmed_id": "43161517",
+    "doi": "10.1007/s00431-026-07705-9",
+    "title": "Long-term trends in oral antimicrobial prescribing for pediatric upper respiratory tract infections across physician specialties in Japan, 2015-2024.",
+    "abstract": "Antimicrobial stewardship for pediatric upper respiratory tract infections (URTIs) remains an important issue in Japan. Under Japan's free-access healthcare system, children with similar respiratory symptoms may be treated by physicians from different specialties. We examined nationwide trends in oral antimicrobial prescribing for pediatric URTIs, including the period of the coronavirus disease 2019 (COVID-19) pandemic, with a focus on physician specialty. Using a nationwide health insurance claims database, we identified children (< 18 years) with URTIs between January 2015 and September 2024. Annual and monthly trends of antimicrobial prescribing frequencies, overall and according to physician specialty, were evaluated. A total of 13,415,147 eligible patient visits to physicians due to URTIs were identified. The overall antimicrobial prescribing frequency showed a 69.8% relative reduction from 38.3% in 2015 to 11.6% in 2024. According to physician specialty, the relative reductions were 75.9%, 69.4%, and 45.2% for pediatrics, internal medicine, and otorhinolaryngology, respectively. The antimicrobial prescribing frequency was highest in otorhinolaryngology, followed by internal medicine and pediatrics; prescribing was also more frequent among older children. Regarding the type of antimicrobials, cephalosporins and macrolides remained commonly prescribed. Antimicrobial prescribing for pediatric URTIs has decreased substantially over the past decade in Japan. However, persistent specialty-specific variation and continued frequent prescribing of cephalosporins and macrolides highlight the necessity for further outpatient antimicrobial stewardship. • Most pediatric URTIs are self-limited viral infections, and unnecessary prescribing of antimicrobials is a target for antimicrobial stewardship. • The Japanese government has introduced several nationwide measures to promote appropriate outpatient antimicrobial use in children. • From 2015 to 2024, antimicrobial prescribing for pediatric URTIs decreased by 69.8%. • Prescribing was higher in otorhinolaryngology than in pediatrics and internal medicine, and cephalosporins and macrolides were commonly used, indicating opportunities for further stewardship.",
+    "authors": [
+      "Uda K",
+      "Gemba H",
+      "Hagiya H",
+      "Nouno Y",
+      "Tsuge M",
+      "Tatebe Y",
+      "Higashionna T",
+      "Koyama T"
+    ],
+    "journal": "European journal of pediatrics",
+    "journal_issn": "1432-1076",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-09",
+    "analysis_methods": [],
+    "databases_used": [],
+    "additional_data_sources": [
+      "国内の全国健康保険レセプトデータベース（名称不明）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 4.14,
+    "sjr_quartile": null,
+    "openalex_topic": "Antibiotic Use and Resistance",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Infectious Diseases",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10897",
+        "name": "Antibiotic Use and Resistance",
+        "score": 0.999
+      },
+      {
+        "id": "T13555",
+        "name": "Healthcare cost, quality, practices",
+        "score": 0
+      },
+      {
+        "id": "T10654",
+        "name": "Pneumonia and Respiratory Infections",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:12:03.782Z",
+    "classified": true,
+    "title_ja": "日本における小児上気道感染症に対する経口抗菌薬処方の診療科別長期推移（2015〜2024年）",
+    "abstract_ja": "全国の健康保険レセプトデータベースを用い、2015年1月〜2024年9月の18歳未満の上気道感染症受診13,415,147件における抗菌薬処方の推移を診療科別に評価した。抗菌薬処方割合は2015年の38.3%から2024年の11.6%へ69.8%減少し、減少率は小児科75.9%、内科69.4%、耳鼻咽喉科45.2%であった。処方割合は耳鼻咽喉科で最も高く、セフェム系とマクロライド系が依然多く使われており、外来での適正使用支援の継続が必要とされた。"
+  },
+  {
+    "id": "pmid-43153184",
+    "pubmed_id": "43153184",
+    "doi": "10.1007/s11748-026-02452-y",
+    "title": "The abrupt decline in surgery for mediastinal germ cell tumors in Japan: a database artifact or an epidemiologic shift?",
+    "abstract": "The Annual Reports of the Japanese Association for Thoracic Surgery (JATS) provide nationwide data on thoracic surgery. Trends in operations for benign and malignant mediastinal germ cell tumors (GCTs) were examined. Although total mediastinal tumor operations increased from 2319 in 1996 to 6149 in 2024, annual operations for benign and malignant GCTs fell sharply after 2013, from averages of 153 and 63.2 to 68.5 and 24.5, respectively. The decline coincided with the transition to the National Clinical Database (NCD)-based reporting system in 2014. The NCD data-entry interface may allow GCTs entered through the non-thymic tumor pathway to be classified as \"other,\" potentially explaining part of the decline. However, historical surveys also suggest changes in the histological distribution of mediastinal tumors. The observed trend therefore requires validation to distinguish a data-collection artifact from a genuine epidemiologic shift.",
+    "authors": [
+      "Nakajima J"
+    ],
+    "journal": "General thoracic and cardiovascular surgery",
+    "journal_issn": "1863-6713",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-08",
+    "analysis_methods": [],
+    "databases_used": [
+      "NCD"
+    ],
+    "additional_data_sources": [
+      "日本胸部外科学会（JATS）年次報告"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "疾病負荷・自然歴",
+      "方法論・バリデーション"
+    ],
+    "impact_factor": 1.83,
+    "sjr_quartile": null,
+    "openalex_topic": "Testicular diseases and treatments",
+    "openalex_topic_score": 0.992,
+    "openalex_subfield": "Surgery",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11069",
+        "name": "Testicular diseases and treatments",
+        "score": 0.992
+      },
+      {
+        "id": "T11271",
+        "name": "Myasthenia Gravis and Thymoma",
+        "score": 0.002
+      },
+      {
+        "id": "T10556",
+        "name": "Global Cancer Incidence and Screening",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:11:44.334Z",
+    "classified": true,
+    "title_ja": "日本における縦隔胚細胞腫瘍手術の急減：データベースの人工産物か疫学的変化か",
+    "abstract_ja": "日本胸部外科学会の年次報告を用いて縦隔胚細胞腫瘍の手術件数の推移を検討した。縦隔腫瘍手術全体は1996年の2,319件から2024年の6,149件に増えた一方、良性・悪性胚細胞腫瘍の手術は2013年以降に急減し、NCDベースの報告体制への移行時期と一致していた。NCDの入力画面で胚細胞腫瘍が「その他」に分類され得ることが一因と考えられ、データ収集上の人工産物か真の疫学的変化かの検証が必要とされた。"
+  },
+  {
+    "id": "pmid-43146818",
+    "pubmed_id": "43146818",
+    "doi": "10.1093/jjco/hyag212",
+    "title": "Real-world perioperative systemic treatment patterns and postoperative mortality in patients aged <75 years and ≥75 years with muscle-invasive bladder cancer and upper tract urothelial carcinoma in Japan: WAKKA study subgroup analysis.",
+    "abstract": "The number of elderly patients with muscle-invasive bladder cancer (MIBC) and upper tract urothelial carcinoma (UTUC) is increasing, yet tolerability concerns often lead to undertreatment. We investigated perioperative treatment patterns and postoperative mortality in Japanese patients with MIBC and UTUC, stratified by age (<75 vs. ≥75 years). We conducted a retrospective cohort study using Japan's Medical Data Vision database in patients with stage II or III MIBC or stage II-IV (M0) UTUC undergoing radical cystectomy (RC) or nephroureterectomy between 2013 and 2024. Endpoints included perioperative treatment pattern transition [surgery alone, neoadjuvant chemotherapy (NAC), adjuvant therapy (AT)], regimens used, and 30- and 90-day postoperative mortality across three periods (2013-2017, 2018-2021, 2022-2024). The study included 5208 patients with MIBC and 6165 with UTUC. In both cohorts, reliance on surgery alone decreased, while NAC and/or AT use increased over time, including among patients aged ≥75 years. However, the use of NAC and standard-dose cisplatin was less common in older patients, who more frequently used reduced-dose or carboplatin-based regimens. By 2022-2024, adjuvant nivolumab use increased in MIBC but remained limited in UTUC. The 30- and 90-day postoperative mortality remained consistent across all periods, disease types, and age groups. The use of NAC and AT increased among patients aged ≥75 years with MIBC or UTUC who underwent RC or nephroureterectomy, while short-term postoperative mortality remained low overall. In an aging society, appropriate patient and regimen selection remains important when considering perioperative systemic therapy for elderly patients.",
+    "authors": [
+      "Kikuchi E",
+      "Tokumaru J",
+      "Kawai D",
+      "Ide R",
+      "Komazaki H",
+      "Kitagawa H",
+      "Inokuchi J"
+    ],
+    "journal": "Japanese journal of clinical oncology",
+    "journal_issn": "1465-3621",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-07",
+    "analysis_methods": [],
+    "databases_used": [
+      "MDV"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "安全性・副作用"
+    ],
+    "impact_factor": 2.54,
+    "sjr_quartile": null,
+    "openalex_topic": "Bladder and Urothelial Cancer Treatments",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Surgery",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10458",
+        "name": "Bladder and Urothelial Cancer Treatments",
+        "score": 0.999
+      },
+      {
+        "id": "T10279",
+        "name": "Urinary Bladder and Prostate Research",
+        "score": 0
+      },
+      {
+        "id": "T12695",
+        "name": "Urinary and Genital Oncology Studies",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-14T00:11:24.929Z",
+    "classified": true,
+    "title_ja": "日本の筋層浸潤性膀胱癌・上部尿路上皮癌患者における75歳未満と75歳以上の周術期全身治療パターンと術後死亡：WAKKA研究サブグループ解析",
+    "abstract_ja": "MDVデータベースを用い、2013〜2024年に根治的膀胱全摘除術または腎尿管全摘除術を受けた筋層浸潤性膀胱癌5,208例・上部尿路上皮癌6,165例の周術期治療パターンを年齢別に検討した。両疾患とも手術単独が減り術前化学療法・術後補助療法が75歳以上でも増加したが、高齢者では減量シスプラチンやカルボプラチンベースのレジメンが多かった。術後30日・90日死亡率は期間・疾患・年齢を問わず低く安定していた。"
+  },
+  {
     "id": "pmid-43144553",
     "pubmed_id": "43144553",
     "doi": "10.1093/jjco/hyag215",
@@ -25,11 +1150,27 @@
     ],
     "impact_factor": 2.53,
     "sjr_quartile": null,
-    "openalex_topic": null,
-    "openalex_topic_score": null,
-    "openalex_subfield": null,
-    "openalex_field": null,
-    "openalex_topics": null,
+    "openalex_topic": "Economic and Financial Impacts of Cancer",
+    "openalex_topic_score": 0.617,
+    "openalex_subfield": "Economics and Econometrics",
+    "openalex_field": "Economics, Econometrics and Finance",
+    "openalex_topics": [
+      {
+        "id": "T12708",
+        "name": "Economic and Financial Impacts of Cancer",
+        "score": 0.617
+      },
+      {
+        "id": "T11792",
+        "name": "Pharmaceutical Economics and Policy",
+        "score": 0.364
+      },
+      {
+        "id": "T10804",
+        "name": "Health Systems, Economic Evaluations, Quality of Life",
+        "score": 0.009
+      }
+    ],
     "auto_detected": true,
     "collected_at": "2026-12-07T00:11:17.673Z",
     "classified": true,
@@ -71,11 +1212,27 @@
     ],
     "impact_factor": 4.77,
     "sjr_quartile": null,
-    "openalex_topic": null,
-    "openalex_topic_score": null,
-    "openalex_subfield": null,
-    "openalex_field": null,
-    "openalex_topics": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.976,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.976
+      },
+      {
+        "id": "T10200",
+        "name": "Rheumatoid Arthritis Research and Therapies",
+        "score": 0.023
+      },
+      {
+        "id": "T11819",
+        "name": "Data-Driven Disease Surveillance",
+        "score": 0
+      }
+    ],
     "auto_detected": true,
     "collected_at": "2026-12-07T00:11:17.222Z",
     "classified": true,
