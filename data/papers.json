@@ -1,5 +1,1215 @@
 [
   {
+    "id": "pmid-43217430",
+    "pubmed_id": "43217430",
+    "doi": "10.2147/JAA.S611498",
+    "title": "Incremental Hospitalization Burden of NTM-PD Among Patients with Asthma in Japan.",
+    "abstract": "Nontuberculous mycobacterial pulmonary disease (NTM-PD) is a chronic, debilitating, lung infection with high prevalence in Japan. Asthma is a common comorbidity in patients with NTM-PD, but little is known about the burden of NTM-PD added to asthma. This study assessed incremental hospitalizations associated with NTM-PD in patients with asthma. This retrospective study was conducted using JMDC, Inc. claims (2015-2020). Patients with asthma with NTM-PD were matched 1:3 by sex and age on date of NTM-PD diagnosis (index) to patients with asthma without NTM-PD (controls, where index was a uniformly randomly selected date after asthma diagnosis). The incremental burden of NTM-PD was assessed by comparing hospitalizations among patients with asthma with NTM-PD vs controls over 1-year post-index, with univariate and multivariate analyses adjusting for pre-index comorbidities. In total, 257 patients with asthma with NTM-PD were matched to 771 patients with asthma without NTM-PD. Mean (SD) age at index was 54 (11) years, and 64.6% of patients were female. Bronchiectasis (11.7% vs 0.4%) and chronic obstructive pulmonary disease (38.1% vs 9.6%) were more common in patients with asthma with (vs without) NTM-PD during the 1-year pre-index. Univariate analyses showed hospitalizations were more prevalent among patients with asthma with NTM-PD than without NTM-PD (17.1% vs 2.3% had respiratory-related hospitalizations) post-index and confirmed by multivariate analysis (odds ratio [95% CI], 6.0 [3.2-11.4] for respiratory-related hospitalizations). The substantial incremental hospitalization burden associated with NTM-PD in patients with asthma in Japan highlights the urgent need for appropriate management of NTM-PD.",
+    "authors": [
+      "Wang P",
+      "Morimoto K",
+      "Hasegawa N",
+      "Welch E",
+      "Hassan M"
+    ],
+    "journal": "Journal of asthma and allergy",
+    "journal_issn": "1178-6965",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-20",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JMDC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "疾病負荷・自然歴",
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 4.15,
+    "sjr_quartile": null,
+    "openalex_topic": null,
+    "openalex_topic_score": null,
+    "openalex_subfield": null,
+    "openalex_field": null,
+    "openalex_topics": null,
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:28.731Z",
+    "classified": true,
+    "title_ja": "日本の喘息患者における非結核性抗酸菌症（NTM-PD）による入院負荷の増分",
+    "abstract_ja": "JMDCレセプトデータ（2015〜2020年）を用い、NTM-PDを合併した喘息患者257例と性・年齢をマッチさせた非合併喘息患者771例の入院を1年間比較した。NTM-PD合併群では呼吸器関連入院が17.1%対2.3%と多く、多変量解析でもオッズ比6.0と有意に高かった。喘息患者におけるNTM-PDの適切な管理の必要性が示された。"
+  },
+  {
+    "id": "pmid-43212743",
+    "pubmed_id": "43212743",
+    "doi": "10.1177/10430342261514586",
+    "title": "Comparative Safety Profiles of Gene Therapy and RNA Therapy: A Multidatabase Pharmacovigilance Study Using FAERS, CVARD, and JADER.",
+    "abstract": "This study compares the real-world safety profiles of gene therapy and RNA therapy using adverse drug event (ADE) data from the U.S. Food and Drug Administration Adverse Event Reporting System (FAERS), the Canadian Vigilance Adverse Reaction Database (CVARD), and the Japanese Adverse Drug Event Report (JADER), although JADER only contained reports related to RNA therapy. Reports in which gene or RNA therapies were designated as the primary suspect drug were included, and disproportionality analysis was performed to detect signals using reporting odds ratio, proportional reporting ratio, empirical Bayesian geometric mean, and information component. Sensitivity analyses were conducted by excluding indication-related adverse event terms to assess robustness. A total of 43,844 reports from FAERS, 826 reports from CVARD, and 99 reports from JADER were retrieved and analyzed. JADER was used descriptively because of its limitations in sample size and treatment modality. Notably, chimeric antigen receptor (CAR)-T cell therapies accounted for the majority of gene therapy-related adverse event reports in both FAERS (79.82%) and CVARD (96.45%), suggesting that the pooled gene therapy findings predominantly reflect the safety profile of CAR-T cell therapies. Demographic patterns varied across databases. Gene therapy ADE reports were more frequent in adults aged 18-64.9 years, whereas age distributions of RNA therapy-related ADE reports differed substantially across databases, with reports predominantly occurring in patients aged <18 years in FAERS. Besides, for RNA therapy reports, male predominance was observed in FAERS and JADER; however, CVARD yielded a slightly higher proportion of female reports. FAERS identified prominent immune and hematologic signals for gene therapy, particularly cytokine release syndrome, which were also confirmed in CVARD. These signals were characterized by early onset, generally within 1 month, and a high proportion of serious outcomes among reported cases. Renal and urinary signals for RNA therapy were identified in both FAERS and CVARD, while the positive signal for congenital, familial, and genetic disorders related to RNA therapies disappeared in sensitivity analyses. Subgroup analyses by therapeutic modality revealed heterogeneity in systemic organ class signals among five gene-related therapies and three RNA therapy classes. The proportion of serious outcomes and fatalities was lower for RNA therapy relative to gene therapy. Ultimately, our findings demonstrated that gene and RNA therapy differed in adverse event-onset timelines, underscoring that continuous, multisource pharmacovigilance remains crucial for ensuring the safe clinical application of both transformative advanced therapies.",
+    "authors": [
+      "Jiang R",
+      "Wang L",
+      "Jiang W",
+      "Zhang Y",
+      "Sun A",
+      "Yang S",
+      "Zhao Z",
+      "Cao M"
+    ],
+    "journal": "Human gene therapy",
+    "journal_issn": "1557-7422",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-19",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS",
+      "CVARD（カナダ副作用データベース）"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 4.29,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.998,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.998
+      },
+      {
+        "id": "T10613",
+        "name": "Virus-based gene therapy research",
+        "score": 0
+      },
+      {
+        "id": "T12255",
+        "name": "Biosimilars and Bioanalytical Methods",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:27.711Z",
+    "classified": true,
+    "title_ja": "遺伝子治療とRNA治療の安全性プロファイルの比較：FAERS・CVARD・JADERを用いた多データベースファーマコビジランス研究",
+    "abstract_ja": "FAERS・CVARD・JADERの副作用報告を用い、遺伝子治療とRNA治療の安全性シグナルを不均衡分析で比較した（JADERはRNA治療のみで記述的に使用）。遺伝子治療ではCAR-T細胞療法が大半を占め、サイトカイン放出症候群などの免疫・血液系シグナルが早期に多く発現し、RNA治療では腎・尿路系シグナルがみられた。重篤・死亡転帰の割合はRNA治療の方が低く、両治療で発現時期が異なっていた。"
+  },
+  {
+    "id": "pmid-43213790",
+    "pubmed_id": "43213790",
+    "doi": "10.3389/fonc.2026.2001487",
+    "title": "Cross-database pharmacovigilance and published case-level evidence for immune checkpoint inhibitor-associated haemophagocytic lymphohistiocytosis.",
+    "abstract": "Immune checkpoint inhibitor (ICI)-associated haemophagocytic lymphohistiocytosis (HLH) is a life-threatening hyperinflammatory syndrome that may mimic infection, malignancy progression, or other immune-related adverse events. We conducted a triangulated pharmacovigilance study using the US Food and Drug Administration (FDA) Adverse Event Reporting System (FAERS) and the Japanese Adverse Drug Event Report (JADER) databases from 2011 Q1 to 2025 Q1, complemented by published case reports through August 24, 2026. HLH reporting signals were evaluated using database-specific disproportionality criteria, and published cases were reviewed for diagnostic evidence and duplicate reporting. Screening, extraction, and diagnostic adjudication were undertaken jointly by two reviewers, and any disagreements were referred to a third reviewer. FAERS identified 425 primary-suspect ICI-HLH reports (reporting odds ratio [ROR], 5.97; 95% confidence interval [CI], 5.41-6.58), while JADER identified 370 unique reports (ROR, 3.56; 95% CI, 3.16-4.00). The overall ICI, programmed cell death protein 1 (PD-1), programmed death-ligand 1 (PD-L1), and cytotoxic T-lymphocyte-associated protein 4 (CTLA-4) classes showed consistent HLH signals across both databases. Nivolumab, pembrolizumab, atezolizumab, and ipilimumab showed concordant individual-drug signals. Among 182 FAERS reports with valid onset dates, the median time to onset (TTO) was 28.5 days, and 73.1% occurred within 60 days. Fifty published cases were identified; among 49 patients with known outcomes, 42 recovered or improved, and seven died. ICI-associated HLH showed concordant pharmacovigilance signals and substantial clinical severity. Early recognition and prompt clinical evaluation are warranted, particularly during the first two months of ICI therapy. Sparse-report estimates are hypothesis-generating and cannot support inter-drug risk ranking. Moreover, failure to meet signal criteria does not establish safety.",
+    "authors": [
+      "Zhang Y",
+      "Zhang F",
+      "Liu H",
+      "Guan B",
+      "Liu F",
+      "Cai L",
+      "Yang H",
+      "Zhao Z"
+    ],
+    "journal": "Frontiers in oncology",
+    "journal_issn": "2234-943X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-19",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS",
+      "公表症例報告"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 4.02,
+    "sjr_quartile": null,
+    "openalex_topic": null,
+    "openalex_topic_score": null,
+    "openalex_subfield": null,
+    "openalex_field": null,
+    "openalex_topics": null,
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:28.221Z",
+    "classified": true,
+    "title_ja": "免疫チェックポイント阻害薬関連の血球貪食性リンパ組織球症：複数データベースのファーマコビジランスと公表症例のエビデンス",
+    "abstract_ja": "FAERSとJADER（2011〜2025年）および公表症例報告を用い、免疫チェックポイント阻害薬（ICI）関連の血球貪食性リンパ組織球症（HLH）を評価した。両データベースでICI全体およびPD-1・PD-L1・CTLA-4阻害薬に一貫したシグナルが認められ（JADERのROR 3.56）、発現までの中央値は28.5日で7割超が60日以内だった。ICI投与開始後2か月間は特に早期認識が重要である。"
+  },
+  {
+    "id": "pmid-43207546",
+    "pubmed_id": "43207546",
+    "doi": "10.1111/ped.70642",
+    "title": "Cost-Effectiveness of Fish Oil-Containing Versus Soybean Oil-Based Lipid Emulsions in Very-Low-Birth-Weight Infants.",
+    "abstract": "Fish oil-containing lipid emulsions have found increasing application as alternatives to soybean oil-based lipid emulsion (S-LE) in very-low-birth-weight (VLBW) infants; however, the higher acquisition costs of the former may limit implementation. We evaluated the cost-effectiveness of fish oil-containing lipid emulsions (including mixed lipid emulsion [M-LE] and fish oil-based lipid emulsion [F-LE]) compared with S-LE from the perspective of Japanese healthcare payers. We performed an in-hospital cost-effectiveness analysis of VLBW infants in Japan. Two independent decision tree models were constructed: (i) M-LE versus S-LE as primary nutritional support and (ii) F-LE versus S-LE for treating intestinal failure-associated liver disease (IFALD). The primary outcome was the incremental cost-effectiveness ratio (ICER), defined as the cost per death prevented. The model inputs for the S-LE strategy were derived from the Diagnosis Procedure Combination database between July 2010 and March 2024. The inputs for M-LE and F-LE were estimated by applying the ratio parameters reported in published literature. Deterministic and probabilistic sensitivity analyses were conducted to assess the parameter uncertainty. As the primary nutritional support, M-LE dominated S-LE in VLBW infants. For IFALD treatment, the ICER of F-LE versus S-LE was JPY 7,914,291 (USD 52,762) per death prevented. The ICER was most sensitive to the assumed effects of M-LE and F-LE, the prices of M-LE and F-LE, and mortality after IFALD. From the Japanese healthcare payer's perspective, M-LE may be cost-saving, and F-LE may improve survival at an additional cost.",
+    "authors": [
+      "Ibi K",
+      "Miyamoto Y",
+      "Matsuo Y",
+      "Yoshimura K",
+      "Kato M",
+      "Yasunaga H"
+    ],
+    "journal": "Pediatrics international : official journal of the Japan Pediatric Society",
+    "journal_issn": "1442-200X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-18",
+    "analysis_methods": [],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "その他",
+    "research_categories": [
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 0.93,
+    "sjr_quartile": null,
+    "openalex_topic": "Clinical Nutrition and Gastroenterology",
+    "openalex_topic_score": 0.883,
+    "openalex_subfield": "Nutrition and Dietetics",
+    "openalex_field": "Nursing",
+    "openalex_topics": [
+      {
+        "id": "T10858",
+        "name": "Clinical Nutrition and Gastroenterology",
+        "score": 0.883
+      },
+      {
+        "id": "T10804",
+        "name": "Health Systems, Economic Evaluations, Quality of Life",
+        "score": 0.028
+      },
+      {
+        "id": "T11294",
+        "name": "Infant Nutrition and Health",
+        "score": 0.024
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:25.719Z",
+    "classified": true,
+    "title_ja": "極低出生体重児における魚油含有脂肪乳剤と大豆油ベース脂肪乳剤の費用対効果",
+    "abstract_ja": "DPCデータ（2010〜2024年）と文献値を入力とした決定樹モデルにより、極低出生体重児での魚油含有脂肪乳剤と大豆油ベース脂肪乳剤の費用対効果を医療費支払者の立場から評価した。一次栄養療法では混合脂肪乳剤が大豆油乳剤に対して優位（費用削減）であり、腸管不全関連肝疾患の治療では魚油ベース乳剤のICERは死亡1例回避あたり約791万円だった。"
+  },
+  {
+    "id": "pmid-43208970",
+    "pubmed_id": "43208970",
+    "doi": "10.3802/jgo.2027.38.e56",
+    "title": "Real-world characteristics, treatment patterns, and outcomes of patients with recurrent or metastatic cervical cancer in Japan.",
+    "abstract": "Real-world data on the disease management and clinical outcomes associated with current treatments for patients with recurrent or metastatic cervical cancer (r/mCC) after the approval of pembrolizumab and cemiplimab are insufficient in Japan. We performed a retrospective analysis to describe treatment patterns for patients with r/mCC in Japan from initiation of first-line (1L) through second-line (2L) or later (2L+). We also evaluated clinical outcomes among Japanese patients with r/mCC. The study used the Japanese Medical Data Vision database. Eligible patients were selected from September 2022 through December 2024. The index date was defined as the date of 1L initiation for treatment of r/mCC. Clinical outcomes included time on treatment (ToT) and the relative hazard of time to next treatment (TTNT). A total of 781 patients with r/mCC in Japan who met the eligibility criteria were included in the analysis in 1L setting. Of these, 214 patients (27.4%) subsequently received 2L+ treatment. In 2L, the hazard of TTNT did not differ significantly between immunotherapy versus platinum-based (hazard ratio [HR]=1.32; 95% confidence interval [CI]=0.68-2.57) or versus other chemotherapy (HR=1.00; 95% CI=0.60-1.68). A subgroup analysis of patients who were rechallenged with platinum-containing therapy (n=84) suggested limited effectiveness of platinum rechallenge after prior platinum and immunotherapy use in 1L, with a median ToT of 3.2 months (95% CI=2.3-5.7). As of data cutoff, there was no established standard of care for 2L. Our findings highlight that previously existing 2L treatment options demonstrate limited benefit in ToT and TTNT.",
+    "authors": [
+      "Takekuma M",
+      "Liao L",
+      "He J",
+      "Kaneko Y",
+      "Michener T",
+      "Keshishian A",
+      "Askari N"
+    ],
+    "journal": "Journal of gynecologic oncology",
+    "journal_issn": "2005-0399",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-18",
+    "analysis_methods": [
+      "生存時間分析"
+    ],
+    "databases_used": [
+      "MDV"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "治療効果・有効性"
+    ],
+    "impact_factor": 4.54,
+    "sjr_quartile": null,
+    "openalex_topic": "Endometrial and Cervical Cancer Treatments",
+    "openalex_topic_score": 0.989,
+    "openalex_subfield": "Obstetrics and Gynecology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10668",
+        "name": "Endometrial and Cervical Cancer Treatments",
+        "score": 0.989
+      },
+      {
+        "id": "T10146",
+        "name": "Cervical Cancer and HPV Research",
+        "score": 0.007
+      },
+      {
+        "id": "T10158",
+        "name": "Cancer Immunotherapy and Biomarkers",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:26.224Z",
+    "classified": true,
+    "title_ja": "日本における再発・転移子宮頸がん患者の実臨床での特徴、治療パターンおよび転帰",
+    "abstract_ja": "MDVデータベース（2022〜2024年）を用い、再発・転移子宮頸がん患者781例の一次治療から二次治療以降の治療パターンと転帰を解析した。二次治療に進んだのは27.4%で、免疫療法とプラチナ製剤・他の化学療法との間で次治療までの期間に有意差はなかった。プラチナ再投与の有効性は限定的で、二次治療の標準治療は確立していなかった。"
+  },
+  {
+    "id": "pmid-43211061",
+    "pubmed_id": "43211061",
+    "doi": "10.1002/pds.70566",
+    "title": "A Pragmatic Approach to Effectiveness Evaluation of Direct Healthcare Professional Communications to Support Additional Risk Minimization Measures Using the Japanese Nationwide Claims Database.",
+    "abstract": "Risk minimization measures (RMMs) are essential for maintaining a favorable benefit-risk balance for medicinal products and require continuous evaluation of effectiveness for further improvements. However, standardized methodologies for evaluating RMM effectiveness have not yet been established, and various challenges hinder research in this field. Direct healthcare professional communication (DHPC) is a safety communication tool for supporting the dissemination of RMM messages issued by pharmaceutical companies in Japan. This study aimed to assess the applicability of evaluating the effectiveness of DHPC using publicly available data sources. We conducted several pilot cohort studies using DHPCs published on the Pharmaceuticals and Medical Devices Agency website (October 2014-March 2026) and the JMDC claims database, plotting monthly proportions of recommended concomitant medication use or contraindicated use before and after each DHPC. Among the 49 DHPCs identified, six DHPCs were considered to support an additional RMM for the products. Three were further analyzed to assess the effectiveness of the DHPCs and their impact on the relevant behavioral outcomes. Increases in recommended concomitant medications or a decrease in contraindicated use as behavioral outcomes, in line with the precaution message in the DHPCs, were observed after the release of DHPCs. This study presented a simple methodology for evaluating the effectiveness of RMM-linked DHPCs and showed its applicability to behavioral outcomes leading to risk reduction, using only publicly available data sources and simple methods. The methodology and insights generated in this study may encourage stakeholders engaged in medicinal products to perform continuous RMM effectiveness evaluation.",
+    "authors": [
+      "Munesue M",
+      "Sasa H",
+      "Ikeda K"
+    ],
+    "journal": "Pharmacoepidemiology and drug safety",
+    "journal_issn": "1099-1557",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-18",
+    "analysis_methods": [],
+    "databases_used": [
+      "JMDC"
+    ],
+    "additional_data_sources": [
+      "PMDAウェブサイトで公表された適正使用のお願い（DHPC）"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "方法論・バリデーション",
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 2.58,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.861,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.861
+      },
+      {
+        "id": "T11649",
+        "name": "Pharmaceutical industry and healthcare",
+        "score": 0.122
+      },
+      {
+        "id": "T13970",
+        "name": "Pharmacy and Medical Practices",
+        "score": 0.004
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:26.714Z",
+    "classified": true,
+    "title_ja": "日本の全国レセプトデータベースを用いた追加のリスク最小化策を支援する医療従事者向け文書（DHPC）の有効性評価への実践的アプローチ",
+    "abstract_ja": "PMDAで公表されたDHPC（2014〜2026年）とJMDCレセプトデータを用い、DHPC発出前後の推奨併用薬の使用割合や禁忌使用の月次推移を評価するパイロットコホート研究を行った。追加のリスク最小化策に関わる6件のうち3件を解析し、発出後に推奨併用薬の増加や禁忌使用の減少が観察された。公開データと簡便な手法によるリスク最小化策の有効性評価の方法論を示した。"
+  },
+  {
+    "id": "pmid-43212416",
+    "pubmed_id": "43212416",
+    "doi": "10.1007/s40261-026-01630-3",
+    "title": "Association Between SGLT2 Inhibitor Use and Cancer Incidence in Non-diabetic Patients with Heart Failure: A Nationwide Cohort Study in Japan.",
+    "abstract": "Sodium-glucose cotransporter 2 inhibitors are widely used in heart failure management. Although studies in patients with diabetes have suggested a lower cancer incidence associated with sodium-glucose cotransporter 2 inhibitor use, this association remains unclear in patients with heart failure without diabetes. We aimed to evaluate this association across follow-up intervals. We conducted a retrospective cohort study using the DeSC nationwide Japanese health insurance claims database. Sodium-glucose cotransporter 2 inhibitor initiators between April 2020 and March 2023 were matched 1:1 with non-users using time-conditional propensity score matching. Cancer diagnoses were ascertained through March 2024. Matched-set-stratified Cox models with a time-varying exposure coefficient estimated hazard ratios across three intervals: 0-6, > 6-12, and > 12 months. Additional analyses included 6- and 12-month lag analyses and an as-treated analysis. Among 18,420 matched pairs, 763 and 772 cancer diagnoses occurred in initiators and non-users, respectively. The association differed across follow-up intervals (P < 0.0001 for equality of period-specific effects). The hazard ratios were 1.309 (95% confidence interval [CI] 1.167-1.469), 0.959 (95% CI 0.814-1.130), and 0.828 (95% CI 0.689-0.995), respectively. Corresponding as-treated hazard ratios were 1.297 (95% CI 1.154-1.458), 0.950 (95% CI 0.791-1.139), and 0.870 (95% CI 0.703-1.076). In patients with heart failure without diabetes, the association between sodium-glucose cotransporter 2 inhibitor initiation and subsequent cancer diagnosis exhibited a time-dependent pattern, characterized by an elevated hazard during early follow-up and a reduced hazard after 12 months in the primary analysis. These observational findings do not establish a causal protective effect against cancer.",
+    "authors": [
+      "Hatanaka Y",
+      "Hamano H",
+      "Iwata N",
+      "Nakanishi K",
+      "Habu Y",
+      "Tagawa N",
+      "Goda M",
+      "Koyama T",
+      "Zamami Y",
+      "Tanaka-Mizuno S"
+    ],
+    "journal": "Clinical drug investigation",
+    "journal_issn": "1179-1918",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-18",
+    "analysis_methods": [
+      "傾向スコア (PSM/IPTW)",
+      "生存時間分析"
+    ],
+    "databases_used": [
+      "DeSC Healthcare"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "安全性・副作用",
+      "治療効果・有効性"
+    ],
+    "impact_factor": 3.39,
+    "sjr_quartile": null,
+    "openalex_topic": "Diabetes Treatment and Management",
+    "openalex_topic_score": 0.714,
+    "openalex_subfield": "Endocrinology, Diabetes and Metabolism",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10401",
+        "name": "Diabetes Treatment and Management",
+        "score": 0.714
+      },
+      {
+        "id": "T10198",
+        "name": "Heart Failure Treatment and Management",
+        "score": 0.086
+      },
+      {
+        "id": "T11339",
+        "name": "Metabolism, Diabetes, and Cancer",
+        "score": 0.076
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:27.219Z",
+    "classified": true,
+    "title_ja": "非糖尿病心不全患者におけるSGLT2阻害薬使用とがん発生との関連：日本の全国コホート研究",
+    "abstract_ja": "DeSCデータベースを用い、糖尿病のない心不全患者でSGLT2阻害薬開始者と非使用者を時間条件付き傾向スコアで1:1マッチング（18,420組）し、がん発生を比較した。ハザード比は0〜6か月で1.31と上昇、6〜12か月で0.96、12か月以降で0.83と時期によって異なるパターンを示した。この観察結果はがん予防効果の因果関係を示すものではない。"
+  },
+  {
+    "id": "pmid-43203337",
+    "pubmed_id": "43203337",
+    "doi": "10.1007/s00210-026-06151-6",
+    "title": "Chemotherapy-related cognitive impairment associated with anticancer drugs: disproportionality analyses of the JADER and FAERS databases.",
+    "abstract": "Anticancer drugs have been associated with cognitive impairment; however, reporting patterns of chemotherapy-related cognitive impairment (CRCI) across individual anticancer drugs remain incompletely characterized. This study aimed to evaluate CRCI-related reporting signals associated with anticancer drugs using two pharmacovigilance databases. CRCI signals were evaluated using disproportionality analyses, such as the reporting odds ratios and information components, in the Japanese Adverse Drug Event Report (JADER) and US Food and Drug Administration (FDA) Adverse Event Reporting System (FAERS [JAPIC AERS]) databases. We evaluated the concordance of signals across the databases. For drugs showing signals in both databases, subgroup analyses by sex and age, time-to-onset analyses, and outcome assessments were conducted using JADER. Lorlatinib, ifosfamide, blinatumomab, and entrectinib showed concordant CRCI signals in both databases. Subgroup analyses indicated differential signal patterns by sex and age, including signals for ifosfamide in younger patients and entrectinib in females. Most CRCI events associated with these drugs were observed within 30 days after treatment initiation, and non-recovery was reported in 4-27% of patients. Concordant findings in JADER and FAERS suggest potential CRCI-related pharmacovigilance safety signals for lorlatinib, ifosfamide, blinatumomab, and entrectinib. Most reports occurred within 30 days after treatment initiation. Subgroup analyses identified signals for ifosfamide in younger patients and entrectinib in females, although these findings should be interpreted cautiously. Our results may aid clinicians and healthcare professionals in the early recognition and monitoring of CRCI.",
+    "authors": [
+      "Sassa M",
+      "Nakai T",
+      "Koseki T",
+      "Higashi A",
+      "Mizutani Y",
+      "Watanabe H",
+      "Yamada S"
+    ],
+    "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+    "journal_issn": "1432-1912",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-17",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 4.95,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.619,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.619
+      },
+      {
+        "id": "T13077",
+        "name": "Cancer-related cognitive impairment studies",
+        "score": 0.336
+      },
+      {
+        "id": "T11535",
+        "name": "Chemotherapy-induced cardiotoxicity and mitigation",
+        "score": 0.002
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:24.711Z",
+    "classified": true,
+    "title_ja": "抗がん剤に関連する化学療法関連認知障害：JADERおよびFAERSを用いた不均衡分析",
+    "abstract_ja": "JADERとFAERSを用いて抗がん剤ごとの化学療法関連認知障害（CRCI）の報告シグナルを不均衡分析で評価した。ロルラチニブ、イホスファミド、ブリナツモマブ、エヌトレクチニブが両データベースで一致したシグナルを示し、多くは投与開始後30日以内に発現していた。イホスファミドは若年者、エヌトレクチニブは女性でシグナルがみられた。"
+  },
+  {
+    "id": "pmid-43204580",
+    "pubmed_id": "43204580",
+    "doi": "10.1371/journal.pone.0364615",
+    "title": "Effect of the drug-drug interaction between cefmetazole and warfarin on PT-INR elevation: A retrospective observational study.",
+    "abstract": "Cefmetazole (CMZ) contains an N-methylthiotetrazole group and inhibits vitamin K epoxide reductase complex subunit 1 (VKORC1), the same target as warfarin (WF). Concomitant use may increase bleeding risk because of an elevated prothrombin time-international normalized ratio (PT-INR). Case reports have described bleeding and other adverse events associated with concomitant use, but comprehensive studies using clinical data are lacking. We investigated the effects of WF and CMZ coadministration on coagulation using the Japanese Adverse Drug Event Report database (JADER) and medical records. A signal detection analysis of JADER data evaluated PT-INR elevation, calculating adjusted reporting odds ratios (aRORs) with 95% confidence intervals (CIs). Additionally, medical records from two hospitals were reviewed. PT-INR and PT-INR/dose changes were compared before, during, and one week after concomitant use. A significant positive signal for PT-INR elevation was observed when WF was co-administered with CMZ (aROR = 785.9, 95% CI: 423.6 to 1458.3, P < 0.0001). Among 21 patients identified from medical records, both PT-INR and PT-INR/dose increased significantly during coadministration compared with the pre- and post-treatment periods (P < 0.05). Concomitant WF and CMZ use may increase PT-INR via VKORC1 inhibition. Careful coagulation monitoring may be necessary.",
+    "authors": [
+      "Kokuba S",
+      "Abe T",
+      "Kikuyama F",
+      "Kamiya Y",
+      "Suzuki T",
+      "Yamauchi S",
+      "Shiohira H",
+      "Nakamura K"
+    ],
+    "journal": "PloS one",
+    "journal_issn": "1932-6203",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-17",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "2病院の診療録"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 4.52,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.978,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.978
+      },
+      {
+        "id": "T10375",
+        "name": "Pharmacogenetics and Drug Metabolism",
+        "score": 0.006
+      },
+      {
+        "id": "T10065",
+        "name": "Atrial Fibrillation Management and Outcomes",
+        "score": 0.005
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:25.220Z",
+    "classified": true,
+    "title_ja": "セフメタゾールとワルファリンの薬物相互作用がPT-INR上昇に及ぼす影響：後方視的観察研究",
+    "abstract_ja": "JADERのシグナル検出と2病院の診療録を用い、ワルファリンとセフメタゾール併用時の凝固能への影響を検討した。JADERでは併用時のPT-INR上昇に強いシグナルが認められ（調整ROR 785.9）、診療録の21例でも併用中にPT-INRおよびPT-INR/用量が有意に上昇した。併用時は慎重な凝固能モニタリングが必要と考えられる。"
+  },
+  {
+    "id": "pmid-43195285",
+    "pubmed_id": "43195285",
+    "doi": "10.1017/ash.2026.10972",
+    "title": "Trends in the use of matrix-assisted laser desorption/ionization time-of-flight mass spectrometry for the management of patients with bloodstream infections: a cross-sectional study using the Japanese administrative claims database fiscal years 2018-2020.",
+    "abstract": "To investigate trends in implementing matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF MS) stratified by antimicrobial stewardship (AS) status and hospital size among patients with bacteremia. Cross-sectional. Japanese Administrative Claims Database, fiscal year (FY) 2018 to 2020 (April 2018 to March 2021). Individuals aged ≥18 years with bacteremia who received ≥4 days of antibiotic/antifungal therapy within 7 days of blood culture collection. FY was divided into four phases; the proportion of patients who underwent MALDI-TOF MS for each phase was calculated. The primary outcome was the change in the proportion of patients who underwent MALDI-TOF MS from the first phase of FY2018 to the fourth phase of FY2020. Trends were analyzed according to AS status and hospital size subgroups. We included 35,249 patients with bacteremia. Among patients undergoing AS, the proportion receiving MALDI-TOF MS in small-, medium-, and large-sized hospitals increased from 0%, 2.0%, and 7.0%, respectively, during the FY2018 first phase to 11.4%, 6.8%, and 16.8%, respectively, during the FY2020 fourth phase. Among patients without AS, the corresponding proportions increased from 0%, 0.4%, and 3.6% during the FY2018 first phase to 0%, 2.1%, and 18.4% during the FY2020 fourth phase, respectively. MALDI-TOF MS utilization was higher in large hospitals than in small- and medium-sized hospitals, irrespective of AS status. Furthermore, utilization was higher among patients with AS than among those without AS in small- and medium-sized hospitals.",
+    "authors": [
+      "Shoji T",
+      "Muraki Y",
+      "Uno S",
+      "Suzuki T",
+      "Akazawa M"
+    ],
+    "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
+    "journal_issn": "2732-494X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-16",
+    "analysis_methods": [],
+    "databases_used": [],
+    "additional_data_sources": [
+      "日本の行政レセプトデータベース（詳細不明）"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 1.09,
+    "sjr_quartile": null,
+    "openalex_topic": "Bacterial Identification and Susceptibility Testing",
+    "openalex_topic_score": 1,
+    "openalex_subfield": "Microbiology (medical)",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T12167",
+        "name": "Bacterial Identification and Susceptibility Testing",
+        "score": 1
+      },
+      {
+        "id": "T10897",
+        "name": "Antibiotic Use and Resistance",
+        "score": 0
+      },
+      {
+        "id": "T10683",
+        "name": "Mass Spectrometry Techniques and Applications",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:22.960Z",
+    "classified": true,
+    "title_ja": "血流感染症患者の管理におけるMALDI-TOF MS利用の動向：日本の行政レセプトデータベースを用いた2018〜2020年度の横断研究",
+    "abstract_ja": "日本の行政レセプトデータベースを用い、菌血症患者35,249例でMALDI-TOF MSの実施割合を抗菌薬適正使用支援（AS）の有無と病院規模別に評価した。2018〜2020年度にかけて実施割合は全体的に増加し、AS実施の有無にかかわらず大規模病院で高かった。中小規模病院ではAS実施患者の方が利用率が高かった。"
+  },
+  {
+    "id": "pmid-43195287",
+    "pubmed_id": "43195287",
+    "doi": "10.1017/ash.2026.10992",
+    "title": "Oral tetracycline prescribing after tick-related encounters in Japan: an antimicrobial stewardship study using two claims databases.",
+    "abstract": "To characterize same-day oral doxycycline and minocycline prescribing after claims-recorded tick-related encounters in Japan and identify opportunities for antimicrobial stewardship. Retrospective descriptive study. Two anonymized Japanese claims databases. Outpatient episodes with non-suspected tick-related diagnosis codes, separated by at least 90 days. Episodes were classified by same-day systemic antibacterial prescribing. We described drug, duration, age, and facility variation. Claims-recorded Japanese spotted fever (JSF) and safety-related diagnoses were exploratory. We included 13,671 insurer and 4,065 older-adult episodes. Oral doxycycline or minocycline alone was recorded on the index date in 5,557 (40.6%) and 1,945 (47.8%) episodes, respectively; multiday minocycline predominated. After claims-based clinical exclusions, the proportions were 32.4% and 37.2%. Median facility-level prescribing was 36.4% (IQR, 5.9%-71.4%) and 40.0% (IQR, 9.3%-78.7%). Five claims-recorded JSF diagnoses occurred during days 3-14. Sparse outcomes, unavailable laboratory confirmation, and subsequent antibacterial exposure precluded effectiveness estimation. Oral tetracycline prescribing was common and varied by age and facility. Claims surveillance can prioritize clinically informed audit but cannot determine indication, appropriateness, or preventive effectiveness.",
+    "authors": [
+      "Kutsuna S",
+      "Yamamoto S",
+      "Minoda Sada R",
+      "Kusama Y"
+    ],
+    "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
+    "journal_issn": "2732-494X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-16",
+    "analysis_methods": [],
+    "databases_used": [],
+    "additional_data_sources": [
+      "匿名化された2つの日本のレセプトデータベース（被保険者・高齢者）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 1.09,
+    "sjr_quartile": null,
+    "openalex_topic": "Antibiotic Use and Resistance",
+    "openalex_topic_score": 0.952,
+    "openalex_subfield": "Infectious Diseases",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10897",
+        "name": "Antibiotic Use and Resistance",
+        "score": 0.952
+      },
+      {
+        "id": "T10296",
+        "name": "Vector-borne infectious diseases",
+        "score": 0.036
+      },
+      {
+        "id": "T10496",
+        "name": "Pharmaceutical Practices and Patient Outcomes",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:23.217Z",
+    "classified": true,
+    "title_ja": "日本におけるマダニ関連受診後の経口テトラサイクリン系薬処方：2つのレセプトデータベースを用いた抗菌薬適正使用研究",
+    "abstract_ja": "2つのレセプトデータベースを用い、マダニ関連の受診当日のドキシサイクリン・ミノサイクリン処方を記述した。保険者データで40.6%、高齢者データで47.8%のエピソードで処方されており、ミノサイクリンの複数日処方が主体で、年齢や施設による差が大きかった。レセプト監視は適正使用の監査対象の優先付けに有用だが、適応や予防効果の判断はできない。"
+  },
+  {
+    "id": "pmid-43195802",
+    "pubmed_id": "43195802",
+    "doi": "10.1136/bmjph-2026-006171",
+    "title": "Greenhouse gas emissions from inhalers prescribed by specialists versus primary care physicians in Japan: a cross-sectional study.",
+    "abstract": "To compare greenhouse gas (GHG) emissions from inhalers prescribed by specialists (pulmonologists and allergists) and primary care physicians (PCPs) among adults with asthma. This cross-sectional study analysed patients aged ≥18 years with asthma who received at least three inhaler prescriptions from solo-practice specialists or PCPs between 1 October 2022 and 30 September 2023, using a nationwide outpatient electronic health record database linked to claims data in Japan. The primary outcome was annual GHG emissions from inhalers prescribed per patient (measured in kilograms of carbon dioxide equivalent (kg CO2e)), adjusted for physician and patient characteristics. In a secondary analysis, we analysed the components of annual GHG emissions (the number of prescribed inhalers and the average GHG emissions per inhaler) for both reliever and controller therapies. Among 29 693 patients (59.4% male; mean (SD) age, 57.2 (18.5) years) treated for asthma by 777 physicians, 8081 (27.2%) were treated by specialists. A total of 290 772 inhalers were prescribed, corresponding to 1.71 million kg CO2e (57.6 kg CO2e per patient-year). Approximately half of emissions were attributable to inhaled corticosteroid-long-acting β agonists, and one-third to short-acting β agonists. Patients treated by specialists had lower annual GHG emissions from inhalers than those treated by PCPs (adjusted, 43.2 vs 63.7 kg CO2e per patient-year; adjusted difference, -20.4 kg CO2e; 95% CI -33.1 to -7.8 kg CO2e). This difference was partially driven by fewer reliever inhaler prescriptions among specialists (adjusted, 0.5 vs 0.8 inhalers per patient-year; adjusted difference, -0.3; 95% CI -0.5 to -0.1). Patients with asthma treated by specialists in Japan had significantly lower GHG emissions from prescribed inhalers than those treated by PCPs. The findings suggest an opportunity to reduce healthcare-related GHG emissions through improved asthma management in primary care.",
+    "authors": [
+      "Miyawaki A",
+      "Feldman WB",
+      "Sato D",
+      "Tsugawa Y"
+    ],
+    "journal": "BMJ public health",
+    "journal_issn": "2753-4294",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-16",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "レセプトと連結した全国外来電子カルテデータベース"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 2.83,
+    "sjr_quartile": null,
+    "openalex_topic": "Environmental Impact and Sustainability",
+    "openalex_topic_score": 0.471,
+    "openalex_subfield": "Environmental Engineering",
+    "openalex_field": "Environmental Science",
+    "openalex_topics": [
+      {
+        "id": "T10435",
+        "name": "Environmental Impact and Sustainability",
+        "score": 0.471
+      },
+      {
+        "id": "T10051",
+        "name": "Asthma and respiratory diseases",
+        "score": 0.345
+      },
+      {
+        "id": "T11651",
+        "name": "Inhalation and Respiratory Drug Delivery",
+        "score": 0.02
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:23.706Z",
+    "classified": true,
+    "title_ja": "日本における専門医とプライマリケア医が処方した吸入薬による温室効果ガス排出量：横断研究",
+    "abstract_ja": "レセプトと連結した全国外来電子カルテデータベースを用い、成人喘息患者29,693例の吸入薬由来の年間温室効果ガス排出量を専門医とプライマリケア医で比較した。専門医の患者は調整後の年間排出量が43.2対63.7 kg CO2eと有意に低く、主に発作治療薬の処方数の少なさによるものだった。プライマリケアでの喘息管理改善により医療由来の排出削減が期待できる。"
+  },
+  {
+    "id": "pmid-43199149",
+    "pubmed_id": "43199149",
+    "doi": "10.1265/jjh.26009",
+    "title": "Cardiometabolic medication use and lifestyle behaviors in Japan's Specific Health Checkups: National estimates and standardized prefectural variation.",
+    "abstract": "To describe cardiometabolic medication use and lifestyle indicators, overall and by sex, and compare prefectural proportions before and after standardization using fiscal year 2023 National Database of Health Insurance Claims and Specific Health Checkups of Japan (NDB) Open Data. We analyzed 13 indicators in aggregate questionnaire tables for 47 prefectures. Combined-sex prefectural proportions were directly standardized across 14 sex-by-age strata using pooled indicator-specific denominator distributions; sex-specific proportions were age-standardized. Prefectural item-specific denominator ratios were also assessed. Antihypertensive medication use was 22.1%, current smoking 21.5% (men, 31.8%; women, 9.6%), and weight gain of at least 10 kg since age 20 39.8%; 28.2% met the exercise criterion. Across 611 combined-sex prefecture-indicator estimates, the median absolute crude-standardized difference was 0.33 percentage points (maximum, 2.85). Standardization changed which prefecture had the lowest or highest value for 5 of 13 indicators; within-sex age-standardization did so for 3 in men and 5 in women. Standardized proportions ranged from 19.0% to 27.5% for smoking, 35.6% to 49.0% for weight gain, and 30.6% to 51.3% for daily walking or equivalent physical activity. For nine optional indicators, denominator ratios relative to the antihypertensive medication item ranged from 79.1% to 98.4% across prefectures. Standardization modestly affected most prefectural proportions but changed the lowest or highest prefecture for some indicators. Regional differences persisted, although some highest values for optional indicators occurred in prefectures with low denominator ratios. These data provide descriptive reference values for Specific Health Checkup participants.",
+    "authors": [
+      "Omura T",
+      "Kamihara T"
+    ],
+    "journal": "Nihon eiseigaku zasshi. Japanese journal of hygiene",
+    "journal_issn": "1882-6482",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-16",
+    "analysis_methods": [],
+    "databases_used": [
+      "NDBオープンデータ"
+    ],
+    "additional_data_sources": [],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "疾病負荷・自然歴",
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 0.47,
+    "sjr_quartile": null,
+    "openalex_topic": "Health Promotion and Cardiovascular Prevention",
+    "openalex_topic_score": 0.928,
+    "openalex_subfield": "Public Health, Environmental and Occupational Health",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T14212",
+        "name": "Health Promotion and Cardiovascular Prevention",
+        "score": 0.928
+      },
+      {
+        "id": "T10352",
+        "name": "Physical Activity and Health",
+        "score": 0.019
+      },
+      {
+        "id": "T10027",
+        "name": "Diabetes, Cardiovascular Risks, and Lipoproteins",
+        "score": 0.015
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:24.212Z",
+    "classified": true,
+    "title_ja": "日本の特定健診における心血管代謝系薬剤の使用と生活習慣：全国推計と標準化した都道府県間の差",
+    "abstract_ja": "2023年度のNDBオープンデータを用い、特定健診の問診13項目（降圧薬使用、喫煙、運動など）について全国推計と性・年齢標準化した都道府県別割合を算出した。降圧薬使用は22.1%、現在喫煙は21.5%で、標準化により一部の指標では最高・最低の都道府県が入れ替わった。標準化後も地域差は残存していた。"
+  },
+  {
+    "id": "pmid-43192115",
+    "pubmed_id": "43192115",
+    "doi": "10.1016/j.resinv.2026.101556",
+    "title": "In-hospital mortality among hospitalized patients with bronchial artery aneurysm: A nationwide inpatient database study in Japan.",
+    "abstract": "Bronchial artery aneurysms (BAAs) are rare but life-threatening vascular lesions often considered to require prompt intervention. However, the precise in-hospital mortality associated with BAAs remains unclear. This study aimed to evaluate in-hospital mortality among hospitalized patients with BAAs. This retrospective cohort study identified hospitalized patients with BAAs using the Japanese Diagnosis Procedure Combination inpatient database between July 2010 and March 2024. Patients were stratified by admission type (emergency vs. scheduled) and treatment modality. The primary outcome was in-hospital mortality. 1169 patients (median age, 70 years [interquartile range, 60-77 years]; 614 men [52.5%]) were evaluated, of whom 538 (46.0%) were admitted emergently. The predominant associated conditions were respiratory infection (141/1169 [12.1%]) and bronchial dilatation/cystic fibrosis (126/1169 [10.8%]). The overall in-hospital mortality rate was 3.3% (39/1169), which was significantly higher in emergency admissions than in scheduled admissions (5.2% [28/538] vs. 1.7% [11/631], p = 0.001). During hospitalization, 323 patients (27.6%) received no intervention, 778 (66.6%) underwent BAE alone, 29 (2.5%) received an aortic stent graft, 14 (1.2%) received both BAE and surgery, and 25 (2.1%) underwent surgery alone, with corresponding in-hospital mortality rates of 3.7% (12/323), 3.3% (26/778), 0% (0/29), 0% (0/14), 4.0% (1/25), respectively. The median length of stay was 8 days, and the median total hospitalization cost was JPY 1,040,000 (US$6900). In this nationwide study, the in-hospital mortality rate among hospitalized patients with BAA was 3.3%.",
+    "authors": [
+      "Nishihara T",
+      "Ohbe H",
+      "Ishikawa H",
+      "Kimura Y",
+      "Matsui H",
+      "Fushimi K",
+      "Yasunaga H"
+    ],
+    "journal": "Respiratory investigation",
+    "journal_issn": "2212-5353",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-15",
+    "analysis_methods": [],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "疾病負荷・自然歴",
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 2.52,
+    "sjr_quartile": null,
+    "openalex_topic": "Abdominal vascular conditions and treatments",
+    "openalex_topic_score": 0.672,
+    "openalex_subfield": "Surgery",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11625",
+        "name": "Abdominal vascular conditions and treatments",
+        "score": 0.672
+      },
+      {
+        "id": "T12199",
+        "name": "Vascular Anomalies and Treatments",
+        "score": 0.221
+      },
+      {
+        "id": "T11260",
+        "name": "Tracheal and airway disorders",
+        "score": 0.026
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:20.461Z",
+    "classified": true,
+    "title_ja": "気管支動脈瘤で入院した患者の院内死亡率：日本の全国入院患者データベース研究",
+    "abstract_ja": "DPCデータ（2010〜2024年）を用い、気管支動脈瘤で入院した1,169例の院内死亡率と治療内容を評価した。全体の院内死亡率は3.3%で、緊急入院では5.2%と予定入院の1.7%より有意に高かった。治療は気管支動脈塞栓術単独が66.6%を占め、入院費用の中央値は約104万円だった。"
+  },
+  {
+    "id": "pmid-43192346",
+    "pubmed_id": "43192346",
+    "doi": "10.1016/j.jiph.2026.103455",
+    "title": "Marked increase in influenza testing during the non-epidemic season following the COVID-19 pandemic: A nationwide claims-based study.",
+    "abstract": "Combination SARS-CoV-2/influenza assays may alter influenza testing practices. We evaluated nationwide trends in influenza-related testing before and after the COVID-19 pandemic in Japan, including during the influenza non-epidemic period. We conducted a retrospective claims-based study using the JMDC Claims Database from Jan 2018 to June 2025. Influenza-related testing was classified as influenza-only or combination SARS-CoV-2/influenza testing. The primary comparison was between the pre-pandemic (May-Sept 2018-2019) and post-pandemic (May-Sept 2024) non-epidemic periods. We also estimated nationwide reimbursement attributable to influenza-related testing. A total of 20,527,271 individuals and 20,053,957 influenza-related tests were included. Compared with the pre-pandemic non-epidemic period, the rate of influenza-related testing increased from 277.2 to 1821.0 tests per 100,000 enrollee-months (incidence rate ratio [IRR], 6.57, 95% confidence interval [CI] 6.54-6.60). The increase was driven primarily by combination testing, with influenza-only testing also increasing (IRR 1.69, 95% CI 1.68-1.70). Despite this marked increase in testing, influenza antiviral treatment increased only slightly (IRR 1.15, 95% CI 1.13-1.17), and the proportion of influenza-related tests followed by influenza antiviral treatment declined from 11.5% to 2.0% (IRR 0.17, 95% CI 0.17-0.18). The estimated increase in nationwide reimbursement for influenza-related testing during May-Sept 2024 was ¥7.46 billion compared with the pre-pandemic period. Influenza-related testing increased substantially during the post-pandemic non-epidemic period, whereas influenza antiviral treatment changed little. These findings demonstrate a marked change in influenza testing practices following the COVID-19 pandemic.",
+    "authors": [
+      "Ikeuchi K",
+      "Arisato Y",
+      "Matsumoto S",
+      "Kishida T",
+      "Kado A",
+      "Okushin K",
+      "Yotsuyanagi H",
+      "Tsutsumi T"
+    ],
+    "journal": "Journal of infection and public health",
+    "journal_issn": "1876-035X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-15",
+    "analysis_methods": [],
+    "databases_used": [
+      "JMDC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 6.06,
+    "sjr_quartile": null,
+    "openalex_topic": "Influenza Virus Research Studies",
+    "openalex_topic_score": 0.962,
+    "openalex_subfield": "Epidemiology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10167",
+        "name": "Influenza Virus Research Studies",
+        "score": 0.962
+      },
+      {
+        "id": "T11243",
+        "name": "Respiratory viral infections research",
+        "score": 0.019
+      },
+      {
+        "id": "T10041",
+        "name": "COVID-19 Clinical Research Studies",
+        "score": 0.004
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:20.959Z",
+    "classified": true,
+    "title_ja": "COVID-19パンデミック後の非流行期におけるインフルエンザ検査の著増：全国レセプト研究",
+    "abstract_ja": "JMDCデータ（2018〜2025年）を用い、パンデミック前後の非流行期（5〜9月）のインフルエンザ関連検査を比較した。検査率はパンデミック前の6.57倍に増加し、主にSARS-CoV-2との同時検査によるものだった一方、抗インフルエンザ薬の処方はわずかな増加にとどまった。非流行期の検査に伴う全国の償還額は約74.6億円増加したと推計された。"
+  },
+  {
+    "id": "pmid-43192772",
+    "pubmed_id": "43192772",
+    "doi": "10.1016/j.apjo.2026.100407",
+    "title": "Demand for childhood myopia management in Japan: Based on national 2023-2024 school surveys and myopia report.",
+    "abstract": "To estimate childhood myopia prevalence by age and prefecture in Japan and assess its implications for ophthalmology workforce capacity and service demand. Nationwide population-based epidemiological study using aggregated data. Age- and prefecture-specific proportions of children aged 5-17 years with uncorrected visual acuity below 1.0 from the FY2024 MEXT School Health Statistics Survey were applied to population estimates and converted to myopia prevalence using MEXT-derived conversion factors. Myopic children per ophthalmologist were calculated by prefecture. Sensitivity analyses varied conversion factors, assumptions for visual acuity ≥ 1.0, and workforce denominators. Ophthalmology visits were modeled for myopia control and spectacle correction alone and compared descriptively with refraction examination claims from the National Database of Health Insurance Claims (NDB). An estimated 5.5 million children aged 5-17 years had myopia in 2024 (41.5%; sensitivity range, 4.5-7.1 million), with prevalence increasing from 17% at age 5-63% at age 17. There were 536 myopic children per ophthalmologist nationally (373-944 across prefectures). Assuming 5-50% uptake of myopia control, estimated annual ophthalmology visits ranged from 5.7 to 8.2 million, compared with approximately 4.5 million refraction examination visit episodes in NDB claims for ages 5-19 years. Approximately two in five Japanese children aged 5-17 years had myopia in 2024. Myopic children per ophthalmologist varied more than twofold across prefectures, and estimated visit requirements depended strongly on myopia control uptake. These cross-sectional estimates can inform workforce planning but do not represent projections of future demand.",
+    "authors": [
+      "Matsumura S",
+      "Fuseya K",
+      "Matsumoto T",
+      "Hori Y",
+      "Song T"
+    ],
+    "journal": "Asia-Pacific journal of ophthalmology (Philadelphia, Pa.)",
+    "journal_issn": "2162-0989",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-15",
+    "analysis_methods": [],
+    "databases_used": [
+      "NDB"
+    ],
+    "additional_data_sources": [
+      "文部科学省 学校保健統計調査"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "疾病負荷・自然歴",
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 5.93,
+    "sjr_quartile": null,
+    "openalex_topic": "Ophthalmology and Visual Impairment Studies",
+    "openalex_topic_score": 1,
+    "openalex_subfield": "Ophthalmology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10381",
+        "name": "Ophthalmology and Visual Impairment Studies",
+        "score": 1
+      },
+      {
+        "id": "T12006",
+        "name": "Ergonomics and Musculoskeletal Disorders",
+        "score": 0
+      },
+      {
+        "id": "T14384",
+        "name": "Ophthalmology and Visual Health Research",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:21.473Z",
+    "classified": true,
+    "title_ja": "日本における小児近視管理の需要：2023〜2024年の全国学校調査と近視報告に基づく推計",
+    "abstract_ja": "文部科学省の学校保健統計調査から5〜17歳の近視有病率を都道府県別に推計し、眼科医数と近視管理の受診需要をNDBの屈折検査レセプトと比較した。2024年の近視児は約550万人（41.5%）と推計され、眼科医1人あたりの近視児数は都道府県で2倍以上の差があった。近視抑制治療の普及度により年間受診数は570万〜820万回と推計され、NDB上の約450万回を上回った。"
+  },
+  {
+    "id": "pmid-43193221",
+    "pubmed_id": "43193221",
+    "doi": "10.1016/j.clinthera.2026.11.009",
+    "title": "Multi-System Adverse Event Reporting Signals for Cefoperazone/Sulbactam: A Disproportionality Analysis of FAERS and JADER.",
+    "abstract": "Cefoperazone/sulbactam is widely used for multidrug-resistant infections, yet its real-world safety profile requires further systematic characterization to identify drug-specific risks. This study aims to evaluate the real-world safety of cefoperazone/sulbactam by integrating large-scale international pharmacovigilance data. Safety reports were retrieved from the U.S. Food and Drug Administration Adverse Event Reporting System (FAERS) and the Japanese Adverse Drug Event Report (JADER) database for 2004-2025 and analyzed using a multi-algorithm consensus approach. Additional analyses included sensitivity analysis, time-to-onset (TTO) assessment, and exploratory subgroup analysis. A total of 285 unique FAERS reports involving cefoperazone/sulbactam were analyzed. Robust signals were identified for coagulopathy, immune-mediated hypersensitivity, hepatobiliary dysfunction, severe cutaneous adverse reactions (SCARs), and secondary infections. Selected signals remained detectable in the JADER sensitivity analysis after excluding reports involving the specified concomitant medications. Among 445 report-preferred term (PT) records from 100 FAERS reports included in the TTO analysis, 389 (87.42%) had a recorded onset within 30 days of treatment initiation. Exploratory subgroup analyses in JADER suggested differences in adverse-event reporting patterns across age and sex groups. This study identified multi-system adverse-event reporting signals for cefoperazone/sulbactam, including coagulation, hypersensitivity, hepatobiliary, cutaneous, and infection-related signals. The findings provide additional post-marketing safety information and describe the timing and demographic patterns of reported events to inform clinical monitoring and further research.",
+    "authors": [
+      "Luo W",
+      "Yang Z",
+      "Liang Q",
+      "Ling X",
+      "Huang Y"
+    ],
+    "journal": "Clinical therapeutics",
+    "journal_issn": "1879-114X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-15",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 3.53,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 1,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 1
+      },
+      {
+        "id": "T11117",
+        "name": "Drug-Induced Adverse Reactions",
+        "score": 0
+      },
+      {
+        "id": "T11819",
+        "name": "Data-Driven Disease Surveillance",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:21.967Z",
+    "classified": true,
+    "title_ja": "セフォペラゾン/スルバクタムの多臓器にわたる有害事象報告シグナル：FAERSおよびJADERの不均衡分析",
+    "abstract_ja": "FAERSとJADER（2004〜2025年）を用い、セフォペラゾン/スルバクタムの安全性シグナルを複数のアルゴリズムで評価した。凝固障害、過敏症、肝胆道障害、重症皮膚副作用、二次感染で強いシグナルが認められ、一部はJADERの感度分析でも検出された。有害事象の87%は投与開始30日以内に発現していた。"
+  },
+  {
+    "id": "pmid-43193460",
+    "pubmed_id": "43193460",
+    "doi": "10.1111/dom.71690",
+    "title": "Fatty Liver Index and Cardiovascular Outcomes With Sacubitril/Valsartan Versus Angiotensin-Converting Enzyme Inhibitors in Patients With Heart Failure: A Japanese Cohort Study.",
+    "abstract": "Heart failure trials have commonly excluded patients with liver disease and rarely characterized metabolic dysfunction-associated steatotic liver disease (MASLD). We examined whether the association between sacubitril/valsartan (ARNI) initiation and cardiovascular outcomes differed by metabolic background, as indicated by the fatty liver index (FLI). In this active-comparator, new-user cohort study using a Japanese claims database linked to health checkups (2020-2025), patients with heart failure initiating ARNI (n = 1469) or an angiotensin-converting enzyme inhibitor (ACEI; n = 1929) were classified by FLI as < 30 or ≥ 30 (suspected MASLD). The primary outcome was a composite of heart failure hospitalization, coronary artery disease, stroke and atrial fibrillation, analysed with overlap-weighted Cox models after multiple imputation. Overall, 247 events occurred. The hazard ratio (HR) for ARNI versus ACEI was 0.79 (95% confidence interval, 0.57-1.08) overall, 0.62 (0.41-0.93) with FLI ≥ 30 and 1.21 (0.72-2.01) with FLI < 30 (interaction HR ratio, 0.51; 0.27-0.99; p = 0.045). The FLI interaction was similar after restriction to ARNI initiated at a heart failure dose (0.49) but was attenuated in as-treated and switch-design analyses and with an FLI threshold of 60, was not significant with continuous FLI (p = 0.314) and was absent with an angiotensin receptor blocker comparator. Residual FLI after accounting for body mass index also modified the association (interaction HR ratio per 10 points, 0.81; 0.68-0.96). ARNI initiation was not clearly associated with the composite outcome overall, but the association appeared more favourable in patients with FLI ≥ 30. This hypothesis-generating finding warrants confirmation in cohorts with better characterization of heart failure and liver disease.",
+    "authors": [
+      "Uchida M",
+      "Morita S",
+      "Nakai-Uchida M",
+      "Kajimoto Y",
+      "Tamura S"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "journal_issn": "1463-1326",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-15",
+    "analysis_methods": [
+      "傾向スコア (PSM/IPTW)",
+      "生存時間分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "健診データと連結した日本のレセプトデータベース"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性"
+    ],
+    "impact_factor": 6.4,
+    "sjr_quartile": null,
+    "openalex_topic": "Heart Failure Treatment and Management",
+    "openalex_topic_score": 0.978,
+    "openalex_subfield": "Cardiology and Cardiovascular Medicine",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10198",
+        "name": "Heart Failure Treatment and Management",
+        "score": 0.978
+      },
+      {
+        "id": "T10351",
+        "name": "Liver Disease Diagnosis and Treatment",
+        "score": 0.003
+      },
+      {
+        "id": "T10821",
+        "name": "Cardiovascular Function and Risk Factors",
+        "score": 0.003
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:22.462Z",
+    "classified": true,
+    "title_ja": "心不全患者におけるサクビトリル/バルサルタンとACE阻害薬の比較：脂肪肝指数別の心血管転帰に関する日本のコホート研究",
+    "abstract_ja": "健診データと連結したレセプトデータベース（2020〜2025年）を用い、心不全患者でARNI開始者1,469例とACE阻害薬開始者1,929例の心血管複合転帰を、脂肪肝指数（FLI）別にオーバーラップ重み付けCoxモデルで比較した。全体のハザード比は0.79で有意差はなかったが、FLI 30以上では0.62と良好な関連がみられた。仮説生成的な結果であり、さらなる検証が必要である。"
+  },
+  {
+    "id": "pmid-43186892",
+    "pubmed_id": "43186892",
+    "doi": "10.1016/j.arth.2026.12.019",
+    "title": "Clinical Impact of Navigation-Assisted Total Hip Arthroplasty on Postoperative Outcomes: A Real-World Nationwide Database Study in Japan.",
+    "abstract": "Accuracy in component positioning is a known advantage of computer-assisted navigation for total hip arthroplasty (THA); however, its influence on postoperative outcomes in routine clinical practice remains uncertain. This study evaluated the association between navigation-assisted THA and postoperative complications, as well as lengths of hospital stay (LOS), using a nationwide longitudinal claims database in Japan. Patients who underwent primary THA between April 2014 and August 2025 were identified from a nationwide insurer-based claims database. Patients who underwent robot-assisted THA were excluded. Propensity-score matching was performed based on age, sex, underlying disease, the Charlson Comorbidity Index, and year of surgery. Among 51,358 eligible patients, 18,692 propensity-score-matched pairs were analyzed. The primary outcomes included postoperative infection, dislocation, and revision surgery. Lengths of hospital stay were assessed using a time-to-discharge Cox proportional hazards model. The non-navigation group had a higher risk of postoperative infection (hazard ratio [HR], 1.67; 95% confidence interval [CI], 1.34 to 2.09; P < 0.001), dislocation (HR, 1.35; 95% CI, 1.15 to 1.58; P < 0.001), and revision surgery (HR, 1.32; 95% CI, 1.04 to 1.68; P = 0.023) than the navigation group. In the time-to-discharge analysis, the non-navigation group had a lower hazard of discharge (HR, 0.95; 95% CI, 0.93 to 0.97; P < 0.001), indicating a longer LOS. Sensitivity analyses adjusting for hospital-level characteristics yielded consistent results. Navigation-assisted THA was associated with lower risks of postoperative infection, dislocation, and revision surgery, as well as earlier discharge. These findings provide real-world evidence of the observed associations, but do not establish a causal effect of navigation.",
+    "authors": [
+      "Tani T",
+      "Takashima K",
+      "Nishioka Y",
+      "Asano T",
+      "Higuchi R",
+      "Mae H",
+      "Uemura K",
+      "Okada S",
+      "Hamada H"
+    ],
+    "journal": "The Journal of arthroplasty",
+    "journal_issn": "1532-8406",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-14",
+    "analysis_methods": [
+      "傾向スコア (PSM/IPTW)",
+      "生存時間分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "全国の保険者ベースのレセプトデータベース"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性",
+      "安全性・副作用"
+    ],
+    "impact_factor": 3.98,
+    "sjr_quartile": null,
+    "openalex_topic": "Total Knee Arthroplasty Outcomes",
+    "openalex_topic_score": 0.524,
+    "openalex_subfield": "Surgery",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10562",
+        "name": "Total Knee Arthroplasty Outcomes",
+        "score": 0.524
+      },
+      {
+        "id": "T10512",
+        "name": "Orthopaedic implants and arthroplasty",
+        "score": 0.463
+      },
+      {
+        "id": "T11218",
+        "name": "Hip disorders and treatments",
+        "score": 0.002
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:18.970Z",
+    "classified": true,
+    "title_ja": "ナビゲーション支援人工股関節全置換術の術後転帰への臨床的影響：日本の全国実臨床データベース研究",
+    "abstract_ja": "全国の保険者ベースのレセプトデータベース（2014〜2025年）を用い、初回人工股関節全置換術でのナビゲーション使用と術後合併症・在院日数の関連を傾向スコアマッチング（18,692組）で評価した。非ナビゲーション群は術後感染（HR 1.67）、脱臼（HR 1.35）、再置換術（HR 1.32）のリスクが高く、在院日数も長かった。因果効果を示すものではない。"
+  },
+  {
+    "id": "pmid-43187383",
+    "pubmed_id": "43187383",
+    "doi": "10.1016/j.jos.2026.12.002",
+    "title": "Severe obesity is associated with increased early postoperative complications following total hip arthroplasty: A nationwide propensity score-matched study in Japan.",
+    "abstract": "Obesity has been associated with increased postoperative complications following total hip arthroplasty (THA). However, evidence regarding severe obesity in Asian populations remains limited, and the optimal body mass index (BMI) threshold for perioperative risk stratification remains controversial. This retrospective cohort study used the Japanese Diagnosis Procedure Combination nationwide inpatient database to identify patients who underwent primary THA for hip osteoarthritis or osteonecrosis of the femoral head between December 2011 and March 2023. Severe obesity was defined as BMI ≥35 kg/m2 according to the Japanese Guidelines for the Management of Obesity Disease. Propensity score matching and multivariable logistic regression analyses were performed to evaluate associations between severe obesity and postoperative complications. A sensitivity analysis excluding underweight patients (BMI <18.5 kg/m2) was also conducted. Among 296,495 patients, propensity score matching yielded 5512 patients per group (11,024 total). Severe obesity was associated with increased odds of dislocation (adjusted odds ratio [OR], 1.774; 95% confidence interval [CI], 1.170-2.691), infection (OR, 1.902; 95% CI, 1.338-2.705), wound dehiscence (OR, 8.345; 95% CI, 2.518-27.662), reoperation (OR, 1.777; 95% CI, 1.324-2.383), and sepsis (OR, 1.974; 95% CI, 1.333-2.923; all p < 0.01). In the sensitivity analysis, associations with infection, wound dehiscence, reoperation, and sepsis remained significant, whereas dislocation did not meet the prespecified significance threshold (p = 0.0307). Hospital-acquired pneumonia also did not meet this threshold (p = 0.0295), and in-hospital mortality could not be reliably assessed because of the small number of events. Severe obesity was associated with increased odds of several early postoperative complications following THA, particularly infection, wound dehiscence, reoperation, and sepsis, for which associations persisted after excluding underweight patients. These findings highlight the importance of careful perioperative risk assessment and optimization in patients with severe obesity. Level III, retrospective cohort study.",
+    "authors": [
+      "Tanaka H",
+      "Tarasawa K",
+      "Mori Y",
+      "Baba K",
+      "Kanabuchi R",
+      "Kawamata H",
+      "Fukuchi H",
+      "Fushimi K",
+      "Aizawa T",
+      "Fujimori K"
+    ],
+    "journal": "Journal of orthopaedic science : official journal of the Japanese Orthopaedic Association",
+    "journal_issn": "1436-2023",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-14",
+    "analysis_methods": [
+      "傾向スコア (PSM/IPTW)",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 1.81,
+    "sjr_quartile": null,
+    "openalex_topic": "Total Knee Arthroplasty Outcomes",
+    "openalex_topic_score": 0.927,
+    "openalex_subfield": "Surgery",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10562",
+        "name": "Total Knee Arthroplasty Outcomes",
+        "score": 0.927
+      },
+      {
+        "id": "T10512",
+        "name": "Orthopaedic implants and arthroplasty",
+        "score": 0.062
+      },
+      {
+        "id": "T11930",
+        "name": "Cardiac, Anesthesia and Surgical Outcomes",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:19.459Z",
+    "classified": true,
+    "title_ja": "高度肥満は人工股関節全置換術後の早期合併症増加と関連する：日本の全国傾向スコアマッチング研究",
+    "abstract_ja": "DPCデータ（2011〜2023年）を用い、初回人工股関節全置換術患者で高度肥満（BMI 35以上）と術後合併症の関連を傾向スコアマッチング（各5,512例）と多変量ロジスティック回帰で評価した。高度肥満は脱臼、感染、創離開、再手術、敗血症のオッズ上昇と関連した。高度肥満患者では周術期のリスク評価と最適化が重要である。"
+  },
+  {
+    "id": "pmid-43187661",
+    "pubmed_id": "43187661",
+    "doi": "10.1038/s41390-026-05747-1",
+    "title": "Surgical interventions and survival associated with trisomy 18 and trisomy 13 in Japan.",
+    "abstract": "Trisomy 18 and trisomy 13 are associated with high mortality rates and multiple congenital malformations. Population-based data regarding associations between surgical intervention, survival, and long-term medical needs are limited. This retrospective cohort study used data of children with trisomy 18 or trisomy 13 born between 2010 and 2016 available in a nationwide administrative claims database in Japan. Survival up to 3 years was evaluated using Kaplan-Meier analyses and Cox proportional hazards models. Associations between surgery and home medical device use were assessed using logistic regression. Among 935 children with trisomy 18 and 264 children with trisomy 13, surgical interventions were performed for 39% and 44%, respectively. Surgery was associated with significantly reduced mortality among those with trisomy 18 (adjusted hazard ratio, 0.41; 95% confidence interval, 0.34-0.50) and trisomy 13 (adjusted hazard ratio, 0.57; 95% confidence interval, 0.39-0.84). Surgery was also associated with higher rates of home medical device use in both groups. Surgery was associated with longer survival and home medical device use was more common among children who underwent surgery. These findings may inform shared decision-making regarding treatment strategies. This retrospective cohort study used a nationwide administrative claims database in Japan to examine associations between surgical intervention, survival, and long-term medical needs among children with trisomy 18 and trisomy 13. Surgical intervention was associated with longer survival and home medical device use was more common among surviving children who underwent surgery. These findings may inform shared decision-making regarding treatment strategies.",
+    "authors": [
+      "Fukui K",
+      "Shinjo D",
+      "Ito Y",
+      "Ito S",
+      "Isayama T"
+    ],
+    "journal": "Pediatric research",
+    "journal_issn": "1530-0447",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-14",
+    "analysis_methods": [
+      "生存時間分析",
+      "回帰分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "日本の全国行政レセプトデータベース（詳細不明）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性",
+      "疾病負荷・自然歴"
+    ],
+    "impact_factor": 3.3,
+    "sjr_quartile": null,
+    "openalex_topic": "Congenital Anomalies and Fetal Surgery",
+    "openalex_topic_score": 0.475,
+    "openalex_subfield": "Surgery",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T12716",
+        "name": "Congenital Anomalies and Fetal Surgery",
+        "score": 0.475
+      },
+      {
+        "id": "T14437",
+        "name": "Ethics and Legal Issues in Pediatric Healthcare",
+        "score": 0.266
+      },
+      {
+        "id": "T11833",
+        "name": "Spinal Dysraphism and Malformations",
+        "score": 0.086
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-21T00:11:19.982Z",
+    "classified": true,
+    "title_ja": "日本における18トリソミーおよび13トリソミーに対する外科的介入と生存",
+    "abstract_ja": "全国の行政レセプトデータベースを用い、2010〜2016年に出生した18トリソミー935例と13トリソミー264例の外科的介入と3年生存、在宅医療機器使用を解析した。手術は18トリソミーで39%、13トリソミーで44%に行われ、死亡リスクの低下と関連した（調整HR 0.41および0.57）。手術を受けた児では在宅医療機器の使用が多く、治療方針の共同意思決定に役立つ知見である。"
+  },
+  {
     "id": "pmid-43175180",
     "pubmed_id": "43175180",
     "doi": "10.3390/jcm15239225",
@@ -104,11 +1314,27 @@
     ],
     "impact_factor": 3.35,
     "sjr_quartile": null,
-    "openalex_topic": null,
-    "openalex_topic_score": null,
-    "openalex_subfield": null,
-    "openalex_field": null,
-    "openalex_topics": null,
+    "openalex_topic": "Colorectal Cancer Surgical Treatments",
+    "openalex_topic_score": 0.678,
+    "openalex_subfield": "Oncology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10335",
+        "name": "Colorectal Cancer Surgical Treatments",
+        "score": 0.678
+      },
+      {
+        "id": "T11080",
+        "name": "Surgical site infection prevention",
+        "score": 0.138
+      },
+      {
+        "id": "T12020",
+        "name": "Enhanced Recovery After Surgery",
+        "score": 0.088
+      }
+    ],
     "auto_detected": true,
     "collected_at": "2026-12-14T00:12:31.131Z",
     "classified": true,
@@ -144,11 +1370,27 @@
     ],
     "impact_factor": 3.48,
     "sjr_quartile": null,
-    "openalex_topic": null,
-    "openalex_topic_score": null,
-    "openalex_subfield": null,
-    "openalex_field": null,
-    "openalex_topics": null,
+    "openalex_topic": "Complementary and Alternative Medicine Studies",
+    "openalex_topic_score": 0.99,
+    "openalex_subfield": "Complementary and alternative medicine",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10902",
+        "name": "Complementary and Alternative Medicine Studies",
+        "score": 0.99
+      },
+      {
+        "id": "T13444",
+        "name": "Traditional Chinese Medicine Clinical Research",
+        "score": 0.007
+      },
+      {
+        "id": "T12647",
+        "name": "Traditional Chinese Medicine Studies",
+        "score": 0.002
+      }
+    ],
     "auto_detected": true,
     "collected_at": "2026-12-14T00:12:35.377Z",
     "classified": true,
@@ -56032,7 +57274,7 @@
     "research_categories": [
       "医療資源利用・経済評価"
     ],
-    "impact_factor": null,
+    "impact_factor": 0,
     "sjr_quartile": null,
     "auto_detected": true,
     "collected_at": "2026-03-25T11:01:24.387Z",
