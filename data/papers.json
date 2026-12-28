@@ -1,5 +1,591 @@
 [
   {
+    "id": "pmid-43243301",
+    "pubmed_id": "43243301",
+    "doi": "10.1136/bmjopen-2026-120961",
+    "title": "Comparison of benefit and risk between generic and brand antiplatelet drugs in patients with non-cardioembolic ischaemic stroke: a retrospective cohort study using MID-NET in Japan.",
+    "abstract": "To alleviate public concerns regarding generic drugs, it is important to provide scientific evidence related to their benefit and risk in real-world settings. This study aimed to compare clinical outcomes between generic and brand antiplatelet drugs. Retrospective cohort study. Hospital-based settings in Japan, using a nationwide real-world database covering approximately 6 million patients, collected in cooperation with 10 organisations, including 23 universities and regional core hospitals (as of December 2022) between 2009 and 2023. Patients diagnosed with non-cardioembolic ischaemic stroke who were newly prescribed clopidogrel sulfate (clopidogrel) or cilostazol, both of which are first-line treatments for these patients in Japan. Exposure to generic vs brand antiplatelet drugs. The primary endpoint was recurrent ischaemic stroke based on the validated definition and the secondary endpoint was bleeding events requiring hospitalisation. HRs were estimated using the Cox proportional hazards model, adjusted by standardised mortality ratio weighting (SMRW) and propensity score matching. The study included 8794 patients prescribed clopidogrel and 5010 patients prescribed cilostazol. The SMRW-adjusted HRs for the target group (generic drugs) compared with the control group (brand drugs) for primary and secondary endpoints were 1.23 (95% CI 0.89 to 1.69) and 1.04 (95% CI 0.63 to 1.72) for clopidogrel, and 0.87 (95% CI 0.69 to 1.10) and 0.68 (95% CI 0.46 to 0.99) for cilostazol. No significant differences were observed in the risk of recurrent ischaemic stroke and bleeding events between generic and brand antiplatelet drugs. Real-world evidence from the present study could contribute to alleviate public concerns about benefit and risk of generic drugs, thereby promoting their use as cost-effective options in the healthcare system.",
+    "authors": [
+      "Okui J",
+      "Ando T",
+      "Maruyama H",
+      "Kajiyama K",
+      "Komamine M",
+      "Watanabe S",
+      "Kinoshita Y",
+      "Tanaka T",
+      "Uyama Y"
+    ],
+    "journal": "BMJ open",
+    "journal_issn": "2044-6055",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-26",
+    "analysis_methods": [
+      "生存時間分析",
+      "傾向スコア (PSM/IPTW)"
+    ],
+    "databases_used": [
+      "MID-NET"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性",
+      "安全性・副作用"
+    ],
+    "impact_factor": 3.81,
+    "sjr_quartile": null,
+    "openalex_topic": null,
+    "openalex_topic_score": null,
+    "openalex_subfield": null,
+    "openalex_field": null,
+    "openalex_topics": null,
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:22.089Z",
+    "classified": true,
+    "title_ja": "非心原性脳梗塞患者における後発品と先発品の抗血小板薬のベネフィット・リスク比較：MID-NETを用いた後方視的コホート研究",
+    "abstract_ja": "MID-NETを用いて、非心原性脳梗塞でクロピドグレル（8,794例）またはシロスタゾール（5,010例）を新規処方された患者を対象に、後発品と先発品の臨床転帰を比較した。脳梗塞再発の調整ハザード比はクロピドグレルで1.23（95%CI 0.89-1.69）、シロスタゾールで0.87（0.69-1.10）であり、有意差はなかった。入院を要する出血の調整ハザード比はそれぞれ1.04（0.63-1.72）、0.68（0.46-0.99）で、著者らは後発品と先発品の間にリスクの有意差は認められなかったと結論している。"
+  },
+  {
+    "id": "pmid-43235886",
+    "pubmed_id": "43235886",
+    "doi": "10.1093/jrr/rrag109",
+    "title": "Nationwide trends and future projections of radiotherapy utilization in Japan using NDB open data.",
+    "abstract": "Rapid population aging in Japan may increase demand for radiotherapy, particularly for high-precision modalities among older adults. We examined nationwide age- and sex-specific trends in radiotherapy utilization and projected future demand using the National Database of Health Insurance Claims and Specific Health Checkups of Japan Open Data, 2014-2024. Annual claim-based treatment counts were identified from reimbursement codes and classified as conventional radiotherapy, intensity-modulated radiotherapy (IMRT) or stereotactic irradiation (STI), and age- and sex-specific rates per 100 000 population were calculated. Negative binomial regression with age-specific population offsets and official medium-, high- and low-variant population projections was used to estimate counts for 2030, 2035 and 2040. Utilization increased predominantly among older adults, particularly those aged 70-84 years, with smaller increases at 85-89 and ≥90 years. IMRT use increased markedly and STI use steadily, including among adults aged ≥75 years. Under the medium population scenario, projected counts were 348 000 in 2030, 374 000 in 2035 and 402 000 in 2040, ~27% above the observed 2024 count; trends were similar under the high- and low-population scenarios. In an exploratory half-gap scenario, halving the age-related difference in treatment propensity between adults aged ≥85 and 80-84 years on the log scale, the projected 2040 count rose to ~417 000; full convergence yielded an upper bound of ~441 000. Claim-based radiotherapy demand in Japan is projected to increase through 2040. Population aging, expanding use of high-precision radiotherapy and treatment patterns among the oldest-old should be incorporated into radiotherapy capacity and workforce planning.",
+    "authors": [
+      "Sakata KI",
+      "Ishikawa T",
+      "Hasegawa T",
+      "Someya M"
+    ],
+    "journal": "Journal of radiation research",
+    "journal_issn": "1349-9157",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-24",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "NDBオープンデータ"
+    ],
+    "additional_data_sources": [],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "治療実態・処方パターン",
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 2.62,
+    "sjr_quartile": null,
+    "openalex_topic": "Advances in Oncology and Radiotherapy",
+    "openalex_topic_score": 0.968,
+    "openalex_subfield": "Radiology, Nuclear Medicine and Imaging",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T13123",
+        "name": "Advances in Oncology and Radiotherapy",
+        "score": 0.968
+      },
+      {
+        "id": "T10358",
+        "name": "Advanced Radiotherapy Techniques",
+        "score": 0.015
+      },
+      {
+        "id": "T11011",
+        "name": "Frailty in Older Adults",
+        "score": 0.002
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:19.094Z",
+    "classified": true,
+    "title_ja": "NDBオープンデータを用いた日本の放射線治療利用の全国動向と将来予測",
+    "abstract_ja": "2014-2024年のNDBオープンデータを用いて、放射線治療の利用動向を年齢・性別ごとに分析し、負の二項回帰で2040年までの需要を予測した。利用は70-84歳を中心に高齢者で増加し、強度変調放射線治療（IMRT）は顕著に、定位照射は着実に増えていた。中位人口推計での予測件数は2030年34.8万件、2040年40.2万件で、2024年実績を約27%上回る見込みである。"
+  },
+  {
+    "id": "pmid-43240792",
+    "pubmed_id": "43240792",
+    "doi": "10.1016/j.jcpo.2026.100871",
+    "title": "Spatial Disparities in Geographic Surgical Treatment Accessibility for Female-Specific Cancers: A Nationwide Cross-Sectional Analysis of Breast, Uterine, and Ovarian Cancer across Secondary Medical Areas in Japan.",
+    "abstract": "In Japan, the nationwide geographic treatment accessibility for female-specific cancers (breast, uterine, and ovarian) has not been comprehensively evaluated. This study evaluated spatial access to primary surgical treatment across all secondary medical areas (SMAs) and developed a geographic typology of access. We integrated healthcare supply (surgical case volumes from the Diagnosis Procedure Combination database), healthcare demand (500-m population mesh data adjusted using National Database of Health Insurance Claims utilization), and road travel time into an enhanced two-step floating catchment area (E2SFCA) model. SMAs were classified based on the within-area median accessibility score (ASM) and Gini coefficient using Ward's hierarchical clustering method. Spatial patterns were then evaluated using Global Moran's I and Getis-Ord Gi*. Of the 335 SMAs, 332 were included in the classification after excluding three outliers (|z| >3). Treatment accessibility was highest in metropolitan areas and lowest in remote islands, peninsulas, and mountainous regions. Accessibility showed significant spatial clustering for all three cancers, most markedly for ovarian cancer. Ovarian cancer had the lowest 30-minute mesh reachability (41.9%). Twenty-five remote areas, mainly islands and peninsulas, lacked ovarian cancer surgery access (void types); the lowest clustered tier was extreme concentration in inland mountains. Lower-accessibility types were characterized by older and smaller populations and a greater proportion of uninhabitable land. Geographic treatment accessibility for female-specific cancers varied markedly by cancer type and geographic setting. For cancers requiring multidisciplinary treatment with repeated or ongoing visits, balanced centralized care with treatment accessibility is an emerging health policy challenge. As Japan considers further centralizing uterine and ovarian cancer surgery, policies should ensure access to ongoing chemotherapy and radiotherapy. These policies should be tailored to the distinct low-accessibility types identified in this study: isolated island and peninsular ovarian-surgery voids and inland mountainous areas with extremely concentrated treatment supply.",
+    "authors": [
+      "Egashira Y",
+      "Watanabe R"
+    ],
+    "journal": "Journal of cancer policy",
+    "journal_issn": "2213-5383",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-24",
+    "analysis_methods": [],
+    "databases_used": [
+      "DPC",
+      "NDB"
+    ],
+    "additional_data_sources": [
+      "500mメッシュ人口データ",
+      "道路移動時間データ"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "医療の質・アクセスの格差"
+    ],
+    "impact_factor": 2.11,
+    "sjr_quartile": null,
+    "openalex_topic": "Global Cancer Incidence and Screening",
+    "openalex_topic_score": 0.212,
+    "openalex_subfield": "Oncology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10556",
+        "name": "Global Cancer Incidence and Screening",
+        "score": 0.212
+      },
+      {
+        "id": "T10391",
+        "name": "Healthcare Policy and Management",
+        "score": 0.163
+      },
+      {
+        "id": "T10235",
+        "name": "Health disparities and outcomes",
+        "score": 0.049
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:20.082Z",
+    "classified": true,
+    "title_ja": "女性特有がんの外科治療における地理的アクセスの格差：全国の二次医療圏を対象とした乳がん・子宮がん・卵巣がんの横断分析",
+    "abstract_ja": "DPCの手術件数、NDBの受療状況で調整したメッシュ人口、道路移動時間を統合したE2SFCAモデルにより、乳がん・子宮がん・卵巣がんの手術への地理的アクセスを全国の二次医療圏で評価した。アクセスは大都市圏で高く、離島・半島・山間部で低く、3がん種とも有意な空間的集積を示した。卵巣がんは30分以内の到達可能メッシュ割合が41.9%と最も低く、離島・半島を中心とする25地域では手術へのアクセスがなかった。"
+  },
+  {
+    "id": "pmid-43240825",
+    "pubmed_id": "43240825",
+    "doi": "10.1016/j.chest.2026.12.021",
+    "title": "Adjunctive Clindamycin With Ceftriaxone in Older Adults With Community-Acquired Pneumonia and Sepsis: A Nationwide Cohort Study.",
+    "abstract": "Clindamycin is occasionally added to ceftriaxone for community-acquired pneumonia (CAP) and sepsis in older adults to provide anaerobic coverage, which is not routinely recommended in guidelines. However, direct evidence evaluating this combination is lacking. Is the addition of clindamycin to ceftriaxone associated with in-hospital mortality among older adults with CAP and sepsis? Using the Japanese administrative database (2010-2020), we identified adults aged ≥ 65 years with CAP and sepsis who received ceftriaxone or ceftriaxone plus clindamycin as initial empirical therapy. The two groups were compared using propensity score overlap weighting. The primary outcome was in-hospital mortality, which was also analyzed within a competing-risk framework treating discharge alive as a competing event. Secondary outcomes included 28-day antibiotic-free days, length of hospital stay, medical costs, and hospital-onset Clostridioides difficile infection (CDI). Eight sensitivity analyses (including propensity score matching, inverse probability weighting, and instrumental variable analysis) and three subgroup analyses were performed. Among 156,945 patients (151,796 ceftriaxone; 5,149 ceftriaxone plus clindamycin), the combination was associated with higher in-hospital mortality (weighted mortality, 22.5% vs 18.7%; odds ratio [OR], 1.26; 95% CI, 1.18-1.35; subdistribution hazard ratio, 1.24; 95% CI, 1.17-1.32), fewer 28-day antibiotic-free days, longer hospital stay, and higher medical costs. Hospital-onset CDI was not significantly different between groups. All sensitivity analyses were consistent (ORs, 1.25-1.63). The association was attenuated in aspiration pneumonia (OR, 1.08; 95% CI, 0.98-1.18) but more pronounced in non-aspiration pneumonia (OR, 1.60; 95% CI, 1.44-1.77; P for interaction < 0.001). No significant interaction was observed for functional status (P = 0.072) or intensive care unit admission (P = 0.62). Adjunctive clindamycin was consistently associated with worse outcomes in older adults with CAP and sepsis. In line with current guidelines, clindamycin should not be added to ceftriaxone without specific indications.",
+    "authors": [
+      "Oami T",
+      "Yokoyama T",
+      "Shimazui T",
+      "Imaeda T",
+      "Takahashi N",
+      "Fushimi K",
+      "Shinjo D",
+      "Nakada TA"
+    ],
+    "journal": "Chest",
+    "journal_issn": "1931-3543",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-24",
+    "analysis_methods": [
+      "傾向スコア (PSM/IPTW)",
+      "生存時間分析",
+      "操作変数法"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "日本の全国入院患者行政データベース（2010-2020年、DB名不明）"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性",
+      "安全性・副作用",
+      "医療資源利用・経済評価"
+    ],
+    "impact_factor": 0.64,
+    "sjr_quartile": null,
+    "openalex_topic": "Pneumonia and Respiratory Infections",
+    "openalex_topic_score": 0.983,
+    "openalex_subfield": "Epidemiology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10654",
+        "name": "Pneumonia and Respiratory Infections",
+        "score": 0.983
+      },
+      {
+        "id": "T10218",
+        "name": "Sepsis Diagnosis and Treatment",
+        "score": 0.009
+      },
+      {
+        "id": "T11036",
+        "name": "Antibiotics Pharmacokinetics and Efficacy",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:20.603Z",
+    "classified": true,
+    "title_ja": "高齢者の敗血症を伴う市中肺炎におけるセフトリアキソンへのクリンダマイシン併用：全国コホート研究",
+    "abstract_ja": "日本の行政データベース（2010-2020年）を用いて、敗血症を伴う市中肺炎の65歳以上156,945例を対象に、セフトリアキソン単独とクリンダマイシン併用を傾向スコアによるオーバーラップ重み付けで比較した。併用群は院内死亡率が高く（22.5%対18.7%、オッズ比1.26、95%CI 1.18-1.35）、在院日数は長く医療費も高かった。院内発症のクロストリディオイデス・ディフィシル感染症には有意差がなく、死亡との関連は誤嚥性肺炎では弱く、非誤嚥性肺炎でより顕著だった。"
+  },
+  {
+    "id": "pmid-43240930",
+    "pubmed_id": "43240930",
+    "doi": "10.18926/AMO/71714",
+    "title": "An Association between Maoto (Ma-Huang-Tang) Use and Hospitalizations among Individuals Infected with Influenza Virus: A Cohort Study Using Prescription Data in Okayama, Japan.",
+    "abstract": "Although the Japanese traditional (Kampo) medicine 'maoto' ('Ma-Huang-Tang') is used to treat influenza, few studies have examined maoto's efficacy in preventing severe influenza. We investigated the effect of maoto administration on hospitalizations among individuals with severe influenza. Using the National Health Insurance Database in Japan's Okayama Prefecture, we selected the cases of the patients who were diagnosed with influenza between August 2018 and March 2022 (n=47,553). Maoto use was defined as administration within 7 days of the influenza diagnosis. Hospitalization was defined as occurring. within 1 month of the influenza diagnosis. We conducted a logistic regression analysis to estimate the odds ratios (ORs) and 95% confidence intervals (CIs) for hospitalization among the patients treated with maoto, incorporating an inverse probability weighting method. Of the patients selected, 1,620 (3.4%) were treated with maoto, and 1,035 (2.2%) were hospitalized within 1 month of their influenza diagnosis. The OR of hospitalization with maoto use was 0.66 (95%CI: 0.44-0.99) in the adjusted model. The OR for the interaction between maoto and the use of a neuraminidase inhibitor was 0.28 (95%CI: 0.18-0.45). Our analysis of prescription data in Okayama suggests that the administration of maoto to influenza-infected patients is effective in preventing hospitalization.",
+    "authors": [
+      "Matsuki N",
+      "Mitsuhashi T",
+      "Matsumoto N",
+      "Hayase S",
+      "Fujimoto K",
+      "Yorifuji T"
+    ],
+    "journal": "Acta medica Okayama",
+    "journal_issn": "0386-300X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-24",
+    "analysis_methods": [
+      "回帰分析",
+      "傾向スコア (PSM/IPTW)"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "岡山県の国民健康保険データベース"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療効果・有効性"
+    ],
+    "impact_factor": 0,
+    "sjr_quartile": null,
+    "openalex_topic": "Influenza Virus Research Studies",
+    "openalex_topic_score": 0.967,
+    "openalex_subfield": "Epidemiology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10167",
+        "name": "Influenza Virus Research Studies",
+        "score": 0.967
+      },
+      {
+        "id": "T13444",
+        "name": "Traditional Chinese Medicine Clinical Research",
+        "score": 0.011
+      },
+      {
+        "id": "T11243",
+        "name": "Respiratory viral infections research",
+        "score": 0.004
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:21.112Z",
+    "classified": true,
+    "title_ja": "インフルエンザ患者における麻黄湯の使用と入院との関連：岡山県の処方データを用いたコホート研究",
+    "abstract_ja": "岡山県の国民健康保険データベースを用いて、2018年8月から2022年3月にインフルエンザと診断された47,553例を対象に、麻黄湯の使用と診断後1か月以内の入院との関連を検討した。麻黄湯は1,620例（3.4%）に使用され、逆確率重み付けを用いた調整後の入院オッズ比は0.66（95%CI 0.44-0.99）だった。ノイラミニダーゼ阻害薬との交互作用のオッズ比は0.28（95%CI 0.18-0.45）で、著者らは麻黄湯が入院予防に有効である可能性を示唆している。"
+  },
+  {
+    "id": "pmid-43241255",
+    "pubmed_id": "43241255",
+    "doi": "10.1111/iju.70766",
+    "title": "Radium-223 Utilization Pattern in Men With Metastatic Castration-Resistant Prostate Cancer in Japan: The NODOKA Study.",
+    "abstract": "Since radium-223 (Ra-223) was approved, the metastatic prostate cancer treatment landscape has evolved markedly. However, optimal sequencing and combination of Ra-223 with other agents remain a clinical question. We evaluated real-world Ra-223 treatment patterns for metastatic castration-resistant prostate cancer (mCRPC) in Japan, and assessed factors associated with achieving ≥ 5 cycles of Ra-223. In this retrospective cohort study, patients treated with Ra-223 in Japan between June 2016 and September 2024 were identified from the Medical Data Vision (MDV) administrative claims database. Treatment patterns and rates of achieving ≥ 5 Ra-223 cycles were described overall and across subgroups defined by number of prior treatments and treatment strategy, including combination with enzalutamide. Univariate and multivariate logistic regression was used to evaluate factors associated with achieving ≥ 5 Ra-223 cycles. A total of 1351 patients were included. Median age was 75.0 years; 97.9% had bone metastases. Overall, 79.0% of patients achieved ≥ 5 Ra-223 cycles. Achievement of ≥ 5 cycles was highest among patients without prior androgen receptor signaling inhibitors or chemotherapy exposure. Overall, 56.6% of patients received Ra-223 following no more than one prior systemic therapy exposure. Ra-223 was administered as monotherapy in 54.6% of patients, but combination with enzalutamide increased over time. Exposure to fewer prior treatments and combination with enzalutamide were associated with achieving ≥ 5 cycles of Ra-223. In this large real-world analysis of mCRPC treatment patterns in Japan, most patients achieved ≥ 5 treatment cycles. Earlier use of Ra-223 and combination with enzalutamide were associated with achieving ≥ 5 cycles.",
+    "authors": [
+      "Enokida H",
+      "Taguchi T",
+      "Nagai N",
+      "Chen G",
+      "Raval AD",
+      "Miyake H"
+    ],
+    "journal": "International journal of urology : official journal of the Japanese Urological Association",
+    "journal_issn": "1442-2042",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-24",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "MDV"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 2.06,
+    "sjr_quartile": null,
+    "openalex_topic": "Prostate Cancer Treatment and Research",
+    "openalex_topic_score": 0.991,
+    "openalex_subfield": "Cancer Research",
+    "openalex_field": "Biochemistry, Genetics and Molecular Biology",
+    "openalex_topics": [
+      {
+        "id": "T10543",
+        "name": "Prostate Cancer Treatment and Research",
+        "score": 0.991
+      },
+      {
+        "id": "T11221",
+        "name": "Bone health and treatments",
+        "score": 0.004
+      },
+      {
+        "id": "T10124",
+        "name": "Prostate Cancer Diagnosis and Treatment",
+        "score": 0.002
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:21.612Z",
+    "classified": true,
+    "title_ja": "日本の転移性去勢抵抗性前立腺がん患者におけるラジウム223の使用実態：NODOKA研究",
+    "abstract_ja": "MDVデータベースを用いて、2016年6月から2024年9月にラジウム223の投与を受けた転移性去勢抵抗性前立腺がん患者1,351例の治療実態を分析した。79.0%が5サイクル以上の投与を達成し、54.6%は単剤療法だったが、エンザルタミドとの併用が経時的に増加していた。前治療数が少ないことと、エンザルタミドとの併用が5サイクル以上の達成と関連していた。"
+  },
+  {
+    "id": "pmid-43228293",
+    "pubmed_id": "43228293",
+    "doi": "10.1016/j.jjcc.2026.12.010",
+    "title": "Medical costs for cardiac arrest in Japan using a Nationwide database analysis.",
+    "abstract": "Patients with cardiac arrest incur substantial medical expenditures due to intensive acute care. However, longitudinal trends and factors associated with medical costs at a national level remain unclear in Japan. We evaluated secular trends in medical costs for cardiac arrest and identified factors associated with these expenditures. Using the Japanese Registry of All Cardiac and Vascular Diseases-Diagnosis Procedure Combination (JROAD-DPC) database, we identified 346,628 patients aged ≥20 years emergently admitted for cardiac arrest (2012-2022). Inflation-adjusted hospitalization costs and temporal trends in admissions, expenditures, intensive therapies, and in-hospital mortality were analyzed. Factors associated with costs were evaluated using a linear mixed-effects model. Adjusted for participating institutions, hospitalizations for cardiac arrest increased 1.3-fold from 2012 to 2022, particularly among patients aged ≥80 years. Per-patient inflation-adjusted costs showed a pre-pandemic upward trend; however, this trend was offset by a sharp decrease at the onset of the COVID-19 pandemic. Estimated aggregate annual medical expenditures significantly increased by JPY 314 million (USD 2.4 million) per year (p < 0.001), primarily reflecting the rising number of admissions. Utilization rates of advanced intensive therapies remained static or declined. Adjusted in-hospital mortality remained persistently high (91%-92%). In multivariable analysis, intensive therapies and treatment at large facilities (≥750 beds) were strongly associated with higher costs. Conversely, age ≥ 80 years and early mortality (<7 days) were associated with lower expenditures. From 2012 to 2022, the estimated annual aggregate medical expenditure for cardiac arrest within the JROAD-DPC cohort increased significantly, reflecting growing admissions rather than higher per-patient costs. Establishing evidence-based strategies for appropriate patient selection for intensive therapies is essential to maximize clinical and economic value in resource-limited healthcare systems.",
+    "authors": [
+      "Watanabe M",
+      "Yokoshiki H",
+      "Ohashi K",
+      "Morii Y",
+      "Ogasawara K",
+      "Kanaoka K",
+      "Kusano K",
+      "Sumita Y",
+      "Imai K",
+      "Takagi M",
+      "Yamane T",
+      "Tada H"
+    ],
+    "journal": "Journal of cardiology",
+    "journal_issn": "1876-4738",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-22",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [
+      "JROAD-DPC"
+    ],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "医療資源利用・経済評価",
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 3.75,
+    "sjr_quartile": null,
+    "openalex_topic": "Cardiac Arrest and Resuscitation",
+    "openalex_topic_score": 0.985,
+    "openalex_subfield": "Emergency Medicine",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T10645",
+        "name": "Cardiac Arrest and Resuscitation",
+        "score": 0.985
+      },
+      {
+        "id": "T10217",
+        "name": "Cardiac electrophysiology and arrhythmias",
+        "score": 0.003
+      },
+      {
+        "id": "T10292",
+        "name": "Acute Myocardial Infarction Research",
+        "score": 0.002
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:18.107Z",
+    "classified": true,
+    "title_ja": "日本における心停止の医療費：全国データベースを用いた分析",
+    "abstract_ja": "JROAD-DPCデータベースを用いて、2012-2022年に心停止で緊急入院した20歳以上の346,628例の医療費の推移と関連因子を分析した。年間総医療費は毎年3億1,400万円ずつ有意に増加し、主に入院件数の増加（1.3倍）を反映していた。集中的治療と750床以上の大規模施設での治療は高額な医療費と、80歳以上と7日未満の早期死亡は低い医療費と関連し、調整院内死亡率は91-92%と高いままだった。"
+  },
+  {
+    "id": "pmid-43229337",
+    "pubmed_id": "43229337",
+    "doi": "10.1186/s40360-026-01246-5",
+    "title": "A multidimensional assessment of immune thrombocytopenia reports involving PD-1/PD-L1 inhibitors: a real-world pharmacovigilance study using AEMS and JADER databases.",
+    "abstract": "Programmed cell death 1/ligand 1 (PD-1/PD-L1) inhibitors have revolutionized cancer treatment. With their widespread clinical application, immune-associated adverse events (irAEs) have become a major concern. Immune thrombocytopenia (ITP) is an uncommon hematological immune-associated adverse event reported during PD-1/PD-L1 inhibitors treatment. Its comprehensive clinical and epidemiological characteristics remain incompletely characterized. PD-1/PD-L1-associated ITP events were retrieved from the United States Food and Drug Administration (FDA) Adverse Event Monitoring System (AEMS) and the Japanese Adverse Drug Event Report (JADER) database between January 2015 and June 2025. Disproportionality analyses including reporting odds ratio (ROR) and Bayesian methods were used for signal detection, and exploratory multivariable logistic regression was performed to identify report-level factors. In AEMS, 288 ITP reports were identified among 157,788 reports involving PD-1/PD-L1 inhibitors (0.18%), with men accounted for 53.8% and individuals aged ≥ 65 years accounted for 58.4%. The median time to onset (TTO) was 43.0 (interquartile range, 13.0-126.0) days. All PD-1/PD-L1 inhibitors demonstrated significant disproportionality signals. The Weibull shape parameter was β = 0.70 (95% CI 0.64-0.80), consistent with an early-failure pattern. After excluding reports from Japan, positive disproportionality persisted [ROR, 5.72; 95% CI, 4.83-6.77]. Multivariable logistic regression showed that patients age 65-85 years and ≤ 75 kg had a higher risk of ITP reporting. In JADER, 322 ITP reports were identified among 69,205 relevant reports (0.47%), with an overall ROR of 3.57 (95% CI, 3.13-4.06). PD-1/PD-L1 inhibitors showed disproportionate reporting of ITP in AEMS and JADER. Reports clustered early after treatment initiation but were also recorded later, and exploratory analysis identified age- and weight-associated reporting patterns. These findings support early attention to platelet changes and continued clinical vigilance during ICI treatment, while providing priorities for active-surveillance studies.",
+    "authors": [
+      "Li Y",
+      "Yang Q",
+      "Pan Y",
+      "Mai H"
+    ],
+    "journal": "BMC pharmacology & toxicology",
+    "journal_issn": "2050-6511",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-22",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FDA AEMS（米国有害事象モニタリングシステム）"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 4.53,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.651,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.651
+      },
+      {
+        "id": "T10158",
+        "name": "Cancer Immunotherapy and Biomarkers",
+        "score": 0.339
+      },
+      {
+        "id": "T12352",
+        "name": "Heparin-Induced Thrombocytopenia and Thrombosis",
+        "score": 0.002
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:18.584Z",
+    "classified": true,
+    "title_ja": "PD-1/PD-L1阻害薬に関連する免疫性血小板減少症報告の多面的評価：AEMSとJADERを用いたファーマコビジランス研究",
+    "abstract_ja": "米国FDAのAEMSと日本のJADER（2015年1月-2025年6月）を用いて、PD-1/PD-L1阻害薬に関連する免疫性血小板減少症（ITP）の報告を分析した。ITPの報告はAEMSで288件（0.18%）、JADERで322件（0.47%、報告オッズ比3.57、95%CI 3.13-4.06）で、いずれのデータベースでも不均衡なシグナルが検出された。AEMSでの発現時期の中央値は43日で、治療開始後早期に多かったが、後期の発現も報告されていた。"
+  },
+  {
+    "id": "pmid-43221801",
+    "pubmed_id": "43221801",
+    "doi": "10.4103/ijmy.ijmy_139_26",
+    "title": "Pancreatitis Reporting Signals with Antituberculosis Drugs: A Multi-Jurisdictional Pharmacovigilance Analysis of the Food and Drug Administration Adverse Event Reporting System, Canada Vigilance, and Japanese Adverse Drug Event Report.",
+    "abstract": "Pancreatitis during antituberculosis treatment is difficult to attribute to an individual drug because regimens usually contain several agents. We assessed pancreatitis reporting with antituberculosis drugs across three spontaneous-reporting databases. We conducted a multi-jurisdictional pharmacovigilance analysis using the Food and Drug Administration Adverse Event Reporting System (FAERS) reports from 2016 Q1 to 2026 Q1, with additional analyses in Canada Vigilance and the Japanese Adverse Drug Event Report (JADER). The primary outcome comprised six clinically relevant acute or relapsing pancreatitis terms. The primary FAERS cohort was restricted to reports in which tuberculosis was recorded as the treatment indication. Crude disproportionality compared reports exposed and unexposed to each drug within this cohort. A Firth-penalized logistic regression model included all 16 antituberculosis drug categories, age, and sex. We also assessed multicollinearity, model fit, apparent calibration, missing data, and false-discovery-rate-adjusted P values. Among 10,355,741 deduplicated FAERS reports, 19,873 included tuberculosis in an indication or reaction field and 9249 recorded tuberculosis as the treatment indication. The primary cohort contained 177 acute/relapsing pancreatitis reports; the complete-case model included 7303 reports and 150 events. Streptomycin, ethionamide, rifampicin/combination products, pyrazinamide, and isoniazid met Evans criteria in the crude within-cohort analysis. Positive adjusted reporting associations were observed for ethionamide (adjusted odds ratio = 10.95, 95% confidence interval: 5.54-21.20), streptomycin (5.09, 2.80-8.97), linezolid (4.70, 2.97-7.32), and rifampicin/combination products (2.41, 1.47-4.00). There was no evidence of problematic multicollinearity (maximum VIF 2.92), and all four associations remained significant after Benjamini-Hochberg correction. Excluding same-day events did not materially change the estimates. Event counts in Canada Vigilance and JADER were small, and bedaquiline showed contrasting results across databases. Within FAERS reports in which tuberculosis was recorded as the treatment indication, ethionamide, streptomycin, linezolid, and rifampicin/combination products had the clearest adjusted reporting associations with acute/relapsing pancreatitis. These findings identify reporting signals only and do not establish incidence, comparative risk or causality.",
+    "authors": [
+      "Dhali A",
+      "Biswas J",
+      "Mandal S",
+      "Sharma A",
+      "Dahiya DS",
+      "Maji M"
+    ],
+    "journal": "International journal of mycobacteriology",
+    "journal_issn": "2212-554X",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-21",
+    "analysis_methods": [
+      "不均衡分析（ROR/PRR等）",
+      "回帰分析"
+    ],
+    "databases_used": [
+      "JADER"
+    ],
+    "additional_data_sources": [
+      "FAERS",
+      "Canada Vigilance"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "安全性・副作用"
+    ],
+    "impact_factor": 1.56,
+    "sjr_quartile": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.998,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.998
+      },
+      {
+        "id": "T10038",
+        "name": "Tuberculosis Research and Epidemiology",
+        "score": 0.001
+      },
+      {
+        "id": "T10760",
+        "name": "Pancreatitis Pathology and Treatment",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:17.085Z",
+    "classified": true,
+    "title_ja": "抗結核薬による膵炎の報告シグナル：FAERS、Canada Vigilance、JADERを用いた多地域ファーマコビジランス分析",
+    "abstract_ja": "FAERSを主解析に、Canada VigilanceとJADERを追加解析に用いて、抗結核薬と急性・再発性膵炎の報告との関連を評価した。結核を適応とするFAERSの報告では、エチオナミド（調整オッズ比10.95）、ストレプトマイシン（5.09）、リネゾリド（4.70）、リファンピシン・配合剤（2.41）で有意な関連が認められた。Canada VigilanceとJADERでは件数が少なく、結果は報告シグナルを示すもので、発生率や因果関係を示すものではない。"
+  },
+  {
+    "id": "pmid-43224511",
+    "pubmed_id": "43224511",
+    "doi": "10.1186/s40780-026-00634-7",
+    "title": "Trends in immunosuppressant prescriptions among pregnant women in Japan during the period spanning the lifting of pregnancy contraindications: an administrative hospital database analysis.",
+    "abstract": "Cyclosporine, tacrolimus, and azathioprine were previously contraindicated during pregnancy in Japan. In July 2018, the Pharmaceuticals and Medical Devices Agency reassessed the teratogenic risks and lifted these contraindications. This study evaluated changes in prescription trends of these immunosuppressants among pregnant women. We conducted a retrospective analysis of the administrative data for pregnant women treated at acute-care diagnosis procedure combination hospitals between August 1, 2015, and July 31, 2024. Cyclosporine, tacrolimus, and azathioprine were identified from their National Health Insurance Drug Codes. Prescriptions were counted only when accompanied by an ICD-10 code corresponding to an approved indication for the given drug. As a primary analysis, the annual prescription proportions were calculated as the number of pregnant women meeting this definition for each immunosuppressant divided by the total number of pregnant women identified in the corresponding year. A secondary analysis was conducted to examine the annual prescription proportions among pregnant women with diseases corresponding to immunosuppressant indications, using the same numerator as in the primary analysis; however, the denominator was restricted to pregnant women with the corresponding indication. Temporal trends were assessed using the Cochran-Armitage trend test. From 2015 to 2024, the prescription proportions among pregnant women increased from 0.016% to 0.035% for cyclosporine (p < 0.01), from 0.023% to 0.130% for tacrolimus (p < 0.001), and from 0.016% to 0.057% for azathioprine (p < 0.001). Among pregnant women with diseases corresponding to immunosuppressant indications, no significant temporal trend was observed for cyclosporine (from 2.7% to 4.0%, p = 0.271), whereas significant increases were observed for tacrolimus (from 4.0% to 14.8%, p < 0.001) and azathioprine (from 2.7% to 6.5%, p < 0.001). The most common diagnoses recorded among pregnant women prescribed each immunosuppressant were nephrotic syndrome with cyclosporine, rheumatoid arthritis with tacrolimus, and systemic lupus erythematosus with azathioprine. The proportion of tacrolimus and azathioprine prescriptions increased over time among pregnant women. These findings suggest that the regulatory revisions may have contributed to changes in real-world prescription practices.",
+    "authors": [
+      "Hatakeyama S",
+      "Kikuchi D",
+      "Miura R",
+      "Yashima K",
+      "Obara T",
+      "Murai Y",
+      "Okada K"
+    ],
+    "journal": "Journal of pharmaceutical health care and sciences",
+    "journal_issn": "2055-0294",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-21",
+    "analysis_methods": [],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 1.95,
+    "sjr_quartile": null,
+    "openalex_topic": "Pregnancy and Medication Impact",
+    "openalex_topic_score": 1,
+    "openalex_subfield": "Public Health, Environmental and Occupational Health",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11964",
+        "name": "Pregnancy and Medication Impact",
+        "score": 1
+      },
+      {
+        "id": "T10373",
+        "name": "Renal Transplantation Outcomes and Treatments",
+        "score": 0
+      },
+      {
+        "id": "T12230",
+        "name": "Cardiovascular Issues in Pregnancy",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:17.596Z",
+    "classified": true,
+    "title_ja": "妊娠禁忌解除の前後における日本の妊婦への免疫抑制薬処方の動向：病院行政データベースを用いた分析",
+    "abstract_ja": "DPC病院の行政データ（2015年8月-2024年7月）を用いて、2018年7月に妊娠禁忌が解除されたシクロスポリン、タクロリムス、アザチオプリンの妊婦への処方動向を分析した。妊婦全体に占める処方割合は、シクロスポリンで0.016%から0.035%、タクロリムスで0.023%から0.130%、アザチオプリンで0.016%から0.057%へといずれも有意に増加した。適応疾患を有する妊婦に限ると、タクロリムスとアザチオプリンでは有意に増加したが、シクロスポリンでは有意な変化はなかった。"
+  },
+  {
     "id": "pmid-43217430",
     "pubmed_id": "43217430",
     "doi": "10.2147/JAA.S611498",
@@ -30,16 +616,208 @@
     ],
     "impact_factor": 4.15,
     "sjr_quartile": null,
-    "openalex_topic": null,
-    "openalex_topic_score": null,
-    "openalex_subfield": null,
-    "openalex_field": null,
-    "openalex_topics": null,
+    "openalex_topic": "Mycobacterium research and diagnosis",
+    "openalex_topic_score": 0.996,
+    "openalex_subfield": "Epidemiology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11316",
+        "name": "Mycobacterium research and diagnosis",
+        "score": 0.996
+      },
+      {
+        "id": "T10051",
+        "name": "Asthma and respiratory diseases",
+        "score": 0.001
+      },
+      {
+        "id": "T12317",
+        "name": "Actinomycetales infections and treatment",
+        "score": 0.001
+      }
+    ],
     "auto_detected": true,
     "collected_at": "2026-12-21T00:11:28.731Z",
     "classified": true,
     "title_ja": "日本の喘息患者における非結核性抗酸菌症（NTM-PD）による入院負荷の増分",
     "abstract_ja": "JMDCレセプトデータ（2015〜2020年）を用い、NTM-PDを合併した喘息患者257例と性・年齢をマッチさせた非合併喘息患者771例の入院を1年間比較した。NTM-PD合併群では呼吸器関連入院が17.1%対2.3%と多く、多変量解析でもオッズ比6.0と有意に高かった。喘息患者におけるNTM-PDの適切な管理の必要性が示された。"
+  },
+  {
+    "id": "pmid-43218092",
+    "pubmed_id": "43218092",
+    "doi": "10.2188/jea.JE20260393",
+    "title": "Identifying Intensive Care Unit Admissions in the Diagnosis Procedure Combination Database: Validation Against the Japanese Intensive care PAtient Database (JIPAD).",
+    "abstract": "Accurate identification of intensive care unit (ICU) admissions is essential for administrative database research. We validated Diagnosis Procedure Combination (DPC)-based definitions for identifying ICU admissions using the Japanese Intensive care PAtient Database (JIPAD) as the reference standard. Using data from four hospitals participating in the JIPAD-DPC project, we conducted a multicenter retrospective validation study. Each hospital linked JIPAD and DPC records locally using hospital-specific patient identifiers and analyzed the data using standardized codes. JIPAD-recorded ICU hospitalizations were used as the reference standard. We evaluated four DPC-based definitions: Format 1 Sequential Organ Failure Assessment (SOFA) score at ICU admission, A301 ICU management-fee claims, ICU ward codes, and H-file severity/medical/nursing needs records. Hospital-specific 2 × 2 tables were constructed and summary sensitivity and specificity were estimated using a bivariate random-effects diagnostic test accuracy meta-analysis. Among 251,178 DPC hospitalizations, 12,560 were linked to JIPAD-recorded ICU hospitalizations. The A301-based definition showed a pooled sensitivity of 0.954 (95% CI, 0.916-0.975) and specificity of 0.999 (95% CI, 0.998-1.000). The ICU ward code-based definition showed a similar performance, with pooled sensitivity and specificity of 0.963 (95% CI, 0.924-0.983) and 0.999 (95% CI, 0.996-0.999), respectively. The Format 1 definition had lower sensitivity, whereas the H-file definition had lower specificity and positive predictive value. A301 ICU management-fee claims and ICU ward codes showed high validity for identifying ICU admissions in the DPC data. The A301-based definition is particularly useful for claims-based ICU research.",
+    "authors": [
+      "Ohbe H",
+      "Kumasawa J",
+      "Okamoto H",
+      "Hashiba E",
+      "Nikaido Y",
+      "Ohshimo S",
+      "Tagami T",
+      "Yasaka T",
+      "Hashimoto S",
+      "Kobayashi N",
+      "Kudo D"
+    ],
+    "journal": "Journal of epidemiology",
+    "journal_issn": "1349-9092",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-20",
+    "analysis_methods": [
+      "メタアナリシス"
+    ],
+    "databases_used": [
+      "DPC"
+    ],
+    "additional_data_sources": [
+      "JIPAD（日本ICU患者データベース）"
+    ],
+    "study_design": "その他",
+    "research_categories": [
+      "方法論・バリデーション"
+    ],
+    "impact_factor": 3.02,
+    "sjr_quartile": null,
+    "openalex_topic": "Medical Coding and Health Information",
+    "openalex_topic_score": 0.994,
+    "openalex_subfield": "Health Information Management",
+    "openalex_field": "Health Professions",
+    "openalex_topics": [
+      {
+        "id": "T14400",
+        "name": "Medical Coding and Health Information",
+        "score": 0.994
+      },
+      {
+        "id": "T13702",
+        "name": "Machine Learning in Healthcare",
+        "score": 0.001
+      },
+      {
+        "id": "T10218",
+        "name": "Sepsis Diagnosis and Treatment",
+        "score": 0.001
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:15.862Z",
+    "classified": true,
+    "title_ja": "DPCデータベースにおける集中治療室入室の同定：日本ICU患者データベース（JIPAD）を基準としたバリデーション",
+    "abstract_ja": "4病院のDPCデータとJIPADを連結し、DPCに基づくICU入室の4つの定義の妥当性をJIPADを基準として検証した。DPC入院251,178件のうち12,560件がJIPADのICU入院と連結され、A301（ICU管理料）による定義の統合感度は0.954、特異度は0.999、ICU病棟コードによる定義はそれぞれ0.963、0.999と高い妥当性を示した。様式1による定義は感度が、Hファイルによる定義は特異度と陽性的中率が低かった。"
+  },
+  {
+    "id": "pmid-43218093",
+    "pubmed_id": "43218093",
+    "doi": "10.2188/jea.JE20260453",
+    "title": "National Database of Health Insurance Claims: A Japanese administrative database covering more than 120 million people.",
+    "abstract": "The National Database of Health Insurance Claims (NDB) is a Japanese government-owned healthcare database covering more than 120 million people in Japan. It contains anonymized data on insurance claims under universal health insurance, annual checkups, and death certificates. As of January 2026, the NDB includes approximately 31 billion claims related to health services since fiscal year 2009. Since 2011, researchers have been able to use the custom-made and ready-made datasets for epidemiological studies and policymaking. Simple summary spreadsheets are also freely available for immediate use as NDB Open Data. To improve usability, the Ministry of Health, Labour and Welfare has been developing a cloud-based analysis platform that can provide ready-made datasets within seven days after formal acceptance of an application, and establishing an advisory platform, adding data sources, and expanding linkage analyses. As one of the world's largest healthcare databases, the NDB represents a valuable resource that contributes to public health.",
+    "authors": [
+      "Suzuki R",
+      "Konishi T",
+      "Kunitsu Y",
+      "Yoshikawa Y"
+    ],
+    "journal": "Journal of epidemiology",
+    "journal_issn": "1349-9092",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-20",
+    "analysis_methods": [],
+    "databases_used": [
+      "NDB",
+      "NDBオープンデータ"
+    ],
+    "additional_data_sources": [],
+    "study_design": "その他",
+    "research_categories": [
+      "方法論・バリデーション"
+    ],
+    "impact_factor": 3.02,
+    "sjr_quartile": null,
+    "openalex_topic": "Medical Coding and Health Information",
+    "openalex_topic_score": 0.97,
+    "openalex_subfield": "Health Information Management",
+    "openalex_field": "Health Professions",
+    "openalex_topics": [
+      {
+        "id": "T14400",
+        "name": "Medical Coding and Health Information",
+        "score": 0.97
+      },
+      {
+        "id": "T10391",
+        "name": "Healthcare Policy and Management",
+        "score": 0.013
+      },
+      {
+        "id": "T10350",
+        "name": "Electronic Health Records Systems",
+        "score": 0.004
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:16.092Z",
+    "classified": true,
+    "title_ja": "レセプト情報・特定健診等情報データベース（NDB）：1億2,000万人超を網羅する日本の行政データベース",
+    "abstract_ja": "日本の1億2,000万人超を網羅する政府保有の医療データベースNDBの概要を紹介する論文である。NDBは匿名化されたレセプト、健診、死亡診断書の情報を含み、2026年1月時点で2009年度以降の約310億件のレセプトを収載している。研究者向けのデータ提供やNDBオープンデータに加え、申請の正式承認後7日以内に既成データセットを提供できるクラウド型分析基盤の整備や、連結解析の拡充が進められている。"
+  },
+  {
+    "id": "pmid-43218116",
+    "pubmed_id": "43218116",
+    "doi": "10.2334/josnusd.26-0407",
+    "title": "Regional variation in home-visit dental care relative to planned home medical care across Japan.",
+    "abstract": "To quantify regional variation in home-visit dental claim activity relative to planned medical home-visit activity and examine the association of this variation with dental hygiene guidance reimbursed by medical insurance. Publicly available Japanese national health insurance claims data for fiscal year 2024 across 335 secondary medical areas were analyzed. Log-log regression modeled dental home-visit claims against planned medical home-visit claims. Residual stability was assessed by refitting in 119 high-volume areas, adding publicly funded claims and comparing two fiscal years. Dental hygiene guidance was analyzed relative to dental visits. Among 334 analyzable areas, medical and dental home-visit activity were strongly correlated (Spearman ρ = 0.901; R2 = 0.775). In high-volume areas, the 5th-95th percentile range of observed-to-expected dental activity was 0.39-2.25-fold. Residuals were consistent across two fiscal years in 116 high-volume areas (Pearson r = 0.991) and after including publicly funded claims (r = 0.998). Their association with dental hygiene residuals was modest (Spearman ρ = 0.288; P = 0.0015). Dental home-visit claim activity varied substantially relative to the empirical medical home-visit benchmark, and residual patterns were similar across two fiscal years. This claims-based measure may help identify regions for targeted service assessment but cannot establish care adequacy or unmet need. Long-term care insurance services were not captured.",
+    "authors": [
+      "Omura T",
+      "Kugimiya Y",
+      "Kamihara T"
+    ],
+    "journal": "Journal of oral science",
+    "journal_issn": "1880-4926",
+    "entrez_year": 2026,
+    "entrez_date": "2026-12-20",
+    "analysis_methods": [
+      "回帰分析"
+    ],
+    "databases_used": [],
+    "additional_data_sources": [
+      "公開されている全国の医療保険レセプト集計データ（2024年度、二次医療圏別）"
+    ],
+    "study_design": "横断的研究",
+    "research_categories": [
+      "医療の質・アクセスの格差",
+      "治療実態・処方パターン"
+    ],
+    "impact_factor": 2.29,
+    "sjr_quartile": null,
+    "openalex_topic": "Dental Health and Care Utilization",
+    "openalex_topic_score": 0.952,
+    "openalex_subfield": "General Dentistry",
+    "openalex_field": "Dentistry",
+    "openalex_topics": [
+      {
+        "id": "T10368",
+        "name": "Dental Health and Care Utilization",
+        "score": 0.952
+      },
+      {
+        "id": "T10391",
+        "name": "Healthcare Policy and Management",
+        "score": 0.037
+      },
+      {
+        "id": "T11590",
+        "name": "Primary Care and Health Outcomes",
+        "score": 0.002
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:16.599Z",
+    "classified": true,
+    "title_ja": "日本における訪問診療に対する訪問歯科診療の地域差",
+    "abstract_ja": "2024年度の公開レセプト集計データを用いて、全国の二次医療圏における訪問歯科診療の算定状況の地域差を、訪問診療の算定状況を基準に評価した。解析可能な334医療圏で両者は強く相関したが（ρ=0.901）、算定件数の多い医療圏でも、訪問歯科診療の実測/期待比は5-95パーセンタイルで0.39-2.25倍と大きな差があった。この地域差のパターンは2年度間で一貫していたが、ケアの充足度や未充足ニーズを示すものではない。"
   },
   {
     "id": "pmid-43212743",
@@ -140,11 +918,27 @@
     ],
     "impact_factor": 4.02,
     "sjr_quartile": null,
-    "openalex_topic": null,
-    "openalex_topic_score": null,
-    "openalex_subfield": null,
-    "openalex_field": null,
-    "openalex_topics": null,
+    "openalex_topic": "Pharmacovigilance and Adverse Drug Reactions",
+    "openalex_topic_score": 0.749,
+    "openalex_subfield": "Toxicology",
+    "openalex_field": "Pharmacology, Toxicology and Pharmaceutics",
+    "openalex_topics": [
+      {
+        "id": "T11943",
+        "name": "Pharmacovigilance and Adverse Drug Reactions",
+        "score": 0.749
+      },
+      {
+        "id": "T10158",
+        "name": "Cancer Immunotherapy and Biomarkers",
+        "score": 0.171
+      },
+      {
+        "id": "T11616",
+        "name": "Autoimmune and Inflammatory Disorders Research",
+        "score": 0.057
+      }
+    ],
     "auto_detected": true,
     "collected_at": "2026-12-21T00:11:28.221Z",
     "classified": true,
@@ -9752,6 +10546,69 @@
     "classified": true,
     "title_ja": "単純ヘルペス脳炎に対するアシクロビル単独またはコルチコステロイド併用の院内転帰：全国後ろ向きコホート研究",
     "abstract_ja": "DPCデータベースで単純ヘルペス脳炎3,933例を、アシクロビルにステロイドを併用した群と単独群に分けて院内転帰を比較した。多変量回帰モデルで背景因子を調整して死亡や機能的転帰などを評価した。"
+  },
+  {
+    "id": "pmid-42914147",
+    "pubmed_id": "42914147",
+    "doi": "10.1136/bjo-2026-330385",
+    "title": "Reoperation risks of strabismus surgery across the lifespan: a nationwide cohort of 116 059 patients.",
+    "abstract": "To determine the epidemiology of strabismus surgery and establish comprehensive benchmarks for reoperation risks across all age groups to guide future research and clinical management. We conducted a nationwide, population-based, retrospective cohort study at the Onsite Research Centre, Kyoto, using the National Database of Health Insurance Claims and Specific Health Checkups of Japan. We identified individuals undergoing strabismus surgery between 2011 and 2020. To identify the same individual across different claims, we used 'ID0', a unique identifier allowing record linkage. We identified 116 059 individuals (mean age, 27.4±25.1 years; 59 238 [51.0%] females). The age distribution was bimodal, peaking at 5-9 and 70-74 years. Exotropia was the most common subtype (59.4%), followed by esotropia (25.0%) and cyclovertical strabismus (15.6%). Cyclovertical strabismus was more prevalent in males (p<0.001). Reoperation rates generally increased with age across all subtypes. The overall 1-year and 3-year reoperation rates were 4.0% and 7.4%, respectively. Cyclovertical strabismus had higher 1-year (6.9%) and 3-year (12.1%) reoperation rates than exotropia (3-year OR, 1.98 [95% CI 1.82 to 2.14]; p<0.001). Esotropia also had a higher 3-year reoperation rate (7.9%) than exotropia (6.5%) (OR, 1.23 [95% CI 1.13 to 1.33]; p<0.001). In 2020, surgical volume declined by 20.7%. Strabismus surgery exhibits a bimodal age distribution with a substantial burden in older adults. Cyclovertical strabismus carries the highest reoperation risk, particularly among older males. These comprehensive national estimates establish a baseline for future research and provide population-level prognostic data for clinical management.",
+    "authors": [
+      "Kamei T",
+      "Miyata M",
+      "Miyake M",
+      "Otsuka A",
+      "Wada S",
+      "Ueshima H",
+      "Nakao S",
+      "Yamamoto A",
+      "Suda K",
+      "Nakano E",
+      "Tamura H",
+      "Tsujikawa A"
+    ],
+    "journal": "The British journal of ophthalmology",
+    "journal_issn": "1468-2079",
+    "entrez_year": 2026,
+    "entrez_date": "2026-10-23",
+    "analysis_methods": [],
+    "databases_used": [
+      "NDB"
+    ],
+    "additional_data_sources": [],
+    "study_design": "後方視的コホート研究",
+    "research_categories": [
+      "疾病負荷・自然歴",
+      "治療効果・有効性"
+    ],
+    "impact_factor": 5.36,
+    "sjr_quartile": null,
+    "openalex_topic": "Ophthalmology and Eye Disorders",
+    "openalex_topic_score": 0.999,
+    "openalex_subfield": "Ophthalmology",
+    "openalex_field": "Medicine",
+    "openalex_topics": [
+      {
+        "id": "T11538",
+        "name": "Ophthalmology and Eye Disorders",
+        "score": 0.999
+      },
+      {
+        "id": "T12989",
+        "name": "Ocular Disorders and Treatments",
+        "score": 0
+      },
+      {
+        "id": "T10381",
+        "name": "Ophthalmology and Visual Impairment Studies",
+        "score": 0
+      }
+    ],
+    "auto_detected": true,
+    "collected_at": "2026-12-28T00:01:15.331Z",
+    "classified": true,
+    "title_ja": "全年齢における斜視手術の再手術リスク：116,059例の全国コホート研究",
+    "abstract_ja": "NDBを用いて、2011-2020年に斜視手術を受けた116,059例の疫学と再手術リスクを分析した。手術時の年齢分布は5-9歳と70-74歳をピークとする二峰性で、病型は外斜視が59.4%と最も多かった。再手術率は1年で4.0%、3年で7.4%であり、上下回旋斜視の3年再手術率は12.1%と外斜視より高かった（オッズ比1.98、95%CI 1.82-2.14）。"
   },
   {
     "id": "pmid-42903240",
