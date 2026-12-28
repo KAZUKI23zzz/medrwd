@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-21T00:13:10.000Z",
+  "last_run": "2026-12-28T00:02:48.711Z",
   "status": "success",
-  "new_papers": 21,
-  "filtered_out": 0,
-  "total_papers": 1389,
+  "new_papers": 14,
+  "filtered_out": 1,
+  "total_papers": 1403,
   "error": null,
   "consecutive_failures": 0
 }
